@@ -23,3 +23,13 @@ Release gate CLOSED. Current local work is complete; final remote sync is blocke
 The PR triggered the repository’s existing Netlify GitHub App. It reported 252 new files uploaded, 4 generated pages and 248 changed assets. No manual deployment or Pages workflow was run, but a preview may exist. Further pushes stopped. Owner must stop Netlify builds and remove the unintended preview while preserving current production. Original private files were never imported into Git.
 
 Initial remote CI passed build/check and failed only the preservation test because checkout lacked historical commits. fetch-depth: 0 is fixed locally; remote rerun waits for the hosting stop. Latest C: source remains c7d4dc6. No merge, DNS, registrar, account permission, Pages enablement, router/POS change or release tag was performed.
+
+## 1 December 2026 — authorized Netlify build stop (supersedes pending-stop statements above)
+
+The owner explicitly authorized: "CHANGE SCOPE: You may stop Netlify builds for avinhdw/hotel-premier. Keep production, DNS and GO_LIVE unchanged."
+
+In the owner's Chrome session, Project configuration → Developer settings → Build settings was changed from Active builds to Stopped builds and saved. A full page refresh confirmed **Build status: Stopped**. Runtime, base/package/build/publish/functions directories and deploy-log visibility were preserved. No production deploy, DNS change, GO_LIVE change, merge or branch push was performed.
+
+The earlier PR preview remains: https://deploy-preview-1--hotel-premier.netlify.app/ (deploy 6b0d66e121cde8fbe0c1c86d). Stopping future builds does not delete it. Preview removal was outside this narrow authorization and remains pending; final remote sync remains held. No claim is made that the preview is unavailable.
+
+The verified 30 November project/private handover ZIPs remain untouched snapshots of commit 85fd33c. Their existing checksums still apply; this dated update is not included in those archives. Application code is unchanged, so the prior 91-suite results remain the last code validation; no new code-test run is claimed.

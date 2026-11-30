@@ -39,3 +39,13 @@ Raw generated test/Lighthouse output stays in ignored .cache or external migrati
 
 ## Remote review result and additional guard
 The existing Netlify App reported an automatic PR upload. GitHub Pages did not deploy, but no claim is made that the external preview is unavailable. Further remote updates are blocked until the owner disables/removes that preview. Initial remote quality check passed build/check and failed only business-content-preservation because Actions checkout was shallow. A local fetch-depth: 0 fix is prepared; remote rerun is pending the hosting fix. Recognized external-hosting build environments are now explicitly refused locally and covered by an additional regression suite.
+
+## 1 December 2026 — authorized Netlify build stop (supersedes pending-stop statements above)
+
+The owner explicitly authorized: "CHANGE SCOPE: You may stop Netlify builds for avinhdw/hotel-premier. Keep production, DNS and GO_LIVE unchanged."
+
+In the owner's Chrome session, Project configuration → Developer settings → Build settings was changed from Active builds to Stopped builds and saved. A full page refresh confirmed **Build status: Stopped**. Runtime, base/package/build/publish/functions directories and deploy-log visibility were preserved. No production deploy, DNS change, GO_LIVE change, merge or branch push was performed.
+
+The earlier PR preview remains: https://deploy-preview-1--hotel-premier.netlify.app/ (deploy 6b0d66e121cde8fbe0c1c86d). Stopping future builds does not delete it. Preview removal was outside this narrow authorization and remains pending; final remote sync remains held. No claim is made that the preview is unavailable.
+
+The verified 30 November project/private handover ZIPs remain untouched snapshots of commit 85fd33c. Their existing checksums still apply; this dated update is not included in those archives. Application code is unchanged, so the prior 91-suite results remain the last code validation; no new code-test run is claimed.

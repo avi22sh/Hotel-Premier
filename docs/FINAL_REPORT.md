@@ -127,3 +127,13 @@ Old README/deploy scripts, old automatic-publish instructions, the optional edit
 ## Owner handover message
 
 The Hotel Premier source, editing tools and handover guides are prepared for hotel ownership. The hotel owner will control the repository, domain and registrar; the developer keeps write access only by agreement. Release remains closed while the hosting-preview issue, domain transfer and owner approvals are completed. No go-live is being claimed.
+
+## 1 December 2026 — authorized Netlify build stop (supersedes pending-stop statements above)
+
+The owner explicitly authorized: "CHANGE SCOPE: You may stop Netlify builds for avinhdw/hotel-premier. Keep production, DNS and GO_LIVE unchanged."
+
+In the owner's Chrome session, Project configuration → Developer settings → Build settings was changed from Active builds to Stopped builds and saved. A full page refresh confirmed **Build status: Stopped**. Runtime, base/package/build/publish/functions directories and deploy-log visibility were preserved. No production deploy, DNS change, GO_LIVE change, merge or branch push was performed.
+
+The earlier PR preview remains: https://deploy-preview-1--hotel-premier.netlify.app/ (deploy 6b0d66e121cde8fbe0c1c86d). Stopping future builds does not delete it. Preview removal was outside this narrow authorization and remains pending; final remote sync remains held. No claim is made that the preview is unavailable.
+
+The verified 30 November project/private handover ZIPs remain untouched snapshots of commit 85fd33c. Their existing checksums still apply; this dated update is not included in those archives. Application code is unchanged, so the prior 91-suite results remain the last code validation; no new code-test run is claimed.
