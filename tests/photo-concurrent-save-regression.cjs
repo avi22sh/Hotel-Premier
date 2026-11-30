@@ -1,7 +1,7 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
 let current={id:'a',price:80,image:'old.jpg',revision:'before',updatedAt:50},pause,packing;let clock=100;
 const c={Date:class extends Date{static now(){return clock;}},window:{HotelPhotoStorage:{async pack(value){if(pause){packing=pause;pause=null;await packing;}return value;},checkSpace:async()=>{},hydrate:value=>value,compact:value=>value,normalizePaths:value=>value,originalUploads:async()=>({})}},console:{warn(){}},localStorage:{getItem:()=>null,setItem(){}}};
-vm.createContext(c);vm.runInContext(fs.readFileSync('storage.js','utf8'),c);
+vm.createContext(c);vm.runInContext(fs.readFileSync('assets/js/storage.js','utf8'),c);
 (async()=>{
  const storage=c.window.HOTEL_STORAGE;await storage.initPromise;
  storage.db={transaction(name,mode){const tx={abort(){queueMicrotask(()=>tx.onabort());},objectStore(){return {get(){const request={};queueMicrotask(()=>{request.result={...current};request.onsuccess();});return request;},put(record){current=record;queueMicrotask(()=>tx.oncomplete());}};}};return tx;}};

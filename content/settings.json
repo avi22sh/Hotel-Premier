@@ -1,0 +1,363 @@
+{
+  "version": 1,
+  "id": "hotel-settings",
+  "visible": true,
+  "sort": 0,
+  "updatedAt": 1795783905804,
+  "hotelInfo": {
+    "name": "Hotel Premier",
+    "tagline": "A Home in Bhusawal",
+    "restaurantName": "Pride Pure Veg AC Restaurant",
+    "fullAddress": "Near Nahata College, Saket Soc, Jamner Road, Bhusawal - 425 201",
+    "landmark": "Near Nahata College & Saket Society (Approx. 3 km from Bhusawal Railway Junction)",
+    "phones": [
+      "09325375802",
+      "09370848917",
+      "(02582) 240422",
+      "(02582) 240396"
+    ],
+    "whatsapp": "919325375802",
+    "alternateWhatsapp": "919370848917",
+    "checkoutPolicy": "24 Hours Check-Out (Direct Bookings Only)",
+    "petsPolicy": "Property Policy: Hotel guidelines strictly restrict pets on the premises. To maintain our core environment, accommodation is exclusively reserved for families and corporate executives. The management reserves the absolute right of admission, and valid verification matching our booking guidelines is mandatory for all registering guests at check-in.",
+    "unmarriedCouplesAllowed": false,
+    "localIDsAccepted": false,
+    "partnerCheckoutPolicy": "Check-in and checkout follow the terms on the partner booking confirmation.",
+    "primaryGuestMinimumAge": 18,
+    "acceptedGuestIDs": [
+      "Passport",
+      "Aadhaar",
+      "Driving License",
+      "Government ID"
+    ],
+    "childExtraBedPolicy": "Complimentary extra beds for children aged 5–10 inclusive, within room extra-bed limits. Meals confirmed separately.",
+    "taxPolicy": "Inclusive of All Taxes",
+    "roomServiceHours": "7:30 AM to 10:30 PM",
+    "frontDeskHours": "24 Hours Open",
+    "breakfastPolicy": "Complimentary Breakfast (Served 7:30 AM to 10:30 AM from a fixed menu in Pride Pure Veg Restaurant; Terms & conditions apply. Speak to our staff for details.)",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel+Premier+Jamner+Road+Bhusawal",
+    "inventorySummary": {
+      "totalRooms": 14,
+      "superDeluxeRooms": 2,
+      "deluxeRooms": 12,
+      "deluxeQueenBeds": 4,
+      "deluxeTwinBeds": 8
+    },
+    "website": "https://hotelpremier.in/",
+    "logo": "assets/img/premier-original-logo.png"
+  },
+  "translations": {
+    "en": {
+      "name": "Hotel Premier",
+      "tagline": "A Home in Bhusawal",
+      "address": "Near Nahata College, Saket Soc, Jamner Road, Bhusawal - 425 201"
+    },
+    "hi": {
+      "name": "होटल प्रीमियर",
+      "tagline": "भुसावल में आपका अपना घर",
+      "address": "नाहटा कॉलेज के पास, साकेत सोसायटी, जामनेर रोड, भुसावल – 425201"
+    },
+    "mr": {
+      "name": "हॉटेल प्रीमियर",
+      "tagline": "भुसावळमधील आपले घर",
+      "address": "नाहटा महाविद्यालयाजवळ, साकेत सोसायटी, जामनेर रोड, भुसावळ – 425201"
+    }
+  },
+  "banner": {
+    "enabled": true
+  },
+  "theme": {
+    "light": {
+      "accent": "#8b1c32",
+      "gold": "#b68d40"
+    },
+    "dark": {
+      "accent": "#d9b975",
+      "background": "#131c26"
+    }
+  },
+  "editorial": {
+    "version": 1,
+    "text": {},
+    "cards": []
+  },
+  "legacyReferences": [
+    {
+      "id": "legacy-hotel-info-39f40c90dcea6a09",
+      "visible": false,
+      "sort": 0,
+      "name": "address",
+      "description": "Saket Society, Jamner Road, near Nahata College, Shri Ram Housing Society, Bhusawal, Maharashtra 425201",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "address",
+          "description": "Saket Society, Jamner Road, near Nahata College, Shri Ram Housing Society, Bhusawal, Maharashtra 425201"
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      }
+    },
+    {
+      "id": "legacy-hotel-info-1b243063d264671c",
+      "visible": false,
+      "sort": 1,
+      "name": "rating",
+      "description": "3.9",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "rating",
+          "description": "3.9"
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      }
+    },
+    {
+      "id": "legacy-hotel-info-8d5f7d9ec31eec27",
+      "visible": false,
+      "sort": 2,
+      "name": "totalReviewsCount",
+      "description": "1268",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "totalReviewsCount",
+          "description": "1268"
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      }
+    },
+    {
+      "id": "legacy-hotel-info-249d613e146cd261",
+      "visible": false,
+      "sort": 3,
+      "name": "priceLow",
+      "description": "1800",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "priceLow",
+          "description": "1800"
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      }
+    },
+    {
+      "id": "legacy-hotel-info-a7b89143496ba82f",
+      "visible": false,
+      "sort": 4,
+      "name": "priceHigh",
+      "description": "2200",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "priceHigh",
+          "description": "2200"
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      }
+    },
+    {
+      "id": "legacy-hotel-info-89a048d95e94bc52",
+      "visible": false,
+      "sort": 5,
+      "name": "featuredDealPrice",
+      "description": "1800",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "featuredDealPrice",
+          "description": "1800"
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      }
+    },
+    {
+      "id": "legacy-hotel-info-737a31e8bbff2bc9",
+      "visible": false,
+      "sort": 6,
+      "name": "description",
+      "description": "Hotel Premier is one of the best pure veg family hotels and restaurants in Bhusawal, serving authentic Chef's Specials, Punjabi, Chinese, Tandoor, and regional vegetarian delicacies. We provide comfortable rooms, hygienic food, family dining, and excellent service in a warm and welcoming environment.",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "description",
+          "description": "Hotel Premier is one of the best pure veg family hotels and restaurants in Bhusawal, serving authentic Chef's Specials, Punjabi, Chinese, Tandoor, and regional vegetarian delicacies. We provide comfortable rooms, hygienic food, family dining, and excellent service in a warm and welcoming environment."
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      }
+    },
+    {
+      "id": "legacy-hotel-info-c11018ff3e176278",
+      "visible": false,
+      "sort": 7,
+      "name": "mapsUrl",
+      "description": "https://maps.app.goo.gl/d1BdUmybkf9N44SY8?g_st=ac",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "mapsUrl",
+          "description": "https://maps.app.goo.gl/d1BdUmybkf9N44SY8?g_st=ac"
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      }
+    },
+    {
+      "id": "legacy-hotel-info-83de0239fb031d9c",
+      "visible": false,
+      "sort": 8,
+      "name": "directionsUrl",
+      "description": "https://www.google.com/maps/dir/?api=1&destination=Hotel+Premier+Saket+Society+Jamner+Road+Bhusawal+Maharashtra+425201",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "directionsUrl",
+          "description": "https://www.google.com/maps/dir/?api=1&destination=Hotel+Premier+Saket+Society+Jamner+Road+Bhusawal+Maharashtra+425201"
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      }
+    }
+  ],
+  "legacySeoSuggestions": [
+    {
+      "id": "legacy-seo-08437a7df87c602d",
+      "visible": false,
+      "sort": 0,
+      "name": "Legacy title",
+      "description": "Hotel Premier | Best Stay in Bhusawal",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "Legacy title",
+          "description": "Hotel Premier | Best Stay in Bhusawal"
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      }
+    },
+    {
+      "id": "legacy-seo-adcd0b294b216a24",
+      "visible": false,
+      "sort": 1,
+      "name": "Legacy description",
+      "description": "Looking for the best stay in Bhusawal? Hotel Premier offers Deluxe and Super Deluxe AC rooms, family-friendly accommodation, and a 100% Pure Veg restaurant on Jamner Road opposite Nahata College.",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "Legacy description",
+          "description": "Looking for the best stay in Bhusawal? Hotel Premier offers Deluxe and Super Deluxe AC rooms, family-friendly accommodation, and a 100% Pure Veg restaurant on Jamner Road opposite Nahata College."
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      }
+    }
+  ]
+}

@@ -1,72 +1,10 @@
-﻿// Public shell only. Guest records and private API responses never enter these caches.
-const CACHE_NAME = 'hotel-premier-v22.119';
-const CORE_ASSETS = [
- './', 'index.html', 'offline.html', 'admin.html', 'styles.css', 'royal.css', 'inline-styles.css', 'theme-tokens.css',
- 'local-admin.css', 'local-lock.js', 'photo-storage.js', 'photo-workflow.js', 'photo-worker.js',  'ui-dialogs.js', 'pwa-updates.js', 'overlay-manager.js', 'guest-forms.js', 'overlays.css', 'public-reviews.js',
- 'asset-pipeline.js', 'data-validation.js', 'image-safety.js', 'admin-layout.js', 'app.js', 'guest-network.js', 'group-stays.js', 'admin.js', 'publish-bundle.js','data/published-overrides.js',
- 'content-studio.js', 'menu-structure.js', 'admin-workspace.js', 'menu-tools.js', 'property-gallery.js', 'section-navigation.js', 'storage.js', 'vault.js', 'admin-localization.js', 'data/interface-copy.js',
- 'data/hotel-data.js', 'data/menu-data.js', 'data/menu-photos.js',
- 'data/menu-image-sizes.js', 'data/translations.js', 'data/guest-localization.js', 'data/public-reviews.json',
- 'manifest.json', 'data/legacy-photo-paths.js', 'assets/brand-placeholder.svg', 'assets/premier-original-logo.png',
- 'assets/icon-192.png', 'assets/icon-512.png', 'assets/icon-maskable-512.png',
- 'assets/brands/google-g.png', 'assets/brands/google-maps.png',
- 'assets/brands/makemytrip.png', 'assets/brands/goibibo-sprite.png',
- 'assets/brands/swiggy.png', 'assets/brands/zomato.png'
-];
-const mayCache = response => response && response.ok && response.type !== 'opaque'
- && !/no-store|private/i.test(response.headers.get('cache-control') || '');
-self.addEventListener('install', event => {
- // One unavailable asset must not prevent the rest of the offline shell installing.
- event.waitUntil(caches.open(CACHE_NAME).then(cache => Promise.allSettled(
-  CORE_ASSETS.map(async asset => {
-   const response = await fetch(new Request(new URL(asset, self.registration.scope), { cache: 'no-cache' }));
-   if (mayCache(response)) await cache.put(asset, response);
-  })
- )));
-});
-self.addEventListener('activate', event => {
- // Natural activation after old tabs close, or after the guest chooses Refresh.
- event.waitUntil((async()=>{
-  // Other tabs may still have an unsaved form and an older controller. Keep their offline shell.
-  const windows=await self.clients.matchAll({type:'window',includeUncontrolled:true});
-  if(windows.length)return;
-  const keys=await caches.keys();
-  await Promise.all(keys.filter(key=>key.startsWith('hotel-premier-')&&key!==CACHE_NAME).map(key=>caches.delete(key)));
- })());
-});
-self.addEventListener('message', event => {
- if (event.data?.type === 'SKIP_WAITING') self.skipWaiting();
-});
-self.addEventListener('fetch', event => {
- const req = event.request;
- const url = new URL(req.url);
- if (req.method !== 'GET' || url.origin !== self.location.origin || req.cache === 'no-store'
-  || req.headers.has('authorization') || /\/(?:guest-access|guest-network-admin)(?:\/|$)/.test(url.pathname)) return;
- const cacheNetwork = async cache => {
-  const response = await fetch(req);
-  if (mayCache(response)) await cache.put(req, response.clone()).catch(() => {});
-  return response;
- };
- if (req.destination === 'image') {
-  const cacheReady = caches.open(CACHE_NAME);
-  const cachedReady = cacheReady.then(cache => cache.match(req));
-  const immutable = /\/menu-responsive\/[a-f0-9]+-\d+\.webp$/.test(url.pathname);
-  const network = Promise.all([cacheReady, cachedReady]).then(([cache, cached]) =>
-   cached && immutable ? cached : cacheNetwork(cache));
-  event.waitUntil(network.catch(() => {}));
-  event.respondWith(cachedReady.then(cached => cached || network).catch(async () =>
-   (await cacheReady).match('assets/brand-placeholder.svg')).then(response => response || Response.error()));
-  return;
- }
- event.respondWith(caches.open(CACHE_NAME).then(async cache => {
-  try {
-   const response = await cacheNetwork(cache);
-   if (response.ok || req.mode !== 'navigate') return response;
-  } catch (_) { /* Use the public offline shell below. */ }
-  const cached = await cache.match(req, { ignoreSearch: true });
-  if (cached) return cached;
-  if (req.mode === 'navigate') return (await cache.match('index.html'))
-   || (await cache.match('offline.html')) || new Response('Hotel Premier is offline.', { status: 503 });
-  return Response.error();
- }));
-});
+/* Public static files only. Never stores POST, CRM, credentials, API responses or video. */
+const CACHE_VERSION='__BUILD_VERSION__';
+const CACHE_NAME='premier-shell-'+CACHE_VERSION;
+const CORE=__CORE_FILES__;
+importScripts('assets/js/content-schema.js');
+const cacheable=r=>r&&r.ok&&r.type!=='opaque'&&!/private|no-store/i.test(r.headers.get('cache-control')||'');
+self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE_NAME);await Promise.allSettled(CORE.map(async p=>{const response=await fetch(new Request(new URL(p,self.registration.scope),{cache:'reload'}));if(cacheable(response))await cache.put(new URL(p,self.registration.scope),response);}));await self.skipWaiting();})()));
+self.addEventListener('activate',event=>event.waitUntil((async()=>{for(const name of await caches.keys())if((name.startsWith('premier-shell-')||name.startsWith('hotel-premier-v'))&&name!==CACHE_NAME)await caches.delete(name);await self.clients.claim();})()));
+self.addEventListener('message',event=>{if(event.data?.type==='SKIP_WAITING')self.skipWaiting();});
+self.addEventListener('fetch',event=>{const req=event.request,url=new URL(req.url);if(req.cache === 'no-store'||req.method!=='GET'||url.origin!==self.location.origin||req.headers.has('range')||/\.(?:mp4|webm|mov|m3u8)$/i.test(url.pathname)||/\/(?:api|admin-data|crm)\//.test(url.pathname)||url.pathname.endsWith('/admin.html'))return;const isContent=/\/content\/[^/]+\.json$/.test(url.pathname);const isHtml=req.mode==='navigate'||url.pathname.endsWith('.html');if(isContent||isHtml){event.respondWith((async()=>{const cache=await caches.open(CACHE_NAME);try{const response=await fetch(req);if(!cacheable(response))throw Error('No usable response');if(isContent){const kind=url.pathname.split('/').pop().replace('.json',''),data=await response.clone().json();if(kind==='publish-state'){if(typeof data.publishing!=='boolean')throw Error('Invalid publish status');}else if(kind!=='release')self.HotelContentSchema.validate(kind,data);else if(typeof data.goLive!=='boolean')throw Error('Invalid release status');}await cache.put(req,response.clone());return response;}catch(_){return await cache.match(req,{ignoreSearch:true})||await cache.match(new URL('offline.html',self.registration.scope))||Response.error();}})());return;}event.respondWith((async()=>{const cache=await caches.open(CACHE_NAME),hit=await cache.match(req);if(hit)return hit;const response=await fetch(req);if(cacheable(response))await cache.put(req,response.clone());return response;})());});

@@ -2,7 +2,7 @@ const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/st
 class Element{constructor(){this.children=[];this.events={};this.style={};this.isConnected=true;this.html='';}set innerHTML(value){this.html=value;}get innerHTML(){return this.html;}replaceChildren(...children){this.children=children;this.html='';}append(...children){this.children.push(...children);}setAttribute(name,value){this[name]=value;}addEventListener(name,fn){this.events[name]=fn;}}
 let unlocked=true;const fields={},pending=[];
 const c={window:{HotelLocalLock:{isUnlocked:()=>unlocked},app:{categories:[],menuData:[],showToast(){},getSectionDishes:()=>[]}},console,document:{readyState:'loading',addEventListener(){},createElement:()=>new Element(),getElementById:id=>fields[id]||null,querySelectorAll:()=>[]}};
-vm.createContext(c);for(const file of ['data/hotel-data.js','admin.js'])vm.runInContext(fs.readFileSync(file,'utf8')+(file==='admin.js'?';window.Admin=HotelPremierAdmin;':''),c);
+vm.createContext(c);for(const file of ['assets/js/legacy/hotel-data.js','assets/js/admin.js'])vm.runInContext(fs.readFileSync(file,'utf8')+(file==='assets/js/admin.js'?';window.Admin=HotelPremierAdmin;':''),c);
 c.window.HOTEL_PREMIER_HOTEL_DATA.roomCategories=c.window.HOTEL_PREMIER_HOTEL_DATA.roomCategories.slice(0,1);
 c.window.HOTEL_STORAGE={getRoomGallery:()=>new Promise((resolve,reject)=>pending.push({resolve,reject})),getSectionSlides:()=>new Promise((resolve,reject)=>pending.push({resolve,reject}))};
 const admin=Object.create(c.window.Admin.prototype);admin.isAuthenticated=true;admin.getBulkDeals=()=>[];

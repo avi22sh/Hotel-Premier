@@ -1,3 +1,0 @@
-# Hotel Premier SPA Redirect Rules
-/admin      /admin.html   200
-/*          /index.html   200

@@ -7,7 +7,7 @@ class Clock extends Date { static now(){return now;} }
 const context={window:{crypto:webcrypto,addEventListener(){}},document:{addEventListener(){}},Date:Clock,console,Uint8Array,TextEncoder,
  localStorage:{getItem:k=>data.get(k)||null,setItem(k,v){if(blocked)throw Error('Storage unavailable');data.set(k,v);},removeItem:k=>data.delete(k)},
  setTimeout(fn){timers.set(++serial,fn);return serial;},clearTimeout:id=>timers.delete(id)};
-vm.createContext(context);vm.runInContext(fs.readFileSync('local-lock.js','utf8'),context);
+vm.createContext(context);vm.runInContext(fs.readFileSync('assets/js/local-lock.js','utf8'),context);
 (async()=>{
  const lock=context.window.HotelLocalLock;
  assert.equal(lock.status().configured,false,'Legacy plaintext/hash must not grant access');
@@ -31,7 +31,7 @@ vm.createContext(context);vm.runInContext(fs.readFileSync('local-lock.js','utf8'
  assert.equal(await lock.verify('482619'),true);
  const before=data.get('hp_local_lock_v1');blocked=true;await assert.rejects(lock.setPin('763824'),/Storage unavailable/);assert.equal(data.get('hp_local_lock_v1'),before);blocked=false;
  lock.lock();context.window.crypto=null;await assert.rejects(lock.verify('482619'),/WebCrypto/);assert.equal(lock.isUnlocked(),false);
- for(const file of ['admin.js','storage.js','vault.js']){
+ for(const file of ['assets/js/admin.js','assets/js/storage.js','assets/js/vault.js']){
   const source=fs.readFileSync(file,'utf8');assert.doesNotMatch(source,/defaultPin|ALLOWED_MASTER_HASHES|DEFAULT_HASH|['"]admin123['"]|['"]9325['"]/);
  }
  console.log('PASS: PBKDF2, random salts, no default bypass, exponential delays, inactivity lock, storage failure and WebCrypto fail-closed');

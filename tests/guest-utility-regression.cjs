@@ -16,7 +16,7 @@ const doc={readyState:'loading',addEventListener(){},activeElement:opener,
   body:{style:{overflow:'auto'},classList:{add(){locked=true;},remove(){locked=false;}}},
   getElementById:id=>elements[id],querySelectorAll:()=>[],querySelector:()=>Object.values(elements).find(e=>e.classList?.contains('active'))};
 const c={window:{},document:doc,console,setTimeout:fn=>(timers.push(fn),timers.length),clearTimeout(){}};
-vm.createContext(c);vm.runInContext(fs.readFileSync('app.js','utf8')+';window.App=HotelPremierApp;',c);
+vm.createContext(c);vm.runInContext(fs.readFileSync('assets/js/app.js','utf8')+';window.App=HotelPremierApp;',c);
 const app=Object.create(c.window.App.prototype); app.renderMenuSectionDrawer=()=>{};app.applyGuestProfileToAllForms=()=>{};
 let resetCount=0;
 const filterGroup=app.filterDrawerByGroup;

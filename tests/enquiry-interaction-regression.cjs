@@ -9,7 +9,7 @@ const context = { window:{}, console, document:{
   body:{classList:{remove(name){if(name==='modal-open') locked=false;}}}
 }};
 vm.createContext(context);
-vm.runInContext(fs.readFileSync('app.js','utf8')+';window.App=HotelPremierApp;', context);
+vm.runInContext(fs.readFileSync('assets/js/app.js','utf8')+';window.App=HotelPremierApp;', context);
 const app = Object.create(context.window.App.prototype);
 assert.equal(app.hotelToday(new Date('2026-10-22T19:00:00Z')), '2026-10-23');
 assert.equal(app.hotelToday(new Date('2026-10-22T18:29:00Z')), '2026-10-22');

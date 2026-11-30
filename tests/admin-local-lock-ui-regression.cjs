@@ -3,7 +3,7 @@ const fields={};let configured=false,unlocked=false,createCalls=0,verifyCalls=0,
 for(const id of ['admin-pin-input','admin-pin-confirm-input','admin-auth-status','admin-pin-confirm-row','admin-unlock-btn','admin-auth-view','admin-dashboard-view','admin-tab-content'])fields[id]={value:'',style:{},focus(){},replaceChildren(){this.cleared=true;}};
 const lock={status:()=>({configured,unlocked,retryAfterMs:0}),isUnlocked:()=>unlocked,onLock(fn){lockCallback=fn;},async setPin(value){createCalls++;assert.equal(value,'482619');configured=unlocked=true;return true;},async verify(){verifyCalls++;return unlocked=true;}};
 const c={window:{HotelLocalLock:lock,app:{showToast(){}}},document:{readyState:'loading',addEventListener(){},getElementById:id=>fields[id]||null,querySelectorAll:()=>[]},console};
-vm.createContext(c);vm.runInContext(fs.readFileSync('admin.js','utf8')+';window.Admin=HotelPremierAdmin;',c);
+vm.createContext(c);vm.runInContext(fs.readFileSync('assets/js/admin.js','utf8')+';window.Admin=HotelPremierAdmin;',c);
 const admin=Object.create(c.window.Admin.prototype);admin.switchTab=name=>{rendered=name;};
 (async()=>{
  admin.configureAuthView();assert.equal(fields['admin-pin-confirm-row'].hidden,false);assert.equal(fields['admin-unlock-btn'].textContent,'Create local PIN');

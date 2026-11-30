@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "legacy-amenities-05dad41accc1b39a",
+      "visible": false,
+      "sort": 0,
+      "name": "Lift Service",
+      "description": "",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "Lift Service",
+          "description": ""
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      }
+    },
+    {
+      "id": "legacy-amenities-1daec39099dde515",
+      "visible": false,
+      "sort": 1,
+      "name": "Free High-speed Wi-Fi",
+      "description": "",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "Free High-speed Wi-Fi",
+          "description": ""
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      }
+    },
+    {
+      "id": "legacy-amenities-f906125e48f9a324",
+      "visible": false,
+      "sort": 2,
+      "name": "Pure Veg Restaurant",
+      "description": "",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "Pure Veg Restaurant",
+          "description": ""
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      }
+    },
+    {
+      "id": "legacy-amenities-a0301395b648da15",
+      "visible": false,
+      "sort": 3,
+      "name": "Air-conditioned Rooms",
+      "description": "",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "Air-conditioned Rooms",
+          "description": ""
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      }
+    },
+    {
+      "id": "legacy-amenities-bbb55dd401e6bf96",
+      "visible": false,
+      "sort": 4,
+      "name": "Free Secure Parking",
+      "description": "",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "Free Secure Parking",
+          "description": ""
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      }
+    },
+    {
+      "id": "legacy-amenities-519cab720b12525c",
+      "visible": false,
+      "sort": 5,
+      "name": "24/7 Front Desk & Check-in",
+      "description": "",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "24/7 Front Desk & Check-in",
+          "description": ""
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      }
+    },
+    {
+      "id": "legacy-amenities-84be336432b05f25",
+      "visible": false,
+      "sort": 6,
+      "name": "Family Safe & CCTV Security",
+      "description": "",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "Family Safe & CCTV Security",
+          "description": ""
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      }
+    },
+    {
+      "id": "legacy-amenities-57ff0ebbd8ad3a0b",
+      "visible": false,
+      "sort": 7,
+      "name": "Daily Housekeeping & Hot Water",
+      "description": "",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "Daily Housekeeping & Hot Water",
+          "description": ""
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      }
+    }
+  ]
+}

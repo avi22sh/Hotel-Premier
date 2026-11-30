@@ -2,7 +2,7 @@ const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/st
 const fields={},saved=new Map(),sent=[];
 const c={window:{open:(...args)=>{sent.push(args);return {closed:false};},location:{set href(value){sent.push([value]);}}},console,URL,URLSearchParams,document:{readyState:'loading',addEventListener(){},getElementById:id=>fields[id]||null},localStorage:{getItem:k=>saved.get(k)||null,setItem:(k,v)=>saved.set(k,v)}};
 vm.createContext(c);
-for(const file of ['data/hotel-data.js','group-stays.js','app.js','admin.js'])vm.runInContext(fs.readFileSync(file,'utf8'),c);
+for(const file of ['assets/js/legacy/hotel-data.js','assets/js/group-stays.js','assets/js/app.js','assets/js/admin.js'])vm.runInContext(fs.readFileSync(file,'utf8'),c);
 vm.runInContext('window.App=HotelPremierApp;window.Admin=HotelPremierAdmin;',c);
 const policy=c.window.HotelGroupStays,hotel=c.window.HOTEL_PREMIER_HOTEL_DATA;
 const fixture={type:'group-12',rooms:12,guests:24,nights:1,plan:'CP',paidBeds:0,childBeds:0};

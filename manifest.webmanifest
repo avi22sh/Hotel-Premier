@@ -1,0 +1,82 @@
+{
+  "name": "Hotel Premier - A Home in Bhusawal",
+  "short_name": "Hotel Premier",
+  "description": "Hotel Premier - A Home in Bhusawal | Pride Pure Veg AC Restaurant & Luxury AC Rooms, Bhusawal",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#131C26",
+  "theme_color": "#131C26",
+  "orientation": "any",
+  "lang": "en",
+  "categories": [
+    "food",
+    "restaurants",
+    "travel"
+  ],
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "assets/img/screenshot-menu.webp",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Restaurant Menu"
+    },
+    {
+      "src": "assets/img/screenshot-stay.webp",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Hotel Rooms & Booking"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Restaurant Menu",
+      "short_name": "Menu",
+      "description": "Open the Pride Restaurant menu",
+      "url": "./?section=dine",
+      "icons": [
+        {
+          "src": "assets/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Hotel Stay",
+      "short_name": "Hotel",
+      "description": "Explore rooms and hotel services",
+      "url": "./?section=home",
+      "icons": [
+        {
+          "src": "assets/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}

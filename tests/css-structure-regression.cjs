@@ -16,8 +16,8 @@ function structure(source){
 }
 assert.throws(()=>structure('@layer base { .x {color:red;} } }'));
 assert.equal(structure('/* } */ @layer base { .x {content:"}";} }'),1);
-for(const file of ['styles.css','royal.css','inline-styles.css','theme-tokens.css','overlays.css','local-admin.css']){
+for(const file of ['assets/css/styles.css','assets/css/royal.css','assets/css/inline-styles.css','assets/css/theme-tokens.css','assets/css/overlays.css','assets/css/local-admin.css']){
  const closes=structure(fs.readFileSync(file,'utf8'));
- if(file==='styles.css'||file==='royal.css')assert.equal(closes,2,file+' must retain both complete cascade-layer blocks');
+ if(file==='assets/css/styles.css'||file==='assets/css/royal.css')assert.equal(closes,2,file+' must retain both complete cascade-layer blocks');
 }
 console.log('PASS: balanced stylesheet blocks, strings/comments and intact component/priority layers');

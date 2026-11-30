@@ -1,24 +1,25 @@
-# Temporary and system files
-.DS_Store
-Thumbs.db
-*.log
-
-# Deployment zip
-*.zip
-
-# Scratch scripts and temporary manifests
-scratch/
-tmp/
-*.csv
-!reports/menu-image-renames.csv
-!reports/qa-matrix.csv
+node_modules/
+.cache/
 dist/
-publish-import/
-backups/
-.public-build-*/
-
-# Never commit provider credentials or local environment secrets
+coverage/
+*.log
+*.zip
 .env
 .env.*
 !.env.example
+.DS_Store
+Thumbs.db
+playwright-report/
 
+reports/
+private/
+backups/
+tmp/
+scratch/
+publish-import/
+output/
+**/Hotel_Premier_Full_Backup_*.json
+**/hotel-premier-publish-*.json
+**/*credentials*
+**/*.pem
+**/*.key

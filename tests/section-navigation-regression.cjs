@@ -15,7 +15,7 @@ for(const id of ['section-previous','section-next','section-navigation-status'])
 for(let i=0;i<order.length;i++){const tab=new Element();tab.textContent='🏨 '+names[i];elements['tab-nav-'+['home','stay','tariffs','dine','celebrate','explore','reviews','contact'][i]]=tab;}
 const window={innerWidth:390,scrollY:0,location:{hash:'#home'},addEventListener(type,fn){windowListeners[type]=fn;},HotelGuestLanguage:{text:s=>lang==='mr'?({'Previous section':'मागील विभाग','Next section':'पुढील विभाग'}[s]||s):s},app:{activeSection:order[0],switchSection(id){calls.push(id);this.activeSection=id;}}};
 const document={readyState:'complete',getElementById:id=>elements[id],querySelector:selector=>selector==='.hotel-nav-inner'?track:blocked?{}:null,activeElement:{matches:()=>focused},addEventListener(type,fn){(listeners[type]||=[]).push(fn);}};
-const context={window,document,Date:{now:()=>time},requestAnimationFrame:fn=>fn(),getComputedStyle:e=>({overflowX:e.overflow||'visible'})};vm.createContext(context);vm.runInContext(fs.readFileSync('section-navigation.js','utf8'),context);
+const context={window,document,Date:{now:()=>time},requestAnimationFrame:fn=>fn(),getComputedStyle:e=>({overflowX:e.overflow||'visible'})};vm.createContext(context);vm.runInContext(fs.readFileSync('assets/js/section-navigation.js','utf8'),context);
 const nav=window.HotelSectionNavigation;
 function at(index){window.app.activeSection=order[index];nav.sync(order[index]);calls=[];blocked=false;focused=false;window.location.hash='#home';window.scrollY=0;}
 function target(token=''){const e=new Element('',token);e.root=new Element(window.app.activeSection);e.parentElement=e.root;return e;}
@@ -38,7 +38,7 @@ at(0);e=target();begin(e,10);end(e,200);assert.equal(calls.length,0,'Browser edg
 for(const mode of ['multitouch','cancel','removed','changedSection']){at(0);e=target();begin(e);if(mode==='multitouch')fire('touchmove',{touches:[{},{}]});if(mode==='cancel')fire('touchcancel',{});if(mode==='removed')e.isConnected=false;if(mode==='changedSection')window.app.activeSection='section-dine';end(e);assert.equal(calls.length,0,mode);}
 at(1);lang='mr';nav.sync();
 track.clientWidth=287;windowListeners.resize();assert.equal(elements['tab-nav-stay'].scrolled.inline,'center');assert.equal(window.app.activeSection,'section-stay','Resizing must keep the selected section');
-const app=fs.readFileSync('app.js','utf8');assert.match(app,/HotelSectionNavigation\?\.sync\(sectionId\)/);assert.match(app,/HotelSectionNavigation\?\.sync\(this.activeSection\)/);
+const app=fs.readFileSync('assets/js/app.js','utf8');assert.match(app,/HotelSectionNavigation\?\.sync\(sectionId\)/);assert.match(app,/HotelSectionNavigation\?\.sync\(this.activeSection\)/);
 let animated=0,cancelled=0,reduced=false;
 window.matchMedia=()=>({matches:reduced});
 elements['section-stay']=new Element();elements['section-stay'].animate=(frames,options)=>{animated++;assert.equal(frames[0].transform,'translateX(14px)');assert.equal(options.duration,220);};

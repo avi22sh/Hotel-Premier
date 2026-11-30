@@ -1,7 +1,7 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
-const app = fs.readFileSync('app.js', 'utf8');
-const css = fs.readFileSync('styles.css', 'utf8') + fs.readFileSync('royal.css', 'utf8');
+const app = fs.readFileSync('assets/js/app.js', 'utf8');
+const css = fs.readFileSync('assets/css/styles.css', 'utf8') + fs.readFileSync('assets/css/royal.css', 'utf8');
 assert.ok(app.includes('body.appendChild(orderActions)'));
 assert.ok(css.includes('grid-template-columns: repeat(2, minmax(0, 1fr))'));
 assert.ok(css.includes('.dish-banner-action .dish-fav-btn { width:44px'));

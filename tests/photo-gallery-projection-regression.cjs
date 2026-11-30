@@ -2,7 +2,7 @@ const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/st
 let created=0;
 const records=[{id:'a',image:new Blob(['current']),rawOriginalImage:new Blob(['raw']),enhancedMasterImage:new Blob(['master']),originalPhotos:{archive:new Blob(['archive'])},price:80,enhancementStatus:'approved'},{id:'b',image:'',rawOriginalImage:new Blob(['hidden original'])}];
 const c={Blob,URL:{createObjectURL:()=> 'blob:test-'+(++created),revokeObjectURL(){}},window:{addEventListener(){},dispatchEvent(){}},console:{warn(){}},localStorage:{getItem:()=>null}};
-vm.createContext(c);for(const file of ['photo-storage.js','storage.js'])vm.runInContext(fs.readFileSync(file,'utf8'),c);
+vm.createContext(c);for(const file of ['assets/js/photo-storage.js','assets/js/storage.js'])vm.runInContext(fs.readFileSync(file,'utf8'),c);
 (async()=>{
  const store=c.window.HOTEL_STORAGE;await store.initPromise;
  store.db={transaction(){return {objectStore(){return {getAll(){const request={};queueMicrotask(()=>{request.result=records;request.onsuccess();});return request;}};}};}};

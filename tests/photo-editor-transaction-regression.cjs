@@ -1,7 +1,7 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
 const fields={'apply-dish-photo-btn':{disabled:false},'image-preview-element':{src:'old.jpg'}};let uploads=[],released=[],writes=0,resolveSave,fail=false,closed=0;
 const c={AbortController,DOMException,CustomEvent:class{},clearTimeout(){},console,window:{dispatchEvent(){},HotelLocalLock:{isUnlocked:()=>true},HotelDialogs:{confirm:async()=>true},HotelPhotoWorkflow:{ingest:()=>new Promise(resolve=>uploads.push(resolve)),release:value=>released.push(value)},app:{menuData:[{id:'dish',name:'Dish',image:'old.jpg'}],saveMenuData(){},renderCategoryCards(){},renderMenu(){},currentCategory:'all',showToast(){}}},document:{readyState:'loading',addEventListener(){},getElementById:id=>fields[id]||null}};
-vm.runInNewContext(fs.readFileSync('admin.js','utf8')+';window.Admin=HotelPremierAdmin;',c);const admin=Object.create(c.window.Admin.prototype);admin.isAuthenticated=true;admin.activeImageDishId='dish';admin.tempImageSource='old.jpg';admin.filterAdminDishes=()=>{};
+vm.runInNewContext(fs.readFileSync('assets/js/admin.js','utf8')+';window.Admin=HotelPremierAdmin;',c);const admin=Object.create(c.window.Admin.prototype);admin.isAuthenticated=true;admin.activeImageDishId='dish';admin.tempImageSource='old.jpg';admin.filterAdminDishes=()=>{};
 const tick=async()=>{for(let i=0;i<8;i++)await Promise.resolve();};
 (async()=>{
  const uploading=admin.handleImageFileUpload({files:[{}]});assert.equal(admin.photoUploadPending,true);assert.equal(await admin.saveReplacedImage(),false);admin.closeImageModal();uploads.shift()({originalUrl:'raw.jpg',workingUrl:'late.jpg'});await uploading;assert.notEqual(admin.tempImageSource,'late.jpg');assert.ok(released.includes('late.jpg'));

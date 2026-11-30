@@ -1,7 +1,7 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
 const item={id:'custom',name:'Custom item',price:80,tags:[],isSoldOut:false};let saved;
 const c={console,window:{HotelLocalLock:{isUnlocked:()=>true},HotelDialogs:{confirm:async()=>true},HOTEL_STORAGE:{saveDishOverride:async()=>{throw Error('Quota');}},app:{menuData:[item],showToast(){},saveMenuData(){},renderMenu(){},renderCategoryCards(){}}},document:{readyState:'loading',addEventListener(){},getElementById(){return null;}}};
-vm.runInNewContext(fs.readFileSync('admin.js','utf8')+';window.Admin=HotelPremierAdmin;',c);const admin=Object.create(c.window.Admin.prototype);admin.isAuthenticated=true;admin.filterAdminDishes=()=>{};
+vm.runInNewContext(fs.readFileSync('assets/js/admin.js','utf8')+';window.Admin=HotelPremierAdmin;',c);const admin=Object.create(c.window.Admin.prototype);admin.isAuthenticated=true;admin.filterAdminDishes=()=>{};
 (async()=>{
  await admin.updatePrice('custom','150');assert.equal(item.price,80);
  await admin.toggleDishTag('custom','sweet');assert.deepEqual(item.tags,[]);

@@ -4,7 +4,7 @@ const classes=new Set(),indicator={setAttribute(){}};
 const document={readyState:'loading',addEventListener(){},body:{classList:{toggle(name,on){if(on)classes.add(name);else classes.delete(name);},add(){}}},documentElement:{style:{}},querySelector(){return null;},getElementById:id=>id==='theme-toggle-btn'?indicator:null};
 const preferences=new Map([['hotel_premier_theme_choice','dark']]);
 const c={window:{matchMedia:()=>({matches:dark,addEventListener(event,fn){listener=fn;}})},document,console,localStorage:{getItem:key=>preferences.get(key)||null,setItem:(key,value)=>preferences.set(key,value)}};
-vm.createContext(c);vm.runInContext(fs.readFileSync('app.js','utf8')+';window.App=HotelPremierApp;',c);
+vm.createContext(c);vm.runInContext(fs.readFileSync('assets/js/app.js','utf8')+';window.App=HotelPremierApp;',c);
 const app=Object.create(c.window.App.prototype);app.updateLangButtons=()=>{};
 app.haptic=()=>{};
 app.loadPreferences();assert.equal(app.themeMode,'dark');assert.ok(classes.has('theme-dark'),'Manual Dark mode is retained by the latest theme logic');

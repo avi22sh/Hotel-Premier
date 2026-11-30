@@ -14,7 +14,7 @@ const c={Blob,fetch,crypto:crypto.webcrypto,Event,console:{warn(){}},window:{add
  FileReader:class{async readAsDataURL(blob){this.result='data:'+blob.type+';base64,'+Buffer.from(await blob.arrayBuffer()).toString('base64');this.onload();}},
  localStorage:{getItem:key=>saved.get(key)||null,setItem:(key,value)=>saved.set(key,value),key:index=>[...saved.keys()][index],get length(){return saved.size;}},
  document:{createElement:()=>({click(){}}),body:{appendChild(){},removeChild(){}}}};
-vm.createContext(c);for(const file of ['photo-storage.js','data-validation.js','storage.js'])vm.runInContext(fs.readFileSync(file,'utf8'),c);
+vm.createContext(c);for(const file of ['assets/js/photo-storage.js','assets/js/data-validation.js','assets/js/storage.js'])vm.runInContext(fs.readFileSync(file,'utf8'),c);
 (async()=>{
  const storage=c.window.HOTEL_STORAGE;await storage.initPromise;storage.db=database();
  await storage.saveRoomGallery('ac-super-deluxe',[working]);

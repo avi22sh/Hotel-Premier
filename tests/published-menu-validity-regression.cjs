@@ -1,7 +1,7 @@
 // Owner-editable live data: validate safety and reachability, not historical order/counts.
 const assert=require('node:assert/strict');
-const {loadMenu}=require('../tools/menu-runtime.cjs');
-const {validate}=require('../data-validation.js');
+const {loadMenu}=require('../scripts/menu-runtime.cjs');
+const {validate}=require('../assets/js/data-validation.js');
 (async()=>{
  const {app,window:w}=await loadMenu();validate(w.HOTEL_PREMIER_PUBLISHED_OVERRIDES);
  const ids=new Set(app.menuData.map(d=>d.id)),categories=new Set(app.categories.map(c=>c.id));assert.equal(ids.size,app.menuData.length);

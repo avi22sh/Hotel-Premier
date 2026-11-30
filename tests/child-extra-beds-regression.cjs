@@ -11,8 +11,8 @@ const fields = {
 };
 const context = {window:{}, console, document:{readyState:'loading',addEventListener(){},getElementById(id){return fields[id] || null;}}};
 vm.createContext(context);
-for (const file of ['data/hotel-data.js','app.js']) {
-  vm.runInContext(fs.readFileSync(file,'utf8') + (file==='app.js' ? ';window.App=HotelPremierApp;' : ''),context);
+for (const file of ['assets/js/legacy/hotel-data.js','assets/js/app.js']) {
+  vm.runInContext(fs.readFileSync(file,'utf8') + (file==='assets/js/app.js' ? ';window.App=HotelPremierApp;' : ''),context);
 }
 const app = Object.create(context.window.App.prototype);
 let result = app.updateBookingEstimate();

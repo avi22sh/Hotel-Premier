@@ -6,7 +6,7 @@ function element() { return {children:[],append(...items){this.children.push(...
   let callback;
   const grid = element(), status = element();
   const context = {console,Date,AbortSignal,document:{addEventListener(event,fn){callback=fn;},getElementById:id=>id==='public-review-grid'?grid:status,createElement:element},fetch:async()=>({ok:true,json:async()=>({updatedAt:new Date().toISOString(),reviews:[1,2,3,4,5,6].map(rating=>({rating,approved:true,text:'Guest text',author:'Guest',source:'Google'})).concat([{rating:5,approved:false,text:'Private'}])})})};
-  vm.runInNewContext(fs.readFileSync('public-reviews.js','utf8'),context);
+  vm.runInNewContext(fs.readFileSync('assets/js/public-reviews.js','utf8'),context);
   await callback();
   assert.equal(grid.children.length,3);
   assert.match(status.textContent,/Guest experience highlights/);

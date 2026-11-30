@@ -1,5 +1,5 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
-const source=fs.readFileSync('admin.js','utf8');
+const source=fs.readFileSync('assets/js/admin.js','utf8');
 const method=source.slice(source.indexOf('  printStandee() {'),source.indexOf('  // ==================== 6.',source.indexOf('  printStandee() {')));
 const listeners={},children=[],classes=new Set();let printed=0,fail=false;
 const canvas={width:220,height:220,toDataURL:()=> 'data:image/png;base64,fixture'};

@@ -1,0 +1,246 @@
+{
+  "version": 1,
+  "updatedAt": null,
+  "items": [
+    {
+      "id": "legacy-public-reviews-574c4c09dfd2f900",
+      "visible": false,
+      "sort": 0,
+      "name": "Chetan Pal",
+      "description": "",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "Chetan Pal",
+          "description": ""
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      },
+      "author": "Chetan Pal",
+      "text": "",
+      "rating": 5,
+      "approved": false,
+      "sourceUrl": ""
+    },
+    {
+      "id": "legacy-public-reviews-e109312bf52476f2",
+      "visible": false,
+      "sort": 1,
+      "name": "Sal P",
+      "description": "",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "Sal P",
+          "description": ""
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      },
+      "author": "Sal P",
+      "text": "",
+      "rating": 4,
+      "approved": false,
+      "sourceUrl": ""
+    },
+    {
+      "id": "legacy-public-reviews-431c9543b5cfae3c",
+      "visible": false,
+      "sort": 2,
+      "name": "PANKAJ PATIL",
+      "description": "",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "PANKAJ PATIL",
+          "description": ""
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      },
+      "author": "PANKAJ PATIL",
+      "text": "",
+      "rating": 5,
+      "approved": false,
+      "sourceUrl": ""
+    },
+    {
+      "id": "legacy-public-reviews-6622fa1554e6065a",
+      "visible": false,
+      "sort": 3,
+      "name": "Rakesh Agrawal",
+      "description": "",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "Rakesh Agrawal",
+          "description": ""
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      },
+      "author": "Rakesh Agrawal",
+      "text": "",
+      "rating": 5,
+      "approved": false,
+      "sourceUrl": ""
+    },
+    {
+      "id": "legacy-public-reviews-3984661e7799684c",
+      "visible": false,
+      "sort": 4,
+      "name": "Anita Kulkarni",
+      "description": "",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "Anita Kulkarni",
+          "description": ""
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      },
+      "author": "Anita Kulkarni",
+      "text": "",
+      "rating": 5,
+      "approved": false,
+      "sourceUrl": ""
+    },
+    {
+      "id": "legacy-public-reviews-6b3b90782886c5b6",
+      "visible": false,
+      "sort": 5,
+      "name": "Yogesh Chaudhari",
+      "description": "",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "Yogesh Chaudhari",
+          "description": ""
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      },
+      "author": "Yogesh Chaudhari",
+      "text": "",
+      "rating": 4,
+      "approved": false,
+      "sourceUrl": ""
+    },
+    {
+      "id": "legacy-public-reviews-e024523fb7a36a83",
+      "visible": false,
+      "sort": 6,
+      "name": "Vaibhav J.",
+      "description": "",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "Vaibhav J.",
+          "description": ""
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      },
+      "author": "Vaibhav J.",
+      "text": "",
+      "rating": 5,
+      "approved": false,
+      "sourceUrl": ""
+    },
+    {
+      "id": "legacy-public-reviews-f5f49b895f9fdfb6",
+      "visible": false,
+      "sort": 7,
+      "name": "Sunita Sharma",
+      "description": "",
+      "image": "",
+      "needsTranslation": true,
+      "needsOwnerReview": true,
+      "provenance": "Read-only legacy data comparison; unverified",
+      "translations": {
+        "en": {
+          "name": "Sunita Sharma",
+          "description": ""
+        },
+        "hi": {
+          "name": "",
+          "description": ""
+        },
+        "mr": {
+          "name": "",
+          "description": ""
+        }
+      },
+      "author": "Sunita Sharma",
+      "text": "",
+      "rating": 5,
+      "approved": false,
+      "sourceUrl": ""
+    }
+  ]
+}

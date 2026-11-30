@@ -1,7 +1,7 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
-const source = fs.readFileSync('app.js', 'utf8');
+const source = fs.readFileSync('assets/js/app.js', 'utf8');
 const context = { window: {}, document: { readyState: 'loading', addEventListener() {} }, console };
 vm.createContext(context);
 vm.runInContext(source + ';window.App = HotelPremierApp;', context);

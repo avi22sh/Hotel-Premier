@@ -1,5 +1,5 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
-const c={window:{},document:{readyState:'loading',addEventListener(){}},console,URL};vm.runInNewContext(fs.readFileSync('app.js','utf8')+';window.App=HotelPremierApp;',c);
+const c={window:{},document:{readyState:'loading',addEventListener(){}},console,URL};vm.runInNewContext(fs.readFileSync('assets/js/app.js','utf8')+';window.App=HotelPremierApp;',c);
 const app=Object.create(c.window.App.prototype);
 assert.match(app.getDeliveryUrl('zomato'),/hotel-premier-bhusawal-locality\/order$/);
 assert.match(app.getDeliveryUrl('swiggy'),/rest165366$/);

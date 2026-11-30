@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin.html
 Disallow: /#admin
 
-Sitemap: https://avi22sh.github.io/Hotel-Premier/sitemap.xml
+Sitemap: https://hotelpremier.in/sitemap.xml

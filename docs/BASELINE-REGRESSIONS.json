@@ -1,0 +1,363 @@
+{
+  "createdAt": "2026-11-30T10:40:49.038Z",
+  "passed": 89,
+  "failed": [],
+  "results": [
+    {
+      "file": "admin-crm-injection-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "admin-item-commit-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "admin-local-lock-ui-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "admin-render-race-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "admin-save-reload-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "admin-table-layout-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "admin-text-edit-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "admin-upload-session-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "admin-workspace-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "appearance-menu-control-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "beverage-consolidation-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "business-content-preservation-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "child-extra-beds-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "compact-collections-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "compact-menu-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "content-studio-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "crm-navigation-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "css-structure-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "custom-group-estimator-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "dark-booking-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "delivery-routing-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "direct-publish-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "dish-photo-browser-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "dish-storage-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "dish-view-layout-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "drawer-filter-layout-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "engine-removal-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "enquiry-interaction-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "feedback-experience-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "group-stay-policy-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "guest-editor-boundary-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "guest-language-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "guest-network-race-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "guest-network-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "guest-number-share-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "guest-policy-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "guest-utility-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "image-asset-integrity-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "interface-language-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "local-edit-roundtrip-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "local-lock-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "local-publish-response-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "local-update-scope-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "menu-controls-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "menu-description-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "menu-enquiry-audit-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "menu-load-readonly-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "menu-panel-search-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "menu-publication-roundtrip-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "menu-restructure-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "menu-review-polish-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "menu-search-upgrade-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "menu-text-integrity-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "mobile-scale-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "overlay-manager-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "owner-nov27-menu-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "owner-publication-sync-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "owner-update-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "packaged-juice-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "pages-deployment-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "pasta-category-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "photo-backup-roundtrip-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "photo-blob-storage-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "photo-concurrent-save-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "photo-editor-transaction-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "photo-gallery-projection-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "photo-publication-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "photo-worker-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "property-gallery-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "public-review-injection-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "public-review-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "publication-conflict-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "publish-bundle-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "published-menu-validity-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "qr-image-safety-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "qr-print-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "responsive-image-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "review-provenance-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "room-gallery-index-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "room-photo-save-session-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "room-presentation-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "royal-release-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "section-navigation-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "service-worker-strategies-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "stay-surface-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "tariff-flow-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "text-batch-storage-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "theme-layer-contrast-regression.cjs",
+      "passed": true
+    },
+    {
+      "file": "unset-price-regression.cjs",
+      "passed": true
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
-const source=fs.readFileSync('app.js','utf8'),css=fs.readFileSync('royal.css','utf8'),html=fs.readFileSync('index.html','utf8');
+const source=fs.readFileSync('assets/js/app.js','utf8'),css=fs.readFileSync('assets/css/royal.css','utf8'),html=fs.readFileSync('index.html','utf8');
 let ratingAttribute;const radios=[1,2,3,4,5].map(value=>({value:String(value),parentElement:{classList:{toggle(){}}}}));
 const c={window:{},document:{readyState:'loading',addEventListener(){},getElementById:id=>id==='feedback-star-control'?{setAttribute(k,v){ratingAttribute=v;}}:{},querySelectorAll:()=>radios},console};
 vm.createContext(c);vm.runInContext(source+';window.App=HotelPremierApp;',c);
@@ -15,7 +15,7 @@ assert.equal(app.renderSubCategoryChips('morning-delights',[]),'','Guest subsect
 const reviews=html.slice(html.indexOf('external-review-quiet-block'),html.indexOf('<!-- 7.',html.indexOf('external-review-quiet-block')));
 assert.doesNotMatch(reviews,/zomato\.com\/search/);
 for(const asset of ['google-g','google-maps','makemytrip','goibibo-sprite','swiggy','zomato']){
- const file=`assets/brands/${asset}.png`;assert.deepEqual([...fs.readFileSync(file).subarray(0,8)],[137,80,78,71,13,10,26,10]);assert.ok(fs.readFileSync('sw.js','utf8').includes(file));
+ const file=`assets/img/brands/${asset}.png`;assert.deepEqual([...fs.readFileSync(file).subarray(0,8)],[137,80,78,71,13,10,26,10]);assert.ok(fs.readFileSync('sw.js','utf8').includes(file));
 }
 assert.equal(html,require('./public-build-helper.cjs').fallbackHTML());
 console.log('PASS: icon-only details, thali footer, five rating intensities, reduced motion, removed subsection strips and genuine local brand PNGs');

@@ -1,4 +1,4 @@
-const assert=require('node:assert/strict'),{loadMenu}=require('../tools/menu-runtime.cjs');
+const assert=require('node:assert/strict'),{loadMenu}=require('../scripts/menu-runtime.cjs');
 (async()=>{
  const {app}=await loadMenu(undefined,'tests/fixtures/menu-release-22.114.js');const find=id=>app.menuData.find(d=>d.id===id);
  for(const id of ['mc-5','mm-2','ms-2','mm-7'])assert.ok(!find(id),'Removed item is absent from the menu and Admin catalogue');

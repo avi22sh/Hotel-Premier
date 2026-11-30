@@ -16,7 +16,7 @@ const sections=Object.fromEntries(['home','stay','tariffs','dine','celebrate','e
 let saved,failSave=false;
 const context={window:{admin:{isAuthenticated:true}},console,confirm:()=>true,crypto:{randomUUID:()=> 'card-1'},localStorage:{getItem:()=>saved,setItem:(key,value)=>{if(failSave)throw Error('Storage full');saved=value;}},document:{readyState:'complete',createElement:tag=>new Element(tag),getElementById:id=>sections[id],querySelectorAll:selector=>selector.startsWith('#section-home ')?[heading]:[]}};
 vm.createContext(context);
-vm.runInContext(fs.readFileSync('content-studio.js','utf8'),context);
+vm.runInContext(fs.readFileSync('assets/js/content-studio.js','utf8'),context);
 const studio=context.window.HotelContentStudio;
 assert.equal(studio.validate({version:1,text:{},cards:[],privateData:'must not export'}).privateData,undefined);
 (async()=>{

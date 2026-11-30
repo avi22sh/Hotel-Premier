@@ -4,7 +4,7 @@ const nodes=[{nodeValue:'Save changes',parentElement:parent()},{nodeValue:'Arriv
 const field={value:'Private guest name',attrs:{placeholder:'Full name'},closest:()=>null,hasAttribute(k){return k in this.attrs;},getAttribute(k){return this.attrs[k];},setAttribute(k,v){this.attrs[k]=v;}};
 const root={querySelectorAll:()=>[field]};
 const c={window:{},document:{readyState:'loading',addEventListener(){},createTreeWalker(){let i=0;return{nextNode:()=>nodes[i++]||null};}},console};vm.createContext(c);
-const files=['data/translations.js','data/menu-data.js','data/interface-copy.js','data/guest-localization.js','admin-localization.js'];
+const files=['assets/js/legacy/translations.js','assets/js/legacy/menu-data.js','assets/js/legacy/interface-copy.js','assets/js/legacy/guest-localization.js','assets/js/admin-localization.js'];
 for(const f of files)vm.runInContext(fs.readFileSync(f,'utf8'),c);
 const rows=c.window.HOTEL_PREMIER_INTERFACE_COPY,language=c.window.HotelGuestLanguage,i18n=c.window.HOTEL_PREMIER_I18N;
 assert.ok(rows.length>550);for(const row of rows){assert.equal(row.length,3);assert.match(row[1],/[\u0900-\u097f]/,row[0]);assert.match(row[2],/[\u0900-\u097f]/,row[0]);}
@@ -20,9 +20,9 @@ for(const lang of ['hi','mr']){
  assert.match(nodes[0].nodeValue,/[\u0900-\u097f]/);assert.equal(nodes[1].nodeValue,'Arrival date');assert.equal(field.value,'Private guest name');assert.equal(nodes[2].parentElement.attrs.value,'Room only');
 }
 i18n.currentLang='en';c.window.HotelAdminLanguage.sync(root);assert.equal(nodes[0].nodeValue,'Save changes');assert.equal(field.attrs.placeholder,'Full name');assert.equal(JSON.stringify(menu),original);
-const html=fs.readFileSync('index.html','utf8');assert.ok(html.indexOf('src="data/menu-data.js')<html.indexOf('src="data/guest-localization.js'));
+const html=fs.readFileSync('index.html','utf8');assert.ok(html.indexOf('src="assets/js/legacy/menu-data.js')<html.indexOf('src="assets/js/legacy/guest-localization.js'));
 assert.equal(i18n.translations.en.eventsBadge,'','Removed event badge must remain intentionally blank');
-const css=fs.readFileSync('theme-tokens.css','utf8').split('/* Champagne glass')[1];assert.ok(css);assert.doesNotMatch(css,/body\.theme-dark/);assert.match(css,/forced-colors/);assert.doesNotMatch(css,/animation\s*:/);
+const css=fs.readFileSync('assets/css/theme-tokens.css','utf8').split('/* Champagne glass')[1];assert.ok(css);assert.doesNotMatch(css,/body\.theme-dark/);assert.match(css,/forced-colors/);assert.doesNotMatch(css,/animation\s*:/);
 // SSIDs and passwords can coincide with ordinary translated words: preserve their exact bytes.
 const wifiNodes=[['First floor','.guest-network-ssid'],['Your room','.guest-network-secret'],['Choose your area','']].map(([nodeValue,selector])=>({nodeValue,parentElement:{tagName:'SPAN',closest:excluded=>selector&&excluded.includes(selector)?{}:null}}));
 c.document.documentElement={};c.document.createTreeWalker=()=>{let n=0;return {nextNode:()=>wifiNodes[n++]||null};};

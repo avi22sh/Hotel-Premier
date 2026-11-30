@@ -11,7 +11,7 @@ class Element {
 const requests=[],body=new Element('body'),copied=[];let denyCopy=false;
 const context={URL,URLSearchParams,TextEncoder,AbortSignal,navigator:{clipboard:{async writeText(value){if(denyCopy)throw Error('Clipboard unavailable');copied.push(value);}}},window:{addEventListener(){}},document:{body,addEventListener(){},createElement:tag=>new Element(tag),getElementById:id=>body.children.find(e=>e.id===id)},fetch:(url,options)=>new Promise(resolve=>requests.push({url:String(url),options,resolve}))};
 vm.createContext(context);
-const source=fs.readFileSync('guest-network.js','utf8').replace("apiBase: ''","apiBase: 'https://fixture.invalid/access/'");
+const source=fs.readFileSync('assets/js/guest-network.js','utf8').replace("apiBase: ''","apiBase: 'https://fixture.invalid/access/'");
 vm.runInContext(source,context);const api=context.window.HotelGuestNetwork;
 const flatten=node=>[node.textContent,...node.children.map(flatten)].join(' ');
 const find=(node,cls)=>node.className===cls?node:node.children.map(child=>find(child,cls)).find(Boolean);
