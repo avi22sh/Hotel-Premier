@@ -1,5 +1,5 @@
 // Public, consented reviews only. Never read private CRM or guest contact data.
-document.addEventListener('DOMContentLoaded', async () => {
+async function renderHotelPublicReviews(provided) {
   const grid = document.getElementById('public-review-grid');
   const status = document.getElementById('public-review-status');
   if (!grid || !status) return;
@@ -56,4 +56,6 @@ document.addEventListener('DOMContentLoaded', async () => {
   } catch (_) {
     status.textContent = 'Guest reviews are unavailable here for now. Explore our hotel listings below.';
   }
-});
+}
+document.addEventListener('DOMContentLoaded',()=>renderHotelPublicReviews());
+if(typeof window!=='undefined')window.HotelPublicReviews={refresh:renderHotelPublicReviews};

@@ -219,7 +219,7 @@ class HotelPremierAdmin {
     const btnOpen = node('button', 'btn-primary', '⚡ Open Quick Edit Hub');
     btnOpen.type = 'button';
     btnOpen.addEventListener('click', () => this.switchTab('quick-edit'));
-    const btnPub = node('button', 'btn-secondary', '🚀 1-Click Live Publish');
+    const btnPub = node('button', 'btn-secondary', '🚀 Backup & Publish');
     btnPub.type = 'button';
     btnPub.addEventListener('click', () => window.HotelDirectPublisher?.publish());
     hubActions.append(btnOpen, btnPub);
@@ -337,7 +337,7 @@ class HotelPremierAdmin {
         </p>
       </div>
       <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:8px;">
-        <button type="button" class="btn-primary" style="padding:8px 14px; font-size:0.85rem; font-weight:700;" onclick="window.HotelDirectPublisher ? window.HotelDirectPublisher.publish() : null">🚀 1-Click Live Publish</button>
+        <button type="button" class="btn-primary" style="padding:8px 14px; font-size:0.85rem; font-weight:700;" onclick="window.HotelDirectPublisher ? window.HotelDirectPublisher.publish() : null">🚀 Backup & Publish</button>
         <button type="button" class="btn-secondary" style="padding:8px 12px; font-size:0.85rem;" onclick="window.HotelDirectPublisher ? window.HotelDirectPublisher.openSettings() : null">⚙️ GitHub Token &amp; Settings</button>
         <button type="button" class="btn-secondary" style="padding:8px 12px; font-size:0.85rem;" onclick="window.HotelPublishBundle ? window.HotelPublishBundle.export().catch(e=>window.app.showToast(e.message,'error')) : null">📥 Download Backup</button>
       </div>
@@ -1140,7 +1140,7 @@ class HotelPremierAdmin {
           if (this.currentTab === 'photos') this.renderPhotoLibrary(document.getElementById('admin-tab-content'));
           else this.filterAdminDishes();
         }
-        window.app.showToast(`Photo saved for "${variant.name}". Tap "Publish" to go live.`, 'success');
+        window.app.showToast(`Photo saved for "${variant.name}". Open Publish to review changes and release status.`, 'success');
         return true;
       }
 
@@ -1149,7 +1149,7 @@ class HotelPremierAdmin {
       if(window.app.currentCategory&&window.app.currentCategory!=='all')await window.app.renderSectionSlideshow(window.app.currentCategory);
       window.dispatchEvent(new CustomEvent('hp-media-updated',{detail:{dishId:dish.id,image:dish.image}}));
       if(request===this.previewRequestId){this.closeImageModal();if(this.currentTab==='photos')this.renderPhotoLibrary(document.getElementById('admin-tab-content'));else this.filterAdminDishes();}
-      window.app.showToast('Photo saved. Tap "Publish to Live Site" to go live.','success');return true;
+      window.app.showToast('Photo saved. Open Publish to review changes and release status.','success');return true;
     }catch(error){window.app.showToast(error.message||'Not saved. The earlier photo has been kept.','error');return false;}
     finally{this.savingDishPhoto=false;if(save)save.disabled=false;}
   }
@@ -2781,17 +2781,17 @@ class HotelPremierAdmin {
           </div>
         </div>
 
-        <!-- 1-Click Live Publish Section -->
+        <!-- Backup & Publish Section -->
         <section class="local-publish-card direct-publish-featured-card">
           <div class="direct-publish-card-header">
             <div>
               <span class="direct-publish-badge">⚡ Automated · No Agent Required</span>
-              <h4 style="margin: 6px 0 4px; font-size: 1.15rem; color: var(--accent);">🚀 1-Click Live Website Publish</h4>
+              <h4 style="margin: 6px 0 4px; font-size: 1.15rem; color: var(--accent);">🚀 Reviewed Website Publish</h4>
             </div>
           </div>
-          <p>Publishes all your modified dish prices, names, photos, room rates, and slides directly to GitHub Pages for all guests with a single tap. No need to download files or run manual scripts.</p>
+          <p>Saves public content through the owner repository connection when the release gate is open. Guest/CRM data stays private. Production checks and approval are still required.</p>
           <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:12px;">
-            <button type="button" class="btn-primary" style="padding:10px 18px; font-weight:700; font-size:0.95rem;" onclick="window.HotelDirectPublisher.publish()">🚀 Publish All Changes to Live Website Now</button>
+            <button type="button" class="btn-primary" style="padding:10px 18px; font-weight:700; font-size:0.95rem;" onclick="window.HotelDirectPublisher.publish()">🚀 Review & Publish Public Content</button>
             <button type="button" class="btn-secondary" style="padding:10px 14px;" onclick="window.HotelDirectPublisher.openSettings()">⚙️ Remote Settings & Token</button>
             <button type="button" class="btn-secondary" style="padding:10px 14px;" onclick="window.HotelPublishBundle.export().catch(error=>window.app.showToast(error.message,'error'))">📥 Download File Backup</button>
           </div>

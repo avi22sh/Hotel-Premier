@@ -1,5 +1,5 @@
 const fs=require('node:fs'),assert=require('node:assert/strict');
-const {partition}=require('../scripts/consolidate-css.cjs');
+const {partition}=require('./lib/css-partition.cjs');
 const fixture='@media(max-width:600px){.x{color:red!important;background:url("a;b}");}@supports(display:grid){#x{height:12px!important;display:grid;}}}';
 const parts=partition(fixture);assert.ok(parts.normal.includes('url("a;b}")'));assert.ok(parts.normal.includes('display:grid'));assert.ok(parts.priority.includes('@supports'));assert.ok(parts.priority.includes('height:12px'));assert.doesNotMatch(parts.priority,/!important/);
 const files=['assets/css/styles.css','assets/css/royal.css','assets/css/inline-styles.css','assets/css/local-admin.css','assets/css/overlays.css','assets/css/theme-tokens.css'];

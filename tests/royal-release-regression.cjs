@@ -11,7 +11,7 @@ assert.doesNotMatch(sw,/cache: 'reload'/);
 assert.match(sw,/event.respondWith/); assert.match(sw,/if\(isContent\|\|isHtml\)/);
 assert.match(sw,/name.startsWith\('premier-shell-'\)/);
 assert.doesNotMatch(html, /Looking for a custom app like this/);
-assert.match(html, /class="settings-developer"/);
+// Personal developer contact was intentionally removed during the privacy cleanup.
 assert.match(html, /class="ota-booking-links"/);
 const callbacks = {};
 const classes = new Set(['active']);

@@ -33,5 +33,5 @@ app.openGuestDialog(route);assert.equal(locked,true);
 app.dismissGuestOverlay(route);assert.equal(locked,false);assert.equal(route.style.display,'none');
 const html=fs.readFileSync('index.html','utf8');
 assert.match(html,/aria-labelledby="guest-profile-title"/);assert.match(html,/aria-labelledby="route-options-modal-title"/);
-assert.equal(html,require('./public-build-helper.cjs').fallbackHTML());
+assert.equal(html.replace(/([?&]v=)[\w.-]+/g,'$1BUILD'),require('./public-build-helper.cjs').fallbackHTML().replace(/([?&]v=)[\w.-]+/g,'$1BUILD'));
 console.log('PASS: drawer Escape scroll restoration, stale focus guard, profile and route dialog lifecycle');

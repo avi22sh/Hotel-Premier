@@ -1,0 +1,72 @@
+name: Gated production release
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: hotel-production
+  cancel-in-progress: false
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Explain release gate
+        env:
+          GO_LIVE: ${{ vars.GO_LIVE }}
+        run: |
+          if [ "$GO_LIVE" != "true" ]; then
+            echo "Deployment skipped: release gate closed."
+          else
+            echo "Release requested; preflight and production approval remain mandatory."
+          fi
+  preflight:
+    if: vars.GO_LIVE == 'true' && github.ref == 'refs/heads/main'
+    needs: gate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm run build
+        env:
+          GO_LIVE: 'true'
+      - run: npm run preflight
+        env:
+          GO_LIVE: 'true'
+          GITHUB_TOKEN: ${{ github.token }}
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    if: vars.GO_LIVE == 'true' && github.ref == 'refs/heads/main'
+    needs: preflight
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: production
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Recheck gate, current main and batch after approval
+        run: node scripts/preflight.cjs --deploy-recheck
+        env:
+          GO_LIVE: ${{ vars.GO_LIVE }}
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Deploy approved public artifact
+        id: deployment
+        uses: actions/deploy-pages@v4

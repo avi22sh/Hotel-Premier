@@ -839,6 +839,8 @@ class HotelPremierApp {
     }
   }
 
+  getWhatsAppNumber(){return String(window.HOTEL_PREMIER_HOTEL_DATA?.hotelInfo?.whatsapp||'').replace(/\D/g,'');}
+
   // ==================== MULTILINGUAL SYSTEM ====================
   setLanguage(lang) {
     if (lang !== 'en' && lang !== 'hi' && lang !== 'mr') return;
@@ -3418,7 +3420,7 @@ class HotelPremierApp {
       'Estimate: ₹'+q.finalPrice.toLocaleString('en-IN')+' using published double-occupancy room tariffs',
       'Please check availability, room allocation and final charges. This is an enquiry, not a confirmed booking.'
     ].filter(Boolean).join('\n');
-    const waUrl = 'https://wa.me/919325375802?text=' + encodeURIComponent(message);
+    const waUrl = 'https://wa.me/'+this.getWhatsAppNumber()+'?text=' + encodeURIComponent(message);
     const waWin = window.open(waUrl, '_blank', 'noopener,noreferrer');
     if (!waWin || waWin.closed || typeof waWin.closed === 'undefined') {
       window.location.href = waUrl;
@@ -3542,7 +3544,7 @@ class HotelPremierApp {
       `⏰ *Timing:* Lunch Party (12:00 PM – 3:00 PM Only • Strictly Subject to Availability)%0A` +
       `---------------------------------------%0A` +
       `Hello Hotel Premier Management, I want to book/inquire about this event package for our upcoming gathering. Please share date availability and booking details!`;
-    const whatsappUrl = `https://api.whatsapp.com/send?phone=919325375802&text=${msg}`;
+    const whatsappUrl = `https://api.whatsapp.com/send?phone=${this.getWhatsAppNumber()}&text=${msg}`;
     window.open(whatsappUrl, '_blank');
   }
 
@@ -3636,7 +3638,7 @@ class HotelPremierApp {
               <button type="button" class="${btnClass}" id="btn-toggle-${item.id}" onclick="window.app ? window.app.toggleDecorAddon('${item.id}') : null">
                 <span>${btnLabel}</span>
               </button>
-              <a href="https://api.whatsapp.com/send?phone=919325375802&text=${encodeURIComponent('Hello Hotel Premier Management, I want to inquire about custom decoration/AV supplies: ' + item.title + ' (' + item.priceDisplay + ')')}" target="_blank" class="btn-decor-inquire">
+              <a href="https://api.whatsapp.com/send?phone=${this.getWhatsAppNumber()}&text=${encodeURIComponent('Hello Hotel Premier Management, I want to inquire about custom decoration/AV supplies: ' + item.title + ' (' + item.priceDisplay + ')')}" target="_blank" class="btn-decor-inquire">
                 <span>💬 Inquire</span>
               </a>
             </div>
@@ -3845,7 +3847,7 @@ class HotelPremierApp {
       `---------------------------------------%0A` +
       `Hello Hotel Premier Management, please check lunch/event availability and confirm our dining reservation!`;
 
-    const whatsappUrl = `https://api.whatsapp.com/send?phone=919325375802&text=${msg}`;
+    const whatsappUrl = `https://api.whatsapp.com/send?phone=${this.getWhatsAppNumber()}&text=${msg}`;
     window.open(whatsappUrl, '_blank');
   }
 
@@ -4019,7 +4021,7 @@ class HotelPremierApp {
       `---------------------------------------%0A` +
       `📍 *Address:* Near Nahata College, Saket Soc, Jamner Road, Bhusawal - 425 201%0A` +
       `🚆 *Landmark:* Approx. 3 km from Bhusawal Railway Junction%0A` +
-      `📞 *Contact:* 09325375802 (Primary) / 09370848917 / (02582) 240422%0A` +
+      `📞 *Contact:* ${(window.HOTEL_PREMIER_HOTEL_DATA?.hotelInfo?.phones||[]).join(' / ')}%0A` +
       `🗺️ *Live Google Maps Directions Link:*%0A${encodeURIComponent(mapsUrl)}%0A` +
       `---------------------------------------%0A` +
       `Please drive safely to Hotel Premier Bhusawal!`;
@@ -4784,7 +4786,7 @@ class HotelPremierApp {
     const guests = Number(value('guests'));
     if (!Number.isInteger(guests) || guests < 1 || guests > 40 || !this.formatArrivalTime(value('time'))) { this.showToast('Please check the guest count and preferred time.','warning'); return; }
     const message = `HOTEL PREMIER — RESTAURANT EVENT ENQUIRY\nOccasion: ${value('type')}\nVenue: Inside Pride Pure Veg AC Restaurant only\nPreferred date: ${value('date')}\nPreferred time: ${this.formatArrivalTime(value('time'))}\nGuests: ${guests} (restaurant maximum: 40)\nName: ${value('name')}\nMobile: ${phone}\nFood preferences: ${value('food') || 'To be discussed'}\nRequests: ${value('notes') || 'None specified'}\nPlease confirm restaurant availability, menu, setup and final charges. This is an enquiry, not a confirmed booking.`;
-    const waUrl = `https://wa.me/919325375802?text=${encodeURIComponent(message)}`;
+    const waUrl = `https://wa.me/${this.getWhatsAppNumber()}?text=${encodeURIComponent(message)}`;
     const waWin = window.open(waUrl, '_blank', 'noopener,noreferrer');
     if (!waWin || waWin.closed || typeof waWin.closed === 'undefined') {
       window.location.href = waUrl;
@@ -4915,7 +4917,8 @@ class HotelPremierApp {
     const extraBedRate = (mealPlan === 'CP') ? 500 : 300;
 
     const grossEstimate = (roomTariffPerNight + (extraBeds * extraBedRate)) * nights;
-    const directDiscount = Math.min(200, grossEstimate);
+    const benefit=window.HotelPublicContent?.data?.offers?.items?.find(r=>r.id==='direct-guest-benefit');
+    const directDiscount = Math.min(benefit?(benefit.visible?Number(benefit.amount)||0:0):200, grossEstimate);
     const totalEstimate = Math.max(0, grossEstimate - directDiscount);
 
     const roomNameEl = document.getElementById('booking-summary-room-name');
@@ -5062,13 +5065,13 @@ class HotelPremierApp {
       msg += `🧒 *Complimentary Extra Beds (ages 5–10 inclusive):* ${estimate.childExtraBeds}\nChildren's meals: please confirm charges separately.\n`;
     }
     msg += `💰 *Standard Tariff:* ₹ ${estimate.grossEstimate.toLocaleString('en-IN')}/-\n`;
-    msg += `🎁 *Direct PWA Guest Privilege (Flat ₹200 Off):* -₹ ${estimate.directDiscount.toLocaleString('en-IN')}/-\n`;
+    msg += `🎁 *Direct PWA Guest Privilege:* -₹ ${estimate.directDiscount.toLocaleString('en-IN')}/-\n`;
     msg += `✨ *Estimated Total:* ₹ ${estimate.totalEstimate.toLocaleString('en-IN')}/- (Inclusive of all taxes; hotel to confirm occupancy and final rate)\n`;
     msg += `--------------------------------------------------\n`;
     msg += `Please check availability and confirm the final rate and stay details. This is an enquiry, not a confirmed reservation. Thank you!`;
 
     const encoded = encodeURIComponent(msg);
-    const waUrl = `https://wa.me/919325375802?text=${encoded}`;
+    const waUrl = `https://wa.me/${this.getWhatsAppNumber()}?text=${encoded}`;
     const waWin = window.open(waUrl, '_blank', 'noopener,noreferrer');
     if (!waWin || waWin.closed || typeof waWin.closed === 'undefined') {
       window.location.href = waUrl;
@@ -5381,11 +5384,14 @@ class HotelPremierApp {
 
 // Global bootstrap
 async function initializeHotelPremierApp() {
-  if(window.HotelContentReady)await window.HotelContentReady;
+  const startup=document.getElementById('content-startup-status');
+  try{if(window.HotelContentReady)await window.HotelContentReady;}catch(_){if(startup)startup.textContent='Content could not load. Please reconnect and refresh.';return;}
   if (!window.app) {
     window.app = new HotelPremierApp();
     await window.app.ready;
     await window.HotelPublicContent?.afterStartup?.();
+    if(startup)startup.remove();
+    document.documentElement.setAttribute('data-app-state','ready');
   }
 }
 

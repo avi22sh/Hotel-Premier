@@ -44,7 +44,8 @@
       "deluxeTwinBeds": 8
     },
     "website": "https://hotelpremier.in/",
-    "logo": "assets/img/premier-original-logo.png"
+    "logo": "assets/img/premier-original-logo.png",
+    "email": "hotelpremierbsl@gmail.com"
   },
   "translations": {
     "en": {
@@ -359,5 +360,10 @@
         }
       }
     }
-  ]
+  ],
+  "socialLinks": {
+    "facebook": "",
+    "instagram": "",
+    "youtube": ""
+  }
 }

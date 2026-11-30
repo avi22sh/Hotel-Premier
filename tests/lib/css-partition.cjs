@@ -50,6 +50,5 @@ function partition(source) {
  }
  return {normal,priority};
 }
-function migrate(file){const css=fs.readFileSync(file,'utf8');if(css.startsWith('/* Consolidated cascade'))throw Error('CSS is already consolidated.');const parts=partition(css);fs.writeFileSync(file,'/* Consolidated cascade: component styles, extracted inline styles, then legacy priority rules. */\n@layer premier-base, premier-inline, premier-priority;\n@layer premier-base {\n'+parts.normal+'\n}\n@layer premier-priority {\n'+parts.priority+'\n}\n');}
-if(require.main===module){if(!process.argv.includes('--apply'))throw Error('Use --apply for the one-time migration.');for(const file of ['assets/css/styles.css','assets/css/royal.css'])migrate(file);}
+
 module.exports={partition,splitTop};

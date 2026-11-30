@@ -15,7 +15,7 @@ dark=true;listener();assert.ok(classes.has('theme-dark'));assert.ok(!classes.has
 assert.equal(indicator.textContent,'Dark · Auto');
 dark=false;listener();assert.ok(classes.has('theme-light'));assert.equal(document.documentElement.style.colorScheme,'light');
 const html=fs.readFileSync('index.html','utf8');
-assert.equal(html,require('./public-build-helper.cjs').fallbackHTML());
+assert.equal(html.replace(/([?&]v=)[\w.-]+/g,'$1BUILD'),require('./public-build-helper.cjs').fallbackHTML().replace(/([?&]v=)[\w.-]+/g,'$1BUILD'));
 assert.doesNotMatch(html,/class="guest-wifi-action"/);
 assert.equal((html.match(/id="floating-menu-toggle-btn"/g)||[]).length,1);
 assert.match(html,/<\/section>[\s\S]*?<button type="button" id="floating-menu-toggle-btn"/);

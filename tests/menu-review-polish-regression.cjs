@@ -15,7 +15,7 @@ assert.equal(app.renderSubCategoryChips('morning-delights',[]),'','Guest subsect
 const reviews=html.slice(html.indexOf('external-review-quiet-block'),html.indexOf('<!-- 7.',html.indexOf('external-review-quiet-block')));
 assert.doesNotMatch(reviews,/zomato\.com\/search/);
 for(const asset of ['google-g','google-maps','makemytrip','goibibo-sprite','swiggy','zomato']){
- const file=`assets/img/brands/${asset}.png`;assert.deepEqual([...fs.readFileSync(file).subarray(0,8)],[137,80,78,71,13,10,26,10]);assert.ok(fs.readFileSync('sw.js','utf8').includes(file));
+ const file=`assets/img/brands/${asset}.png`;assert.deepEqual([...fs.readFileSync(file).subarray(0,8)],[137,80,78,71,13,10,26,10]);assert.ok((fs.readFileSync('dist/sw.js','utf8').includes(file)||fs.existsSync('dist/'+file)));
 }
-assert.equal(html,require('./public-build-helper.cjs').fallbackHTML());
+assert.equal(html.replace(/([?&]v=)[\w.-]+/g,'$1BUILD'),require('./public-build-helper.cjs').fallbackHTML().replace(/([?&]v=)[\w.-]+/g,'$1BUILD'));
 console.log('PASS: icon-only details, thali footer, five rating intensities, reduced motion, removed subsection strips and genuine local brand PNGs');

@@ -18,11 +18,11 @@
         },
         "hi": {
           "name": "नाश्ता एवं सैंडविच",
-          "description": "Poori Bhaji, Chole Bhature, Stuffed Parathas, Club Sandwiches & Poha"
+          "description": "Poori Bhaji, Chole Bhature, Parathe, Sandwiches aur Poha"
         },
         "mr": {
           "name": "सकाळचा नाश्ता व सँडविच",
-          "description": "Poori Bhaji, Chole Bhature, Stuffed Parathas, Club Sandwiches & Poha"
+          "description": "Poori Bhaji, Chole Bhature, Parathe, Sandwiches आणि पोहे"
         }
       }
     },
@@ -43,11 +43,11 @@
         },
         "hi": {
           "name": "गर्मागर्म चाय, कॉफ़ी व दूध",
-          "description": "Special Masala Tea, Filter Coffee, Bournvita & Hot Milk"
+          "description": "Special Masala Chai, Filter Coffee, Bournvita aur Hot Milk"
         },
         "mr": {
           "name": "गरमागरम चहा, कॉफी व दूध",
-          "description": "Special Masala Tea, Filter Coffee, Bournvita & Hot Milk"
+          "description": "Special Masala Chaha, Filter Coffee, Bournvita आणि गरम दूध"
         }
       }
     },
@@ -68,11 +68,11 @@
         },
         "hi": {
           "name": "चटपटे स्नैक्स एवं पकोड़े",
-          "description": "Veg/Paneer/Cheese Pakoda, Finger Chips, Chana Garlic Roast & Chaat"
+          "description": "Paneer/Cheese Pakode, French Fries, Chana Garlic Roast"
         },
         "mr": {
           "name": "चटपटीत स्नॅक्स व भजी",
-          "description": "Veg/Paneer/Cheese Pakoda, Finger Chips, Chana Garlic Roast & Chaat"
+          "description": "Paneer/Cheese भजी, French Fries, Chana Garlic Roast"
         }
       }
     },
@@ -93,11 +93,11 @@
         },
         "hi": {
           "name": "प्रीमियर सूप",
-          "description": "Manchow, Hot & Sour, Cream of Tomato, Sweetcorn & Lemon Coriander"
+          "description": "Manchow, Hot & Sour, Tomato Soup, Sweetcorn"
         },
         "mr": {
           "name": "प्रीमियर सूप",
-          "description": "Manchow, Hot & Sour, Cream of Tomato, Sweetcorn & Lemon Coriander"
+          "description": "Manchow, Hot & Sour, Tomato Soup, Sweetcorn"
         }
       }
     },
@@ -118,11 +118,11 @@
         },
         "hi": {
           "name": "इंडो-चाइनीज़ स्टार्टर्स",
-          "description": "Chinese Platter, Paneer Chilly, Spring Rolls, Manchurian & Crispy Corn"
+          "description": "Paneer Chilli, Manchurian, Spring Rolls, Chinese Platter"
         },
         "mr": {
           "name": "इंडो-चायनीज स्टार्टर्स",
-          "description": "Chinese Platter, Paneer Chilly, Spring Rolls, Manchurian & Crispy Corn"
+          "description": "Paneer Chilli, Manchurian, Spring Rolls, Chinese Platter"
         }
       }
     },
@@ -143,11 +143,11 @@
         },
         "hi": {
           "name": "पास्ता",
-          "description": "Chilli Chinese Pasta & Desi Masala Pasta"
+          "description": "चिली चाइनीज़ पास्ता और देसी मसाला पास्ता"
         },
         "mr": {
           "name": "पास्ता",
-          "description": "Chilli Chinese Pasta & Desi Masala Pasta"
+          "description": "चिली चायनीज पास्ता आणि देसी मसाला पास्ता"
         }
       }
     },
@@ -168,11 +168,11 @@
         },
         "hi": {
           "name": "तंदूरी कबाब एवं टिक्का",
-          "description": "Tandoori Platter, Paneer Tikka, Reshmi Kabab, Hara Bhara & Shawarma"
+          "description": "Tandoori Platter, Paneer Tikka, Reshmi Kabab, Hara Bhara"
         },
         "mr": {
           "name": "तंदूर कबाब व टिक्का",
-          "description": "Tandoori Platter, Paneer Tikka, Reshmi Kabab, Hara Bhara & Shawarma"
+          "description": "Tandoori Platter, Paneer Tikka, Reshmi Kabab, Hara Bhara"
         }
       }
     },
@@ -193,11 +193,11 @@
         },
         "hi": {
           "name": "फ्राइड राइस एवं नूडल्स",
-          "description": "Triple Schezwan Rice, Hakka Noodles, Manchurian Noodles & Fried Rice"
+          "description": "Triple Schezwan Rice, Hakka Noodles, Fried Rice"
         },
         "mr": {
           "name": "फ्राईड राईस व नूडल्स",
-          "description": "Triple Schezwan Rice, Hakka Noodles, Manchurian Noodles & Fried Rice"
+          "description": "Triple Schezwan Rice, Hakka Noodles, Fried Rice"
         }
       }
     },
@@ -218,11 +218,11 @@
         },
         "hi": {
           "name": "स्वादिष्ट सब्ज़ियां",
-          "description": "Khandeshi Shev Bhaji, Kaju Curry, Veg Kadai, Veg Handi & Kolhapuri"
+          "description": "शेव भाजी (खान्देशी), काजू करी, वेज हांडी, कोल्हापुरी"
         },
         "mr": {
           "name": "चवदार भाज्या",
-          "description": "Khandeshi Shev Bhaji, Kaju Curry, Veg Kadai, Veg Handi & Kolhapuri"
+          "description": "शेव भाजी (खान्देशी), काजू करी, व्हेज हांडी, कोल्हापुरी"
         }
       }
     },
@@ -243,11 +243,11 @@
         },
         "hi": {
           "name": "लज़ीज़ कोफ़्ता",
-          "description": "Malai Kofta, Nargisi Kofta, Veg Sunrise Kofta & Cheese Kofta"
+          "description": "Malai Kofta, Cheese Kofta, Paneer Kofta"
         },
         "mr": {
           "name": "चवदार कोफ्ता",
-          "description": "Malai Kofta, Nargisi Kofta, Veg Sunrise Kofta & Cheese Kofta"
+          "description": "Malai Kofta, Cheese Kofta, Paneer Kofta"
         }
       }
     },
@@ -268,11 +268,11 @@
         },
         "hi": {
           "name": "शाही पनीर व्यंजन",
-          "description": "Paneer Butter Masala, Paneer Tikka Masala, Paneer Angara & Bhurji"
+          "description": "Paneer Tikka Masala, Butter Masala, Handi, Bhurji"
         },
         "mr": {
           "name": "शाही पनीर डिशेस",
-          "description": "Paneer Butter Masala, Paneer Tikka Masala, Paneer Angara & Bhurji"
+          "description": "Paneer Tikka Masala, Butter Masala, Handi, Bhurji"
         }
       }
     },
@@ -293,11 +293,11 @@
         },
         "hi": {
           "name": "दाल का ज़ायका",
-          "description": "Dal Tadka in Pure Desi Ghee, Dal Fry, Dal Maharani & Kadhi Pakoda"
+          "description": "Dal Fry, Dal Tadka (Desi Ghee), Dal Maharani, Punjabi Kadhi"
         },
         "mr": {
           "name": "डाळ व कढी",
-          "description": "Dal Tadka in Pure Desi Ghee, Dal Fry, Dal Maharani & Kadhi Pakoda"
+          "description": "Dal Fry, Dal Tadka (Desi Ghee), Dal Maharani, Punjabi Kadhi"
         }
       }
     },
@@ -318,11 +318,11 @@
         },
         "hi": {
           "name": "सलाद, रायता एवं पापड़",
-          "description": "Green Salad, Boondi Raita, Pineapple Raita, Nagli & Urad Papad"
+          "description": "Green Salad, Boondi Raita, Roasted/Fried Papad"
         },
         "mr": {
           "name": "सॅलड, रायता व पापड",
-          "description": "Green Salad, Boondi Raita, Pineapple Raita, Nagli & Urad Papad"
+          "description": "Green Salad, Boondi Raita, Roasted/Fried Papad"
         }
       }
     },
@@ -343,11 +343,11 @@
         },
         "hi": {
           "name": "तंदूरी रोटी एवं नान",
-          "description": "Butter Naan, Garlic Naan, Cheese Naan, Laccha Paratha & Missi Roti"
+          "description": "Tandoori Roti, Butter Naan, Garlic Naan, Roti Basket"
         },
         "mr": {
           "name": "तंदूरी रोटी व नान",
-          "description": "Butter Naan, Garlic Naan, Cheese Naan, Laccha Paratha & Missi Roti"
+          "description": "Tandoori Roti, Butter Naan, Garlic Naan, Roti Basket"
         }
       }
     },
@@ -368,11 +368,11 @@
         },
         "hi": {
           "name": "बासमती राइस एवं बिरयानी",
-          "description": "Veg Dum Biryani, Hyderabadi Biryani, Paneer Tikka Biryani & Jeera Rice"
+          "description": "Veg Dum Biryani, Hyderabadi Biryani, Jeera Rice, Dal Khichdi"
         },
         "mr": {
           "name": "बासमती राईस व बिर्याणी",
-          "description": "Veg Dum Biryani, Hyderabadi Biryani, Paneer Tikka Biryani & Jeera Rice"
+          "description": "Veg Dum Biryani, Hyderabadi Biryani, Jeera Rice, Dal Khichdi"
         }
       }
     },
@@ -393,11 +393,11 @@
         },
         "hi": {
           "name": "प्रीमियर रॉयल थालियाँ (स्विगी व ज़ोमैटो)",
-          "description": "Swiggy & Zomato exclusive complete thali platters: Mini Thali, Pride Signature, Maharaja Grand Feast & Indo-Chinese Wok Thali"
+          "description": "स्विगी व ज़ोमैटो पर विशेष रूप से उपलब्ध स्वादिष्ट, सम्पूर्ण एवं पौष्टिक प्रीमियर थालियाँ"
         },
         "mr": {
           "name": "प्रीमियर रॉयल थाळी (स्विगी व झोमॅटो)",
-          "description": "Swiggy & Zomato exclusive complete thali platters: Mini Thali, Pride Signature, Maharaja Grand Feast & Indo-Chinese Wok Thali"
+          "description": "झोमॅटो व स्विगीवर विशेष उपलब्ध चविष्ट, परिपूर्ण आणि रुचकर प्रीमियर थाळी"
         }
       }
     },
@@ -418,11 +418,11 @@
         },
         "hi": {
           "name": "मीठी यादें (डेज़र्ट)",
-          "description": "Traditional Indian sweets, ice cream scoops and signature sundaes"
+          "description": "Gulab Jamun, Rasgulla, Hot Chocolate Fudge"
         },
         "mr": {
           "name": "मिष्टान्न (डेझर्ट)",
-          "description": "Traditional Indian sweets, ice cream scoops and signature sundaes"
+          "description": "Gulab Jamun, Rasgulla, Hot Chocolate Fudge"
         }
       }
     },
@@ -443,11 +443,11 @@
         },
         "hi": {
           "name": "प्रीमियम आइसक्रीम",
-          "description": "Butterscotch, Vanilla Bean, Chocolate, Kaju Draksh & Afghan Dry Fruit"
+          "description": "Butterscotch, Kaju Draksh, Chocolate, Vanilla"
         },
         "mr": {
           "name": "प्रीमियम आईस्क्रीम",
-          "description": "Butterscotch, Vanilla Bean, Chocolate, Kaju Draksh & Afghan Dry Fruit"
+          "description": "Butterscotch, Kaju Draksh, Chocolate, Vanilla"
         }
       }
     },
@@ -468,11 +468,11 @@
         },
         "hi": {
           "name": "मॉकटेल",
-          "description": "Blue Lagoon, Fruit Punch, Green Goddess & Sunrise"
+          "description": "Blue Lagoon, Fruit Punch, Virgin Mojito, Sunrise"
         },
         "mr": {
           "name": "एक्झॉटिक मॉकतेल",
-          "description": "Blue Lagoon, Fruit Punch, Green Goddess & Sunrise"
+          "description": "Blue Lagoon, Fruit Punch, Virgin Mojito, Sunrise"
         }
       }
     },
@@ -493,11 +493,11 @@
         },
         "hi": {
           "name": "मिल्कशेक एवं मस्तानी",
-          "description": "Mango Mastani, Hotel Premier Special Mastani & Thick Milkshakes"
+          "description": "Mango Mastani, Premier Special Mastani, Thick Shakes"
         },
         "mr": {
           "name": "मिल्कशेक व मस्तानी",
-          "description": "Mango Mastani, Hotel Premier Special Mastani & Thick Milkshakes"
+          "description": "Mango Mastani, Premier Special Mastani, Thick Shakes"
         }
       }
     },
@@ -518,11 +518,11 @@
         },
         "hi": {
           "name": "शीतल पेय एवं लस्सी",
-          "description": "Special Punjabi Lassi, Masala Chaas, Fresh Lime Soda & Soft Drinks"
+          "description": "मिल्कशेक, मस्तानी, कोल्ड कॉफ़ी, मॉकटेल, लस्सी, जूस एवं ताज़गी भरे पेय"
         },
         "mr": {
           "name": "थंड पेय व लस्सी",
-          "description": "Special Punjabi Lassi, Masala Chaas, Fresh Lime Soda & Soft Drinks"
+          "description": "मिल्कशेक, मस्तानी, कोल्ड कॉफी, मॉकटेल, लस्सी, ज्यूस व ताजेतवाने पेये"
         }
       }
     },

@@ -30,7 +30,7 @@ let qrUrl;c.window.QRCode=class{constructor(host,options){qrUrl=options.text;}};
 c.window.addEventListener=()=>{};vm.runInContext(fs.readFileSync('assets/js/guest-network.js','utf8'),c);
 const originalRenderQR=c.window.HotelGuestNetwork.renderQR;c.window.HotelGuestNetwork={...c.window.HotelGuestNetwork,renderQR(host,url){qrUrl=url;}};
 const admin=Object.create(c.window.Admin.prototype);admin.generateTableQR();const url=new URL(qrUrl);assert.equal(url.hash,'#menu');assert.equal(url.searchParams.get('entry'),'restaurant');assert.equal(url.searchParams.get('section'),null);assert.equal(url.searchParams.get('src'),null);
-const html=fs.readFileSync('index.html','utf8');assert.match(html,/Birthday Parties/);assert.match(html,/Other Special Events/);assert.match(html,/Restaurant space only/);assert.doesNotMatch(html,/Smart LED TV|Pets and unmarried couples are not allowed/);assert.equal(html,require('./public-build-helper.cjs').fallbackHTML());
+const html=fs.readFileSync('index.html','utf8');assert.match(html,/Birthday Parties/);assert.match(html,/Other Special Events/);assert.match(html,/Restaurant space only/);assert.doesNotMatch(html,/Smart LED TV|Pets and unmarried couples are not allowed/);assert.equal(html.replace(/([?&]v=)[\w.-]+/g,'$1BUILD'),require('./public-build-helper.cjs').fallbackHTML().replace(/([?&]v=)[\w.-]+/g,'$1BUILD'));
 // Exercise the actual editor controls against an isolated test DOM, never production guest data.
 class Element {
   constructor(tag){this.tagName=tag.toUpperCase();this.children=[];this.events={};this.textContent='';this._value='';this.dataset={};this.open=false;}

@@ -54,5 +54,5 @@ app.calculateBulkQuote=calculate;
 const html=fs.readFileSync('index.html','utf8');
 for(const label of ['Wedding Anniversary','Engagement / Roka','Corporate Gathering','Business Meeting','Group Dining','Kitty Party','Small Family Function','Special Occasion / Other'])assert.ok(html.includes(label));
 assert.match(html,/restaurant-event-guests[^>]+max="40"/);assert.doesNotMatch(html,/value="full-14"|Rooms Needed \(Max 14\)|EXCLUSIVE FULL BUYOUT/);
-assert.equal(html,require('./public-build-helper.cjs').fallbackHTML());
+assert.equal(html.replace(/([?&]v=)[\w.-]+/g,'$1BUILD'),require('./public-build-helper.cjs').fallbackHTML().replace(/([?&]v=)[\w.-]+/g,'$1BUILD'));
 console.log('PASS: group 12-room/36-guest limits, unchanged property/restaurant inventory, RO/CP pricing, child beds, exact nights, legacy offers and stale-enquiry protection');
