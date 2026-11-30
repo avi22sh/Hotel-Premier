@@ -10,3 +10,12 @@
 8. Public static Pages has no secure shared CRM, live room availability or server login. The local PIN is a device convenience, not server authentication. Never publish Wi-Fi administrator credentials, private exports or guest records.
 
 Nothing was merged, deployed or enabled.
+
+## Blocking external hosting integration discovered during PR review
+The existing Netlify GitHub App reported 252 new files uploaded / 4 generated pages and 248 assets changed for PR #1. Its deploy details are https://app.netlify.com/projects/hotel-premier/deploys/6b0d66e121cde8fbe0c1c86d . This was triggered by the existing integration, not by the new Pages workflow. Public availability has not been independently certified, so the report cannot claim that no preview exists. Further remote updates are stopped.
+
+Owner-only action: open Netlify → hotel-premier → Project configuration → Developer settings → Continuous deployment → Branches and deploy contexts → Configure. Disable Deploy Previews and branch deploys (or disconnect this repository if Netlify is no longer needed). Stop any queued/running preview build and remove/unpublish the unintended PR preview, while keeping the existing production site unchanged. Confirm in Deploys that no preview is active. Account access/settings and remote removal must be performed by the owner; none was changed by the agent. Then permit the final branch update and check rerun.
+
+Local build now refuses recognized Netlify/Vercel/Cloudflare Pages environments. That guard is defense in depth; removing config files or a build guard alone does not disable an existing account integration or remove an earlier upload. The fix is not pushed until preview controls are disabled.
+
+Simplest immediate Netlify stop: Project configuration → Developer settings → Continuous deployment → Build settings → Configure → Build status: Stopped builds. This prevents future production, branch and PR builds while retaining the existing deployed production content. The owner must also remove the unintended PR preview separately. Before any merge, confirm all old deployment integrations are paused or disconnected. [Netlify stop-build guidance](https://docs.netlify.com/build/configure-builds/stop-or-activate-builds/). No account setting was changed by the agent.

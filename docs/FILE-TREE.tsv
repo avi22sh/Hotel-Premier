@@ -1,7 +1,7 @@
-Path	Bytes	Purpose
+Path	Bytes at inventory time	Purpose
 .gitattributes	115	Project configuration/entry
-.github/workflows/checks.yml	505	Closed-release or review workflow
-.github/workflows/pages.yml	1987	Closed-release or review workflow
+.github/workflows/checks.yml	544	Closed release or quality workflow
+.github/workflows/pages.yml	2026	Closed release or quality workflow
 .gitignore	284	Project configuration/entry
 404.html	364	Project configuration/entry
 CHANGELOG.md	373	Project configuration/entry
@@ -1102,11 +1102,11 @@ assets/js/admin-layout.js	2316	Guest/Staff application module
 assets/js/admin-localization.js	2547	Guest/Staff application module
 assets/js/admin-workspace.js	29550	Guest/Staff application module
 assets/js/admin.js	159781	Guest/Staff application module
-assets/js/app.js	243532	Guest/Staff application module
+assets/js/app.js	243581	Guest/Staff application module
 assets/js/asset-pipeline.js	10599	Guest/Staff application module
 assets/js/content-publisher.js	6239	Guest/Staff application module
-assets/js/content-runtime.js	16303	Guest/Staff application module
-assets/js/content-schema.js	4165	Guest/Staff application module
+assets/js/content-runtime.js	16568	Guest/Staff application module
+assets/js/content-schema.js	4689	Guest/Staff application module
 assets/js/content-studio.js	10132	Guest/Staff application module
 assets/js/data-validation.js	2064	Guest/Staff application module
 assets/js/group-stays.js	5208	Guest/Staff application module
@@ -1137,7 +1137,7 @@ assets/js/public-reviews.js	4068	Guest/Staff application module
 assets/js/publish-bundle.js	607	Guest/Staff application module
 assets/js/pwa-updates.js	1500	Guest/Staff application module
 assets/js/section-navigation.js	5301	Guest/Staff application module
-assets/js/staff-publishing.js	31281	Guest/Staff application module
+assets/js/staff-publishing.js	33805	Guest/Staff application module
 assets/js/storage.js	26627	Guest/Staff application module
 assets/js/ui-dialogs.js	1582	Guest/Staff application module
 assets/js/vault.js	31664	Guest/Staff application module
@@ -1153,28 +1153,30 @@ content/release.json	92	Validated public content
 content/reviews.json	5691	Validated public content
 content/rooms.json	14907	Validated public content
 content/settings.json	11567	Validated public content
-docs/ACCOUNTS-CHECKLIST.md	1036	Audit/owner/developer documentation
-docs/AUDIT-OCCURRENCES.json	4860	Audit/owner/developer documentation
-docs/AUDIT.md	3971	Audit/owner/developer documentation
-docs/BASELINE-REGRESSIONS.json	7586	Audit/owner/developer documentation
-docs/CUTOVER.md	4347	Audit/owner/developer documentation
-docs/DEVELOPER.md	6086	Audit/owner/developer documentation
-docs/FILE-TREE.tsv	115722	Audit/owner/developer documentation
-docs/GO-LIVE-CHECKLIST.md	1127	Audit/owner/developer documentation
-docs/HANDOVER.md	2077	Audit/owner/developer documentation
-docs/HOW-TO-UPDATE.md	5040	Audit/owner/developer documentation
-docs/LEGACY-PATH-MAP.json	134628	Audit/owner/developer documentation
-docs/LEGACY_COMPARISON.md	19964	Audit/owner/developer documentation
-docs/LIGHTHOUSE-AFTER.json	139	Audit/owner/developer documentation
-docs/LIGHTHOUSE-BASELINE.json	138	Audit/owner/developer documentation
-docs/OPEN_ISSUES.md	2042	Audit/owner/developer documentation
-docs/OVERSIZED-IMAGES.json	5419	Audit/owner/developer documentation
-docs/PROGRESS.md	4712	Audit/owner/developer documentation
-docs/PUBLIC-CONTENT-BASELINE.json	122	Audit/owner/developer documentation
-docs/ROLLBACK.md	1598	Audit/owner/developer documentation
-docs/SAFETY-COPY.json	423	Audit/owner/developer documentation
-docs/STORAGE-KEYS.json	588	Audit/owner/developer documentation
-docs/TEST_REPORT.md	3662	Audit/owner/developer documentation
+docs/ACCOUNTS-CHECKLIST.md	1036	Owner/developer/audit documentation
+docs/AUDIT-OCCURRENCES.json	4860	Owner/developer/audit documentation
+docs/AUDIT.md	3971	Owner/developer/audit documentation
+docs/BASELINE-REGRESSIONS.json	7586	Owner/developer/audit documentation
+docs/CHANGED_FILES.tsv	140011	Owner/developer/audit documentation
+docs/CUTOVER.md	5533	Owner/developer/audit documentation
+docs/DEVELOPER.md	6086	Owner/developer/audit documentation
+docs/FILE-TREE.tsv	111802	Owner/developer/audit documentation
+docs/FINAL_REPORT.md	17833	Owner/developer/audit documentation
+docs/GO-LIVE-CHECKLIST.md	1127	Owner/developer/audit documentation
+docs/HANDOVER.md	2077	Owner/developer/audit documentation
+docs/HOW-TO-UPDATE.md	5280	Owner/developer/audit documentation
+docs/LEGACY-PATH-MAP.json	134628	Owner/developer/audit documentation
+docs/LEGACY_COMPARISON.md	19964	Owner/developer/audit documentation
+docs/LIGHTHOUSE-AFTER.json	139	Owner/developer/audit documentation
+docs/LIGHTHOUSE-BASELINE.json	138	Owner/developer/audit documentation
+docs/OPEN_ISSUES.md	4066	Owner/developer/audit documentation
+docs/OVERSIZED-IMAGES.json	5419	Owner/developer/audit documentation
+docs/PROGRESS.md	2909	Owner/developer/audit documentation
+docs/PUBLIC-CONTENT-BASELINE.json	122	Owner/developer/audit documentation
+docs/ROLLBACK.md	1598	Owner/developer/audit documentation
+docs/SAFETY-COPY.json	423	Owner/developer/audit documentation
+docs/STORAGE-KEYS.json	588	Owner/developer/audit documentation
+docs/TEST_REPORT.md	4572	Owner/developer/audit documentation
 index.html	136461	Project configuration/entry
 manifest.webmanifest	1898	Project configuration/entry
 offline.html	557	Project configuration/entry
@@ -1183,7 +1185,7 @@ package.json	479	Project configuration/entry
 release.config.json	277	Project configuration/entry
 robots.txt	109	Project configuration/entry
 scripts/build-public-dist.cjs	181	Build/check/migration utility
-scripts/build.cjs	3322	Build/check/migration utility
+scripts/build.cjs	3490	Build/check/migration utility
 scripts/check.cjs	6336	Build/check/migration utility
 scripts/import-public-content.cjs	1672	Build/check/migration utility
 scripts/lib/project.cjs	555	Build/check/migration utility
@@ -1252,9 +1254,11 @@ tests/menu-restructure-regression.cjs	4183	Local regression fixture/test
 tests/menu-review-polish-regression.cjs	2521	Local regression fixture/test
 tests/menu-search-upgrade-regression.cjs	3719	Local regression fixture/test
 tests/menu-text-integrity-regression.cjs	897	Local regression fixture/test
-tests/migration-editor-regression.cjs	3582	Local regression fixture/test
+tests/migration-content-parity-regression.cjs	1159	Local regression fixture/test
+tests/migration-editor-regression.cjs	5300	Local regression fixture/test
 tests/migration-fallback-regression.cjs	1353	Local regression fixture/test
 tests/migration-gate-regression.cjs	1102	Local regression fixture/test
+tests/migration-hosting-guard-regression.cjs	445	Local regression fixture/test
 tests/migration-publisher-regression.cjs	3797	Local regression fixture/test
 tests/migration-worker-regression.cjs	2623	Local regression fixture/test
 tests/migration-workflow-regression.cjs	1263	Local regression fixture/test

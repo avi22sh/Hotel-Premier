@@ -1,6 +1,6 @@
 # Local test report — 30 November 2026
 
-89/89 current regression suites passed. No real GitHub publishing API was called by these tests. Code changes after this report require their affected checks before handover.
+91/91 current regression suites passed. No real GitHub publishing API was called by these tests. The final full run and affected editor safety retests pass; no application changes are planned after this checkpoint.
 
 | Check | Result | Evidence / limit |
 | --- | --- | --- |
@@ -24,6 +24,8 @@
 | Room / phone / three-language text edits | PASS | Isolated public editor test; latest source prices/contacts preserved in migration |
 | GitHub publisher | PASS | Simulated Contents API only; current SHA, UTF-8, same-batch resume and conflicts |
 | Expired token / permissions / rate limit / offline | PASS | Simulated failures retain unsent data; no live credential test |
+| Canonical menu vs latest effective source | PASS | All existing IDs, names, descriptions, categories, option/serving prices preserved |
+| External hosting build guard | PASS | Recognized Netlify/Vercel/Cloudflare Pages environments refuse builds |
 | Gate closed and incomplete batch | PASS | Publisher refuses before request; build/preflight reject unfinished marker |
 | Service worker / offline cache | PASS | Static cache-first; validated HTML/content network-first fallback; private/POST/video bypass |
 | Invalid content | PASS | Last good cache and bundled fallback both verified |
@@ -34,3 +36,6 @@
 | Lighthouse before → after | PASS | Performance 36 → 36; accessibility 94 → 94; best practices 96 → 96; SEO 100 → 100 |
 
 Raw generated test/Lighthouse output stays in ignored .cache or external migration records. Before scores describe the latest-source baseline; old archived publisher tests were replaced, not counted as current passes. Full rendered-page contrast and every physical mobile browser are not certified by these checks.
+
+## Remote review result and additional guard
+The existing Netlify App reported an automatic PR upload. GitHub Pages did not deploy, but no claim is made that the external preview is unavailable. Further remote updates are blocked until the owner disables/removes that preview. Initial remote quality check passed build/check and failed only business-content-preservation because Actions checkout was shallow. A local fetch-depth: 0 fix is prepared; remote rerun is pending the hosting fix. Recognized external-hosting build environments are now explicitly refused locally and covered by an additional regression suite.

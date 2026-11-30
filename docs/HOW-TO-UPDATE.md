@@ -29,3 +29,5 @@ Offline: keep edits and retry when connected. Expired connection: owner replaces
 History / Undo can restore a saved local record. View published history can restore a validated complete commit snapshot on this device for review; it does not publish a rollback automatically. Export first.
 
 Theme colours are optional: enable Use custom palette colours only when you intend to change the existing design. Configure light and dark separately; turn it off to restore the original palette.
+
+Serving sizes are editable inside each grouped option as well as the main item. Set one default serving; its price becomes that option’s displayed starting price. Add/remove servings and enter all three language labels in the same form.

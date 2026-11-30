@@ -4,7 +4,7 @@ No step has been performed automatically. Keep GO_LIVE=false throughout preparat
 
 1. Export current preview Admin/CRM privately and public content separately. Check both files exist; keep private exports outside Git. Allow 5–10 minutes.
 2. Confirm or transfer the public repository into the hotel owner’s GitHub account; enable owner 2FA and retain recovery privately. Owner controls registrar/domain. Invite developer as write collaborator by agreement. Confirm final usernames/repo in release.config.json. Allow 15–30 minutes.
-3. Before merging, confirm repository GO_LIVE is unset/false and old automatic deploy workflows are removed. Review and approve this PR, then merge. This migration workflow skips deployment while the gate is closed. Do not alter the existing live preview automatically.
+3. Before merging, confirm repository GO_LIVE is unset/false, old automatic deploy workflows are removed, and all existing external hosting integrations are paused or disconnected without changing the current production content. Review and approve this PR, then merge. This migration workflow skips deployment while the gate is closed. Do not alter the existing live preview automatically.
 4. Ask the previous developer to remove hotelpremier.in from his Pages repository and confirm in writing. Wait for actual confirmation; schedule a short transition window.
 5. Owner GitHub account Settings → Pages → Add/verify domain; add the exact ownership TXT GitHub gives at the registrar. Preserve all email MX/TXT records. Confirm Verified; this may take minutes to 24 hours.
 6. Plan/add the four apex A records: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153. www CNAME targets OWNER.github.io, using the confirmed hotel owner account, not the project path. Remove conflicting website-only A/AAAA/CNAME records only after documenting them; keep email records. PowerShell Resolve-DnsName hotelpremier.in -Type A and Resolve-DnsName www.hotelpremier.in -Type CNAME must match. DNS may take up to 24 hours.
@@ -15,3 +15,8 @@ No step has been performed automatically. Keep GO_LIVE=false throughout preparat
 10. Owner signs into GitHub and registrar personally once and verifies control. Retain developer write access by agreement. Owner supervises old preview unpublishing/redirect to prevent two copies only after the new domain is confirmed. No old-site redirect or remote deletion was done here.
 
 Emergency: GO_LIVE=false, reject pending approval, unpublish if necessary, then follow ROLLBACK.md.
+
+## Current blocker before any further branch update
+The existing Netlify GitHub integration uploaded a PR preview automatically. In Netlify project hotel-premier, owner must disable Deploy Previews/branch deploys, stop queued preview builds, and remove the unintended PR preview without changing existing production. Confirm this before pushing the final local fixes or rerunning remote checks. Removing netlify.toml and _redirects did not disable that account-level integration.
+
+Simplest immediate Netlify stop: Project configuration → Developer settings → Continuous deployment → Build settings → Configure → Build status: Stopped builds. This prevents future production, branch and PR builds while retaining the existing deployed production content. The owner must also remove the unintended PR preview separately. Before any merge, confirm all old deployment integrations are paused or disconnected. [Netlify stop-build guidance](https://docs.netlify.com/build/configure-builds/stop-or-activate-builds/). No account setting was changed by the agent.

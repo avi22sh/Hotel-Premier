@@ -4917,8 +4917,9 @@ class HotelPremierApp {
     const extraBedRate = (mealPlan === 'CP') ? 500 : 300;
 
     const grossEstimate = (roomTariffPerNight + (extraBeds * extraBedRate)) * nights;
-    const benefit=window.HotelPublicContent?.data?.offers?.items?.find(r=>r.id==='direct-guest-benefit');
-    const directDiscount = Math.min(benefit?(benefit.visible?Number(benefit.amount)||0:0):200, grossEstimate);
+    const benefitDocs=window.HotelPublicContent?.data?.offers;
+    const benefit=benefitDocs?.items?.find(r=>r.id==='direct-guest-benefit');
+    const directDiscount = Math.min(benefit?(benefit.visible?Number(benefit.amount)||0:0):benefitDocs?0:200, grossEstimate);
     const totalEstimate = Math.max(0, grossEstimate - directDiscount);
 
     const roomNameEl = document.getElementById('booking-summary-room-name');
