@@ -65,3 +65,7 @@ In the owner's Chrome session, Project configuration → Developer settings → 
 The earlier PR preview remains: https://deploy-preview-1--hotel-premier.netlify.app/ (deploy 6b0d66e121cde8fbe0c1c86d). Stopping future builds does not delete it. Preview removal was outside this narrow authorization and remains pending; final remote sync remains held. No claim is made that the preview is unavailable.
 
 The verified 30 November project/private handover ZIPs remain untouched snapshots of commit 85fd33c. Their existing checksums still apply; this dated update is not included in those archives. Application code is unchanged, so the prior 91-suite results remain the last code validation; no new code-test run is claimed.
+
+## Post-transfer checks — 1 December 2026
+
+GitHub confirms hotelpremierbsl/Hotel-Premier ownership, avi22sh write access, draft/unmerged PR #1 and unchanged main c7d4dc6. Repository variables were readable and GO_LIVE was absent, so the workflow gate was not opened. Local closed-gate and publisher regression suites passed; fresh build/check completed with zero errors and the existing single icon-size warning. No merge, deployment or DNS change occurred. Existing full-suite results apply to the unchanged application logic; the updated review revision is checked again by GitHub.
