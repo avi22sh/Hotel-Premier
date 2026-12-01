@@ -1,3 +1,9 @@
+# Remote verification — 1 December 2026
+
+GitHub quality run 46617958759 completed successfully at cadfa35: https://github.com/avi22sh/Hotel-Premier/actions/runs/46617958759 . This resolves the previous shallow-checkout failure. Both removed-preview URLs returned HTTP 404; Netlify builds remain stopped. Application code is unchanged since the 91-suite local validation below. Historical pending-hosting statements below are superseded by this result. Release gate stays closed.
+
+---
+
 ## Current status — 1 December 2026 (supersedes historical blockers below)
 
 - Netlify automatic builds for avinhdw/hotel-premier are STOPPED, saved and verified after refresh.
