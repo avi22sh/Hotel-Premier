@@ -1,3 +1,13 @@
+## Current status — 1 December 2026 (supersedes historical blockers below)
+
+- Netlify automatic builds for avinhdw/hotel-premier are STOPPED, saved and verified after refresh.
+- The owner completed removal of unintended preview deploy 6b0d66e121cde8fbe0c1c86d. Independent read-only HTTPS checks returned HTTP 404 for both its immutable permalink and deploy-preview-1 context URL.
+- The external-preview blocker is resolved. Final review-branch synchronization and remote quality checks can resume; this is not permission to merge or deploy.
+- Production content, DNS, GO_LIVE and owner/account permissions remain unchanged. release.config.json has goLive=false and all owner confirmations false; content/publish-state.json has publishing=false.
+- Latest local application validation remains 91/91 passing suites, build/check pass and one original image-size warning. No application change was made during the hosting cleanup.
+- The 30 November ZIPs remain verified historical snapshots of 85fd33c. A dated final handover will record the final review commit and remote-check outcome separately.
+
+---
 # Progress — 30 November 2026
 
 Release gate CLOSED. Current local work is complete; final remote sync is blocked by an existing Netlify integration. Main is unchanged at c7d4dc6.
