@@ -80,6 +80,7 @@
   <link rel="stylesheet" href="assets/css/local-admin.css?v=22.119">
   <link rel="stylesheet" href="assets/css/overlays.css?v=22.119">
   <link rel="stylesheet" href="assets/css/theme-tokens.css?v=22.119">
+  <link rel="stylesheet" href="assets/css/premier-navigation.css?v=1.0.0">
   <script src="assets/js/overlay-manager.js?v=22.119" defer></script>
   <script src="assets/js/guest-forms.js?v=22.119" defer></script>
   <script src="assets/js/image-safety.js?v=22.119" defer></script>
@@ -150,37 +151,48 @@
     </div>
 
     <!-- Hotel Navigation Bar: Independent Section Switching -->
-    <nav class="hotel-nav-bar" aria-label="Hotel Premier Navigation">
+    <nav class="hotel-nav-bar hotel-nav-editorial" aria-label="Hotel Premier Navigation">
       <div class="hotel-nav-inner">
         <button class="hotel-nav-tab active" id="tab-nav-home" onclick="window.app ? window.app.switchSection('section-home') : null">
-          <span data-i18n="navHome">🏛️ Hotel</span>
+          <span class="premier-nav-icon premier-nav-icon--hotel" aria-hidden="true"></span><span data-i18n="navHome">Hotel</span>
         </button>
         <button class="hotel-nav-tab" id="tab-nav-stay" onclick="window.app ? window.app.switchSection('section-stay') : null">
-          <span data-i18n="navStay">🏨 Stay</span>
+          <span class="premier-nav-icon premier-nav-icon--stay" aria-hidden="true"></span><span data-i18n="navStay">Stay</span>
         </button>
         <button class="hotel-nav-tab" id="tab-nav-tariffs" onclick="window.app ? window.app.switchSection('section-tariffs') : null">
-          <span data-i18n="navTariff">📜 Tariff</span>
+          <span class="premier-nav-icon premier-nav-icon--tariffs" aria-hidden="true"></span><span data-i18n="navTariff">Tariff</span>
         </button>
         <button class="hotel-nav-tab" id="tab-nav-dine" onclick="window.app ? window.app.switchSection('section-dine') : null">
-          <span data-i18n="navDine">🍽️ Menu</span>
+          <span class="premier-nav-icon premier-nav-icon--dine" aria-hidden="true"></span><span data-i18n="navDine">Menu</span>
         </button>
         <button class="hotel-nav-tab" id="tab-nav-celebrate" onclick="window.app ? window.app.switchSection('section-celebrate') : null">
-          <span data-i18n="navCelebrate">🎉 Group & Events</span>
+          <span class="premier-nav-icon premier-nav-icon--celebrate" aria-hidden="true"></span><span data-i18n="navCelebrate">Group & Events</span>
         </button>
         <button class="hotel-nav-tab" id="tab-nav-explore" onclick="window.app ? window.app.switchSection('section-explore') : null">
-          <span data-i18n="navExplore">🗺️ Explore</span>
+          <span class="premier-nav-icon premier-nav-icon--explore" aria-hidden="true"></span><span data-i18n="navExplore">Explore</span>
         </button>
         <button class="hotel-nav-tab" id="tab-nav-reviews" onclick="window.app ? window.app.switchSection('guest-feedback-section') : null">
-          <span data-i18n="navReview">⭐ Review</span>
+          <span class="premier-nav-icon premier-nav-icon--reviews" aria-hidden="true"></span><span data-i18n="navReview">Reviews</span>
         </button>
         <button class="hotel-nav-tab" id="tab-nav-contact" onclick="window.app ? window.app.switchSection('section-contact') : null">
-          <span data-i18n="navContact">📞 Contact</span>
+          <span class="premier-nav-icon premier-nav-icon--contact" aria-hidden="true"></span><span data-i18n="navContact">Contact</span>
+        </button>
+
+        <button type="button" class="premier-nav-more" id="premier-nav-more" aria-expanded="false" aria-controls="premier-nav-more-panel" aria-label="More hotel sections">
+          <span class="premier-nav-icon premier-nav-icon--more" aria-hidden="true"></span><span data-i18n="navMore">More</span>
         </button>
 
         <!-- Room Enquiry CTA -->
         <button class="hotel-nav-reserve-btn" onclick="window.app ? window.app.openConciergeBookingModal() : null">
-          <span data-i18n="btnReserveStay">🛎️ Room Enquiry</span>
+          <span class="premier-nav-icon premier-nav-icon--enquiry" aria-hidden="true"></span><span class="premier-nav-enquiry-full" data-i18n="btnReserveStay">Room Enquiry</span><span class="premier-nav-enquiry-short" data-i18n="navEnquiryShort">Enquiry</span>
         </button>
+      </div>
+      <div class="premier-nav-more-panel" id="premier-nav-more-panel" role="group" aria-label="Additional hotel sections" hidden>
+        <button type="button" class="premier-nav-extra" data-nav-section="section-tariffs"><span class="premier-nav-icon premier-nav-icon--tariffs" aria-hidden="true"></span><span data-i18n="navTariff">Tariff</span></button>
+        <button type="button" class="premier-nav-extra" data-nav-section="section-celebrate"><span class="premier-nav-icon premier-nav-icon--celebrate" aria-hidden="true"></span><span data-i18n="navCelebrate">Group & Events</span></button>
+        <button type="button" class="premier-nav-extra" data-nav-section="section-explore"><span class="premier-nav-icon premier-nav-icon--explore" aria-hidden="true"></span><span data-i18n="navExplore">Explore</span></button>
+        <button type="button" class="premier-nav-extra" data-nav-section="guest-feedback-section"><span class="premier-nav-icon premier-nav-icon--reviews" aria-hidden="true"></span><span data-i18n="navReview">Reviews</span></button>
+        <button type="button" class="premier-nav-extra" data-nav-section="section-contact"><span class="premier-nav-icon premier-nav-icon--contact" aria-hidden="true"></span><span data-i18n="navContact">Contact</span></button>
       </div>
       <span id="section-navigation-status" class="section-navigation-status" role="status" aria-live="polite"></span>
     </nav>
@@ -2057,6 +2069,7 @@
   <script src="assets/js/group-stays.js?v=22.119"></script>
   <script src="assets/js/guest-network.js?v=22.119"></script>
   <script src="assets/js/section-navigation.js?v=22.119"></script>
+  <script src="assets/js/premier-navigation.js?v=1.0.0"></script>
   <script src="assets/js/app.js?v=22.119"></script>
   <script src="assets/js/content-studio.js?v=22.119"></script>
   <script src="assets/js/property-gallery.js?v=22.119"></script>

@@ -1,0 +1,178 @@
+/* Approved Premier Editorial navigation. Scoped to the section bar only. */
+body .hotel-nav-bar.hotel-nav-editorial {
+  --premier-nav-surface:#fffcf7;
+  --premier-nav-ink:#30333b;
+  --premier-nav-accent:#7c2030;
+  --premier-nav-edge:#dcd4c8;
+  --premier-nav-hover:#7c20300a;
+  position:relative;
+  overflow:visible;
+  background:var(--premier-nav-surface);
+  border-top:1px solid var(--premier-nav-edge);
+  border-bottom:1px solid var(--premier-nav-edge);
+}
+body.theme-dark .hotel-nav-bar.hotel-nav-editorial {
+  --premier-nav-surface:#172331;
+  --premier-nav-ink:#e5e8ec;
+  --premier-nav-accent:#edd3a1;
+  --premier-nav-edge:#344152;
+  --premier-nav-hover:#edd3a110;
+}
+body .hotel-nav-editorial .hotel-nav-inner {
+  display:flex;
+  align-items:center;
+  gap:6px;
+  padding:6px 16px;
+  min-height:58px;
+  width:100%;
+  overflow:visible;
+  white-space:normal;
+}
+body .hotel-nav-editorial :is(.hotel-nav-tab,.premier-nav-more,.premier-nav-extra) {
+  position:relative;
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  gap:7px;
+  min-width:0;
+  min-height:44px;
+  padding:9px 10px;
+  margin:0;
+  border:0;
+  border-radius:5px;
+  background:transparent;
+  color:var(--premier-nav-ink);
+  box-shadow:none;
+  font-family:'Plus Jakarta Sans',sans-serif;
+  font-size:.79rem;
+  font-weight:600;
+  line-height:1.4;
+  letter-spacing:0;
+  text-transform:none;
+  white-space:nowrap;
+  transform:none;
+  transition:background-color 180ms ease,color 180ms ease;
+  -webkit-tap-highlight-color:transparent;
+}
+body .hotel-nav-editorial :is(.hotel-nav-tab,.premier-nav-more)::after {
+  content:'';
+  position:absolute;
+  inset-inline:10px;
+  bottom:3px;
+  height:2px;
+  border-radius:2px;
+  background:linear-gradient(90deg,#b58a43,#eed19a,#b58a43);
+  transform:scaleX(0);
+  transform-origin:center;
+  transition:transform 200ms cubic-bezier(.2,.7,.25,1);
+  pointer-events:none;
+}
+body .hotel-nav-editorial :is(.hotel-nav-tab.active,.premier-nav-more.is-current,.premier-nav-extra.is-current) {
+  color:var(--premier-nav-accent);
+  background:transparent;
+  border-color:transparent;
+  box-shadow:none;
+}
+body .hotel-nav-editorial :is(.hotel-nav-tab.active,.premier-nav-more.is-current)::after { transform:scaleX(1); }
+body .hotel-nav-editorial .premier-nav-icon {
+  display:inline-block;
+  flex:0 0 18px;
+  width:18px;
+  height:18px;
+  background:currentColor;
+  -webkit-mask:var(--premier-nav-icon) center / contain no-repeat;
+  mask:var(--premier-nav-icon) center / contain no-repeat;
+}
+.premier-nav-icon--hotel { --premier-nav-icon:url('../icons/navigation/landmark.svg'); }
+.premier-nav-icon--stay { --premier-nav-icon:url('../icons/navigation/bed-double.svg'); }
+.premier-nav-icon--tariffs { --premier-nav-icon:url('../icons/navigation/receipt-text.svg'); }
+.premier-nav-icon--dine { --premier-nav-icon:url('../icons/navigation/utensils.svg'); }
+.premier-nav-icon--celebrate { --premier-nav-icon:url('../icons/navigation/calendar-days.svg'); }
+.premier-nav-icon--explore { --premier-nav-icon:url('../icons/navigation/map-pin.svg'); }
+.premier-nav-icon--reviews { --premier-nav-icon:url('../icons/navigation/star.svg'); }
+.premier-nav-icon--contact { --premier-nav-icon:url('../icons/navigation/phone.svg'); }
+.premier-nav-icon--more { --premier-nav-icon:url('../icons/navigation/grid-2x2.svg'); }
+.premier-nav-icon--enquiry { --premier-nav-icon:url('../icons/navigation/concierge-bell.svg'); }
+body .hotel-nav-editorial .hotel-nav-tab .premier-nav-icon,
+body .hotel-nav-editorial .premier-nav-more,
+body .hotel-nav-editorial .premier-nav-enquiry-short { display:none; }
+body .hotel-nav-editorial .hotel-nav-reserve-btn {
+  flex:0 0 auto;
+  align-self:center;
+  justify-content:center;
+  gap:7px;
+  min-height:44px;
+  margin-left:auto;
+  padding:10px 14px;
+  border:1px solid #b58c48;
+  border-radius:7px;
+  background:var(--gold-polish,linear-gradient(115deg,#bf9857,#f1dbaa 48%,#c39d5c));
+  color:#352618;
+  box-shadow:inset 0 1px #fff8,0 2px 4px #1018200c;
+  font-family:'Plus Jakarta Sans',sans-serif;
+  font-size:.75rem;
+  font-weight:700;
+  line-height:1.4;
+  letter-spacing:0;
+  text-transform:none;
+  white-space:nowrap;
+  transform:none;
+  transition:filter 180ms ease,box-shadow 180ms ease;
+}
+body .hotel-nav-editorial :is(button:focus-visible) { outline:2px solid #b88e4b; outline-offset:3px; }
+body .hotel-nav-editorial .premier-nav-more-panel {
+  position:absolute;
+  top:100%;
+  inset-inline:12px;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:4px;
+  max-width:480px;
+  margin:8px 0 0 auto;
+  padding:10px;
+  background:var(--premier-nav-surface);
+  border:1px solid var(--premier-nav-edge);
+  border-radius:10px;
+  box-shadow:0 16px 30px #0d17252b;
+  z-index:5;
+}
+body .hotel-nav-editorial .premier-nav-more-panel[hidden] { display:none; }
+body .hotel-nav-editorial .premier-nav-extra { justify-content:flex-start; padding:10px; white-space:normal; text-align:start; }
+body .hotel-nav-editorial .premier-nav-extra.is-current { background:var(--premier-nav-hover); }
+body .hotel-nav-editorial.is-compact .hotel-nav-inner { gap:3px; min-height:70px; padding:4px 8px; }
+body .hotel-nav-editorial.is-compact :is(#tab-nav-tariffs,#tab-nav-celebrate,#tab-nav-explore,#tab-nav-reviews,#tab-nav-contact) { display:none; }
+body .hotel-nav-editorial.is-compact :is(.hotel-nav-tab,.premier-nav-more) {
+  display:inline-flex;
+  flex:1 1 0;
+  flex-direction:column;
+  gap:4px;
+  min-height:60px;
+  padding:7px 4px;
+  font-size:.7rem;
+}
+body .hotel-nav-editorial.is-compact .hotel-nav-tab .premier-nav-icon { display:inline-block; }
+body .hotel-nav-editorial.is-compact :is(.hotel-nav-tab,.premier-nav-more)::after { inset-inline:16px; bottom:1px; }
+body .hotel-nav-editorial.is-compact .hotel-nav-reserve-btn {
+  flex-direction:column;
+  gap:4px;
+  min-height:50px;
+  max-width:96px;
+  margin-left:4px;
+  padding:7px 9px;
+  font-size:.67rem;
+}
+body .hotel-nav-editorial.is-compact .premier-nav-enquiry-full { display:none; }
+body .hotel-nav-editorial.is-compact .premier-nav-enquiry-short { display:inline; }
+/* Layout fallback before JavaScript initializes. */
+@media(max-width:899px) {
+  body .hotel-nav-editorial:not(.is-compact) .hotel-nav-inner { flex-wrap:wrap; }
+}
+@media(hover:hover) and (pointer:fine) {
+  body .hotel-nav-editorial :is(.hotel-nav-tab,.premier-nav-more,.premier-nav-extra):hover { color:var(--premier-nav-accent); background:var(--premier-nav-hover); }
+  body .hotel-nav-editorial :is(.hotel-nav-tab,.premier-nav-more):hover::after { transform:scaleX(1); }
+  body .hotel-nav-editorial .hotel-nav-reserve-btn:hover { filter:brightness(1.045); box-shadow:inset 0 1px #fff9,0 3px 9px #10182016; transform:none; }
+}
+@media(prefers-reduced-motion:reduce) {
+  body .hotel-nav-editorial button,
+  body .hotel-nav-editorial button::after { transition:none; }
+}

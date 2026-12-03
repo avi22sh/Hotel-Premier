@@ -775,9 +775,11 @@ class HotelPremierApp {
       const activeTab = document.getElementById(activeTabId);
       if (activeTab) {
         activeTab.classList.add('active');
-        activeTab.scrollIntoView({ behavior: updateHash ? 'smooth' : 'auto', inline: 'center', block: 'nearest' });
+        if (!window.HotelPremierNav) activeTab.scrollIntoView({ behavior: updateHash ? 'smooth' : 'auto', inline: 'center', block: 'nearest' });
       }
     }
+
+    window.HotelPremierNav?.sync(sectionId);
 
     // Update URL hash cleanly
     if (updateHash) {
@@ -910,6 +912,7 @@ class HotelPremierApp {
     window.HotelGuestLanguage?.sync();
     window.HotelAdminWorkspace?.syncRoomViews();
     window.HotelSectionNavigation?.sync(this.activeSection);
+    window.HotelPremierNav?.refresh();
     window.HotelPublicContent?.syncLanguage?.();
   }
 

@@ -6,6 +6,8 @@ Serving size~परोसने की मात्रा~सर्व्हि�
 1 Piece~1 पीस~1 नग
 2 Pieces~2 पीस~2 नग
 Menu~मेन्यू~मेनू
+More hotel sections~होटल के अन्य विभाग~हॉटेलचे इतर विभाग
+Additional hotel sections~होटल के अतिरिक्त विभाग~हॉटेलचे अतिरिक्त विभाग
 All dishes~सभी व्यंजन~सर्व पदार्थ
 Search menu~मेन्यू में खोजें~मेनूमध्ये शोधा
 Close menu~मेन्यू बंद करें~मेनू बंद करा
