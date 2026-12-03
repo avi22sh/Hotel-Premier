@@ -1,0 +1,32 @@
+const assert=require('node:assert/strict'),fs=require('fs');
+const {releaseTarget,confirmationErrors}=require('../scripts/lib/release-target.cjs');
+const {gateChecks,environmentErrors}=require('../scripts/preflight.cjs');
+const temporary={domain:'hotelpremier.in',owner:'hotelpremierbsl',repository:'Hotel-Premier',ownerReviewer:'hotelpremierbsl',developerReviewer:'avi22sh',hostingTarget:'github-pages',temporaryLaunchApproved:true,contentPublishingPolicy:'reviewed-public-export'};
+assert.equal(releaseTarget(temporary).url,'https://hotelpremierbsl.github.io/Hotel-Premier/');
+assert.deepEqual(gateChecks(temporary,{publishing:false}),[]);
+assert.ok(gateChecks(temporary,{publishing:true}).includes('Unfinished publishing batch'));
+for(const patch of [{owner:'other'},{repository:'other'},{temporaryLaunchApproved:false},{hostingTarget:'unapproved'}])assert.throws(()=>releaseTarget({...temporary,...patch}));
+assert.ok(confirmationErrors({...temporary,contentPublishingPolicy:'direct-to-main'}).length);
+const custom={...temporary,hostingTarget:'custom-domain'};
+assert.ok(confirmationErrors(custom).includes('domainVerified not confirmed'));
+assert.ok(confirmationErrors(custom).includes('previousDeveloperReleased not confirmed'));
+const environment={protection_rules:[{type:'required_reviewers',prevent_self_review:true,reviewers:[{type:'User',reviewer:{login:'hotelpremierbsl'}},{type:'User',reviewer:{login:'avi22sh'}}]}],deployment_branch_policy:{custom_branch_policies:true,protected_branches:false}};
+const branches={branch_policies:[{name:'main',type:'branch'}]};
+assert.deepEqual(environmentErrors(environment,branches,temporary),[]);
+assert.ok(environmentErrors({},branches,temporary).length);
+assert.ok(environmentErrors({...environment,protection_rules:[{...environment.protection_rules[0],prevent_self_review:false}]},branches,temporary).length);
+assert.ok(environmentErrors(environment,{branch_policies:[{name:'*',type:'branch'}]},temporary).length);
+assert.ok(environmentErrors({...environment,protection_rules:[{...environment.protection_rules[0],reviewers:[]}]},branches,temporary).length);
+const config=JSON.parse(fs.readFileSync('release.config.json')),target=releaseTarget(config),manifest=JSON.parse(fs.readFileSync('dist/manifest.webmanifest'));
+for(const k of ['id','start_url','scope'])assert.equal(manifest[k],target.basePath);
+assert.match(fs.readFileSync('dist/assets/js/pwa-updates.js','utf8'),/new URL\('sw.js',document.baseURI\)/);
+if(target.mode==='github-pages'){
+  assert.equal(fs.existsSync('dist/CNAME'),false);
+  const html=fs.readFileSync('dist/index.html','utf8'),redirect=fs.readFileSync('dist/404.html','utf8');
+  assert.ok(html.includes('rel="canonical" href="'+target.url+'"'));
+  assert.ok(redirect.includes('href="'+target.basePath+'"'));
+  assert.ok(redirect.includes('location.replace('+JSON.stringify(target.basePath)+'+'));
+  assert.equal(JSON.parse(fs.readFileSync('dist/content/release.json')).goLive,false,'Temporary launch must retain reviewed-export-only content publishing');
+  assert.equal(fs.readFileSync('CNAME','utf8'),'hotelpremier.in\n','Future custom-domain source must remain untouched');
+}
+console.log('PASS: authorized project URL, manifest/SW/404 scope, no domain binding, reviewed-only publication, partial-batch refusal and real approval-policy validation');
