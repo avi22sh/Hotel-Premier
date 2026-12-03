@@ -1,5 +1,20 @@
 # Open issues — release remains closed
 
+## Current status — 3 December 2026
+
+This section supersedes the dated historical status below.
+
+- Repository owner is **hotelpremierbsl**; developer **avi22sh** retains write access.
+- Approved PR #2 merged into the migration branch, then approved PR #1 merged into main. Main is `9c92e9e3dfa9fe33d14a2ea1c0ac08ab24806189`.
+- Fresh [quality checks](https://github.com/hotelpremierbsl/Hotel-Premier/actions/runs/47087261435) passed: build, check, regression tests and Lighthouse.
+- The [main release run](https://github.com/hotelpremierbsl/Hotel-Premier/actions/runs/47087502104) ran only its gate job. **Preflight and deploy were SKIPPED**. GO_LIVE remains absent/closed; no release was made.
+- Netlify avinhdw/hotel-premier showed **Builds are stopped** before and after merging. Following explicit scope approval, the owner completed unlinking; Developer settings now shows **Current repository: Not linked**. Existing production remains published Nov 6 and returned HTTP 200. DNS is unchanged; manual deployment methods were not used.
+- Working copy is F:/HOTEL PROJECTS/hotel-premier-work. Original C:/Projects/Hotel-Premier-PWA remains untouched.
+- Old archives remain historical snapshots. The verified 3 December merged handover/checksum manifest represents checkpoint fcac0aa, before the later Netlify disconnection record; it was not overwritten. See the external NETLIFY-DISCONNECTED-2026-12-03.md for subsequent verification.
+- Remaining hard stops: private owner account/2FA acceptance, production reviewer setup, compatible content publishing policy, previous-developer domain release, registrar/domain/DNS/HTTPS acceptance, target-device tests and explicit go-live approval. Do not change any confirmation flag merely because the repository transfer or merges succeeded.
+
+## Historical record — retained for audit
+
 1. Confirm final hotel-owner GitHub account/repository and owner/developer reviewer usernames. release.config.json deliberately has empty identities and false confirmations. Do not guess from an open browser session.
 2. Previous developer must release hotelpremier.in in writing before supervised cutover. Owner performs registrar, DNS, domain verification, Pages settings and HTTPS setup.
 3. Recommended simple approval: one production environment, owner and developer listed, prevent self-review, main-only deployment. GitHub requires ONE listed reviewer, not both. Agree a separate sign-off process if two approvals are mandatory. https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments

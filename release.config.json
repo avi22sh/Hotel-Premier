@@ -1,1 +1,16 @@
-{"domain":"hotelpremier.in","owner":"hotelpremierbsl","repository":"Hotel-Premier","developerReviewer":"avi22sh","ownerReviewer":"hotelpremierbsl","ownershipConfirmed":false,"previousDeveloperReleased":false,"domainVerified":false,"productionReviewersConfigured":false,"contentPublishingPolicyConfirmed":false,"goLive":false}
+{
+  "domain": "hotelpremier.in",
+  "owner": "hotelpremierbsl",
+  "repository": "Hotel-Premier",
+  "developerReviewer": "avi22sh",
+  "ownerReviewer": "hotelpremierbsl",
+  "ownershipConfirmed": false,
+  "previousDeveloperReleased": false,
+  "domainVerified": false,
+  "productionReviewersConfigured": false,
+  "contentPublishingPolicyConfirmed": false,
+  "goLive": false,
+  "hostingTarget": "github-pages",
+  "temporaryLaunchApproved": true,
+  "contentPublishingPolicy": "reviewed-public-export"
+}
