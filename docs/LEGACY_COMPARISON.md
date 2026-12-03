@@ -1,0 +1,445 @@
+# Read-only legacy comparison
+
+The old archive was extracted outside this repository and was never executed or changed. Only the named public data constants and SEO text were compared. No legacy code, PIN, token, phone or email was imported. Legacy-only records are hidden, unapproved and marked for owner review. Their Hindi/Marathi text must be supplied before they may be shown. Existing PWA values, prices and phone numbers were not overwritten.
+
+## Only in legacy
+- Menu: Chili Chinese Pasta
+- Menu: Indian Pasta (Desi Masala Pasta)
+- Menu: Shawarma (Paneer Tikka) + Mushroom Baby Corn Shawarma
+- Menu: Tandoori Spring Potato
+- Menu: Corn Cheese Balls
+- Menu: Cheese Stuffing Chaap
+- Menu: Bhindi Kurkure
+- Menu: Dragon Kofta
+- Menu: Dal Kolhapuri
+- Menu: Tea
+- Menu: Coffee
+- Menu: Milk
+- Menu: Finger Chips
+- Menu: Dal Tadka
+- Menu: Urad Papad [Masala]
+- Menu: Urad Papad [Fried]
+- Menu: Urad Papad [Roasted]
+- Menu: Nagli Papad [Masala]
+- Menu: Nagli Papad [Fried]
+- Menu: Nagli Papad [Roasted]
+- Menu: Jungli Paneer
+- Menu: Veg Lavasi Kabab
+- Menu: Kaju Curry / Masala
+- Menu: Lasooni Methi / Palak
+- Menu: Veg Sunrise
+- Menu: Tandoori Roti [Plain / Butter]
+- Menu: Chapati [Plain / Butter]
+- Menu: Naan [Plain / Butter]
+- Menu: Garlic Naan [Plain / Butter]
+- Menu: Kulcha [Plain / Butter]
+- Menu: Lachha Paratha [Plain / Butter]
+- Menu: Stuffed Kulcha [Plain / Butter]
+- Menu: Tawa Paratha [Plain / Butter]
+- Menu: Cheese Naan [Plain / Butter]
+- Menu: Cheese Garlic Naan [Plain / Butter]
+- Menu: Missi Roti [Plain / Butter]
+- Menu: Methi Roti [Plain / Butter]
+- Menu: Kashmiri Naan [Plain / Butter]
+- Menu: Roti Basket [Plain / Butter]
+- Menu: Jeera Rice
+- Menu: Hot Chocolate Fudge
+- Menu: Sunday Special
+- Menu: X-mas Delight
+- Menu: Butterscotch [Single / Double]
+- Menu: Vanilla [Single / Double]
+- Menu: Kaju Draksh [Single / Double]
+- Menu: Chocolate [Single / Double]
+- Menu: Afghan Dry Fruit [Single / Double]
+- Menu: Blue Lagoon
+- Menu: Green Goddess
+- Menu: Sunrise
+- Menu: Pink Lady
+- Menu: Vanilla / Chocolate Milkshake
+- Menu: Milkshake with Ice-Cream
+- Menu: Cold Coffee with Ice-Cream
+- Menu: Special Mastani
+- Menu: Lassi
+- Menu: Butter Milk [Plain / Masala]
+- Menu: Jaljeera [Soda / Water]
+- Menu: Fresh Lime [Soda / Water]
+- Menu: Mineral Water
+- Menu: Fanta
+- Menu: Sprite
+- Menu: Thums up
+- Menu: Maaza
+- Menu: Soda
+- Rooms: Super Deluxe
+- Rooms: Deluxe
+- Public reviews: Chetan Pal
+- Public reviews: Sal P
+- Public reviews: PANKAJ PATIL
+- Public reviews: Rakesh Agrawal
+- Public reviews: Anita Kulkarni
+- Public reviews: Yogesh Chaudhari
+- Public reviews: Vaibhav J.
+- Public reviews: Sunita Sharma
+- amenities: Lift Service
+- amenities: Free High-speed Wi-Fi
+- amenities: Pure Veg Restaurant
+- amenities: Air-conditioned Rooms
+- amenities: Free Secure Parking
+- amenities: 24/7 Front Desk & Check-in
+- amenities: Family Safe & CCTV Security
+- amenities: Daily Housekeeping & Hot Water
+- attractions: Nahata College
+- attractions: Bhusawal Railway Junction
+- attractions: Hindu Saptashrungi Mata Temple
+- attractions: Alishan Water Park
+- Hotel details: address
+- Hotel details: rating
+- Hotel details: totalReviewsCount
+- Hotel details: priceLow
+- Hotel details: priceHigh
+- Hotel details: featuredDealPrice
+- Hotel details: description
+- Hotel details: mapsUrl
+- Hotel details: directionsUrl
+
+## Different values — PWA kept
+- Menu: Paneer Basket Sauce — description differs; PWA retained
+- Menu: Paneer Basket Sauce — price differs; PWA retained (legacy 280, PWA 260)
+- Menu: Bhindi Do Pyaza — description differs; PWA retained
+- Menu: Bhindi Do Pyaza — price differs; PWA retained (legacy 230, PWA 210)
+- Menu: Chana Koliwada — description differs; PWA retained
+- Menu: Chana Koliwada — price differs; PWA retained (legacy 190, PWA 170)
+- Menu: Poori Bhaji — description differs; PWA retained
+- Menu: Chole Bhature — description differs; PWA retained
+- Menu: Aloo Paratha with Curd — description differs; PWA retained
+- Menu: Gobi Paratha with Curd — description differs; PWA retained
+- Menu: Paneer Paratha with Curd — description differs; PWA retained
+- Menu: Poha — description differs; PWA retained
+- Menu: Veg Cutlet — description differs; PWA retained
+- Menu: Bread Butter with Jam — description differs; PWA retained
+- Menu: Bread Butter Toast — description differs; PWA retained
+- Menu: Pride Special Sandwich — description differs; PWA retained
+- Menu: Cheese Chutney Sandwich — description differs; PWA retained
+- Menu: Cheese Grilled Sandwich — description differs; PWA retained
+- Menu: Veg Club Sandwich — description differs; PWA retained
+- Menu: Veg Grilled Sandwich — description differs; PWA retained
+- Menu: Veg Cheese Grilled Sandwich — description differs; PWA retained
+- Menu: Veg Sandwich — description differs; PWA retained
+- Menu: Sabudana Khichadi — description differs; PWA retained
+- Menu: Sabudana Wada — description differs; PWA retained
+- Menu: Bournvita — description differs; PWA retained
+- Menu: Veg Pakoda — description differs; PWA retained
+- Menu: Paneer Pakoda — description differs; PWA retained
+- Menu: Chana Roasted — description differs; PWA retained
+- Menu: Chana Chaat — description differs; PWA retained
+- Menu: Peanut Chaat — description differs; PWA retained
+- Menu: Cheese Pakoda — description differs; PWA retained
+- Menu: Chana Garlic Roast — description differs; PWA retained
+- Menu: Aloo Chaat — description differs; PWA retained
+- Menu: Chinese Bhel — description differs; PWA retained
+- Menu: Veg Manchow Soup — description differs; PWA retained
+- Menu: Hot & Sour Soup — description differs; PWA retained
+- Menu: Tomato Soup — description differs; PWA retained
+- Menu: Lemon Coriander Soup — description differs; PWA retained
+- Menu: Sweetcorn Soup — description differs; PWA retained
+- Menu: Veg Clear Soup — description differs; PWA retained
+- Menu: Paneer Mumtaz — description differs; PWA retained
+- Menu: Paneer Tikka Masala — description differs; PWA retained
+- Menu: Paneer Butter Masala — description differs; PWA retained
+- Menu: Paneer Patakha Masala — description differs; PWA retained
+- Menu: Paneer Angara — description differs; PWA retained
+- Menu: Paneer Handi — description differs; PWA retained
+- Menu: Paneer Toofani — description differs; PWA retained
+- Menu: Palak Paneer — description differs; PWA retained
+- Menu: Paneer Bhurji — description differs; PWA retained
+- Menu: Paneer Adraki — description differs; PWA retained
+- Menu: Paneer Patiyala — description differs; PWA retained
+- Menu: Paneer Three Style — description differs; PWA retained
+- Menu: Paneer Three Style — price differs; PWA retained (legacy 340, PWA 345)
+- Menu: Kaju Paneer Masala — description differs; PWA retained
+- Menu: Lachhedar Paneer — description differs; PWA retained
+- Menu: Lachhedar Paneer — price differs; PWA retained (legacy 325, PWA 315)
+- Menu: Paneer Changezi — description differs; PWA retained
+- Menu: Paneer Power — description differs; PWA retained
+- Menu: Paneer Mirch Masala — description differs; PWA retained
+- Menu: Mutter Paneer Masala — description differs; PWA retained
+- Menu: Paneer Methi Chaman — description differs; PWA retained
+- Menu: Paneer Kadai — description differs; PWA retained
+- Menu: Paneer Kolhapuri — description differs; PWA retained
+- Menu: Mushroom Paneer Babycorn Masala — description differs; PWA retained
+- Menu: Dal Fry — description differs; PWA retained
+- Menu: Dal Maharani — description differs; PWA retained
+- Menu: Punjabi Kadhi Pakoda — description differs; PWA retained
+- Menu: Green Salad — description differs; PWA retained
+- Menu: Kuchumber Salad — description differs; PWA retained
+- Menu: Boondi Raita — description differs; PWA retained
+- Menu: Pineapple Raita — description differs; PWA retained
+- Menu: Mix Fruit Raita — description differs; PWA retained
+- Menu: Sindhi Papad — description differs; PWA retained
+- Menu: Chinese Platter — description differs; PWA retained
+- Menu: Paneer Chilly — description differs; PWA retained
+- Menu: Paneer Manchurian — description differs; PWA retained
+- Menu: Paneer Sancho — description differs; PWA retained
+- Menu: Paneer Satay — description differs; PWA retained
+- Menu: Paneer Spider Roll — description differs; PWA retained
+- Menu: Paneer Spring Roll — description differs; PWA retained
+- Menu: Paneer Spring Roll — price differs; PWA retained (legacy 315, PWA 325)
+- Menu: Thread Paneer — description differs; PWA retained
+- Menu: Paneer Salton — description differs; PWA retained
+- Menu: Paneer 65 — description differs; PWA retained
+- Menu: Paneer in Hot Garlic Sauce — description differs; PWA retained
+- Menu: Paneer Black Pepper — description differs; PWA retained
+- Menu: Paneer Black Pepper — price differs; PWA retained (legacy 285, PWA 210)
+- Menu: Veg Black Pepper — description differs; PWA retained
+- Menu: Veg Black Pepper — price differs; PWA retained (legacy 250, PWA 190)
+- Menu: Veg Manchurian — description differs; PWA retained
+- Menu: Veg Lollipop — description differs; PWA retained
+- Menu: Veg Spring Roll — description differs; PWA retained
+- Menu: Veg 65 — description differs; PWA retained
+- Menu: Veg Crispy — description differs; PWA retained
+- Menu: Veg Ball in Hot Garlic Sauce — description differs; PWA retained
+- Menu: Mushroom Babycorn Chilly — description differs; PWA retained
+- Menu: Veg Kothe — description differs; PWA retained
+- Menu: Veg Bullet — description differs; PWA retained
+- Menu: Veg Hot Pan — description differs; PWA retained
+- Menu: Crispy Corn Chilly — description differs; PWA retained
+- Menu: Honey Chilly Potato — description differs; PWA retained
+- Menu: Soyabean Chilly — description differs; PWA retained
+- Menu: Tandoori Platter — description differs; PWA retained
+- Menu: Paneer Tikka — description differs; PWA retained
+- Menu: Paneer Patakha Tikka — description differs; PWA retained
+- Menu: Paneer Reshmi Kabab — description differs; PWA retained
+- Menu: Paneer Afghani Tikka — description differs; PWA retained
+- Menu: Lehsuni Paneer Tikka — description differs; PWA retained
+- Menu: Paneer Jafrani Tikka — description differs; PWA retained
+- Menu: Paneer Achari Tikka — description differs; PWA retained
+- Menu: Paneer Achari Tikka — price differs; PWA retained (legacy 295, PWA 240)
+- Menu: Paneer Combo Tikka — description differs; PWA retained
+- Menu: Veg Hara Bhara Kabab — description differs; PWA retained
+- Menu: Veg Seekh Kabab — description differs; PWA retained
+- Menu: Veg Manchurian Tikka — description differs; PWA retained
+- Menu: Mushroom Babycorn Tikka — description differs; PWA retained
+- Menu: Veg Chilli Milli Kabab — description differs; PWA retained
+- Menu: Aloo Tikka — description differs; PWA retained
+- Menu: Veg Gulzari Kabab — description differs; PWA retained
+- Menu: Veg Uttaranchali Kabab — description differs; PWA retained
+- Menu: Paneer Tikka Shawarma — description differs; PWA retained
+- Menu: Paneer Tikka Shawarma — price differs; PWA retained (legacy 200, PWA 170)
+- Menu: Veg Triple Schezwan Rice — description differs; PWA retained
+- Menu: Veg Schezwan Rice — description differs; PWA retained
+- Menu: Veg Fried Rice — description differs; PWA retained
+- Menu: Mushroom Garlic Rice — description differs; PWA retained
+- Menu: Veg Combination Rice — description differs; PWA retained
+- Menu: Veg Triple Schezwan Noodles — description differs; PWA retained
+- Menu: Veg Schezwan Noodles — description differs; PWA retained
+- Menu: Veg Hakka Noodles — description differs; PWA retained
+- Menu: Veg Singapuri Noodles — description differs; PWA retained
+- Menu: Veg Manchurian Noodles — description differs; PWA retained
+- Menu: Veg Pride Special — description differs; PWA retained
+- Menu: Veg Chilli Milli — description differs; PWA retained
+- Menu: Veg Kadai — description differs; PWA retained
+- Menu: Veg Handi — description differs; PWA retained
+- Menu: Veg Kolhapuri — description differs; PWA retained
+- Menu: Mushroom Babycorn Masala — description differs; PWA retained
+- Menu: Shev Bhaji — description differs; PWA retained
+- Menu: Veg Adraki — description differs; PWA retained
+- Menu: Veg Adraki — price differs; PWA retained (legacy 270, PWA 190)
+- Menu: Chole Masala — description differs; PWA retained
+- Menu: Veg Toofani — description differs; PWA retained
+- Menu: Veg Jaipuri — description differs; PWA retained
+- Menu: Veg Zatpat — description differs; PWA retained
+- Menu: Veg Haryali — description differs; PWA retained
+- Menu: Aloo Gobi Banarsi — description differs; PWA retained
+- Menu: Veg Bukhara — description differs; PWA retained
+- Menu: Dum Aloo Punjabi — description differs; PWA retained
+- Menu: Green Peas Masala — description differs; PWA retained
+- Menu: Corn Palak — description differs; PWA retained
+- Menu: Veg Tawa Special — description differs; PWA retained
+- Menu: Mix Veg — description differs; PWA retained
+- Menu: Malai Kofta — description differs; PWA retained
+- Menu: Nargisi Kofta — description differs; PWA retained
+- Menu: Cheese Kofta — description differs; PWA retained
+- Menu: Veg Kofta — description differs; PWA retained
+- Menu: Paneer Kofta — description differs; PWA retained
+- Menu: Veg Dum Biryani — description differs; PWA retained
+- Menu: Veg Hyderabadi Biryani — description differs; PWA retained
+- Menu: Paneer Tikka Biryani — description differs; PWA retained
+- Menu: Kaju Paneer Biryani — description differs; PWA retained
+- Menu: Paneer Patakha Biryani — description differs; PWA retained
+- Menu: Steamed Rice — description differs; PWA retained
+- Menu: Dal Khichadi — description differs; PWA retained
+- Menu: Dal Khichadi with Tadka — description differs; PWA retained
+- Menu: Veg Pulao — description differs; PWA retained
+- Menu: Mutter Paneer Pulao — description differs; PWA retained
+- Menu: Curd Rice — description differs; PWA retained
+- Menu: Masala Rice — description differs; PWA retained
+- Menu: Lemon Rice — description differs; PWA retained
+- Menu: Honeymoon Surprise — description differs; PWA retained
+- Menu: Gulab Jamun — description differs; PWA retained
+- Menu: Gulab Jamun — price differs; PWA retained (legacy 55, PWA 30)
+- Menu: Rasgulla — description differs; PWA retained
+- Menu: Rasgulla — price differs; PWA retained (legacy 60, PWA 35)
+- Menu: Tutti Fruitti Nutti — description differs; PWA retained
+- Menu: Fruit Punch — description differs; PWA retained
+- Menu: Dry Fruit Milkshake — description differs; PWA retained
+- Menu: Dry Fruit Milkshake — price differs; PWA retained (legacy 130, PWA 140)
+- Menu: Dry Fruit Mastani — description differs; PWA retained
+- Menu: Mango Mastani — description differs; PWA retained
+- SEO title differs; current PWA wording retained.
+- SEO description differs; current PWA wording retained.
+
+## Only in PWA
+- Menu: Paneer Starters
+- Menu: Golden Crisp Pakodas
+- Menu: Royal Vrat & Fasting Specialties (Upvas Delicacies)
+- Menu: Chaat & Bhel Street Delicacies
+- Menu: Chana Specialities
+- Menu: Crisp Golden Spring Rolls
+- Menu: Signature Indo-Chinese Paneer Delights
+- Menu: Crunchy Garden Veg Starters
+- Menu: Crispy Corn, Baby Corn & Potato Crunch
+- Menu: Wok-Tossed Fried Rice Selections
+- Menu: Sizzling Hakka & Schezwan Noodles
+- Menu: Kofta Curries
+- Menu: Crispy Indian Papads
+- Menu: Packaged Real Fruit Juices
+- Menu: Chilled Aerated Beverages
+- Menu: Hot Beverages & Morning Brews
+- Menu: Gourmet Ice Cream Scoops
+- Menu: Green Leaf Dals (Palak & Methi)
+- Menu: Curd
+- Menu: Orange Packaged Fruit Juice
+- Menu: Mango Packaged Fruit Juice
+- Menu: Pineapple Packaged Fruit Juice
+- Menu: Guava Packaged Fruit Juice
+- Menu: Stuffed Parathas
+- Menu: Mix Veg Paratha with Curd
+- Menu: Artisan Sandwiches & Toasts
+- Menu: Tea (Special Masala)
+- Menu: Hot Coffee
+- Menu: Hot Milk
+- Menu: French Fries
+- Menu: Premier Soup Kettle & Broths
+- Menu: Noodles Spring Roll
+- Menu: Jungli Paneer Tikka
+- Menu: Premier Mini Thali
+- Menu: Premier Signature Thali
+- Menu: Premier Maharaja Thali
+- Menu: Indo-Chinese Combo
+- Menu: Kaju Curry
+- Menu: Lasooni Methi
+- Menu: Veg Sunrise Kofta
+- Menu: Dal Fry & Desi Ghee Tadka
+- Menu: Dal Tadka (Desi Ghee)
+- Menu: Cooling Raitas & Curd
+- Menu: Urad Papad
+- Menu: Nagali Papad
+- Menu: Tawa Chapatis & Parathas
+- Menu: Plain Tawa Chapati
+- Menu: Butter Tawa Chapati
+- Menu: Plain Tawa Paratha
+- Menu: Butter Tawa Paratha
+- Menu: Tandoori Roti Specialties
+- Menu: Plain Tandoori Roti
+- Menu: Butter Tandoori Roti
+- Menu: Plain Missi Roti
+- Menu: Butter Missi Roti
+- Menu: Plain Methi Roti
+- Menu: Butter Methi Roti
+- Menu: Tandoori Naan Specialties
+- Menu: Plain Naan
+- Menu: Butter Naan
+- Menu: Plain Garlic Naan
+- Menu: Butter Garlic Naan
+- Menu: Plain Cheese Naan
+- Menu: Butter Cheese Naan
+- Menu: Cheese Garlic Naan
+- Menu: Butter Cheese Garlic Naan
+- Menu: Kashmiri Naan
+- Menu: Kulchas & Laccha Paratha
+- Menu: Plain Kulcha
+- Menu: Butter Kulcha
+- Menu: Stuffed Kulcha
+- Menu: Plain Laccha Paratha
+- Menu: Butter Laccha Paratha
+- Menu: Assorted Roti Basket
+- Menu: Royal Dum & Handi Biryanis
+- Menu: Steamed & Jeera Rice
+- Menu: Fragrant Pulao & Rice Medley
+- Menu: Sunday Special Sundae
+- Menu: Butterscotch Ice Cream
+- Menu: Vanilla Ice Cream
+- Menu: Kaju Draksh Ice Cream
+- Menu: Chocolate Ice Cream
+- Menu: Afghan Dry Fruit Ice Cream
+- Menu: Blue Lagoon Mocktail
+- Menu: Green Godes Mocktail
+- Menu: Sunrise Mocktail
+- Menu: Cold Coffee
+- Menu: Special Punjabi Lassi
+- Menu: Butter Milk (Chhaas)
+- Menu: Jaljeera
+- Menu: Fresh Lime
+- Menu: Packaged Mineral Water
+- Menu: Thums Up (Chilled)
+- Menu: Sprite (Chilled)
+- Menu: Fanta (Chilled)
+- Menu: Maaza (Chilled Mango)
+- Menu: Soda (Kinley / Bisleri)
+- Menu: Paneer in Hot Garlic Sauce
+- Menu: Chilli Chinese Pasta
+- Menu: Desi Masala Pasta
+- Menu: Kaju Masala
+- Menu: Lasooni Palak
+- Menu: Veg Diwani Handi
+- Menu: Dilkhush Kofta
+- Menu: Dal Palak
+- Menu: Dal Palak Tadka
+- Menu: Dal Methi
+- Menu: Dal Methi Tadka
+- Menu: Mix Veg Raita
+- Menu: Veg Manchurian Rice
+- Menu: Doodh Shev Bhaji
+- Menu: Shev Latpat
+- Menu: Vanilla Milkshake
+- Menu: Chocolate Milkshake
+- Menu: Mango Milkshake
+- Menu: Dryfruit Milkshake
+- Menu: Milkshakes
+- Menu: Mastani
+- Menu: Mocktails
+- Menu: Tandoori Veg Starters
+- Menu: Crispy Fried Veg Starters
+- Menu: Homestyle Veg Favourites
+- Menu: Royal Veg Gravies
+- Menu: Tawa & Kadhai Specials
+- Menu: Signature Paneer Creations
+- Menu: Rich & Creamy Paneer
+- Menu: Spicy & Tawa Paneer
+- Menu: Traditional Indian Sweets
+- Menu: Signature Sundaes
+- Rooms: Premier Royale King
+- Rooms: Premier Signature Queen
+- Rooms: Premier Companion Twin
+- amenities:  King Size Luxury Bed
+- amenities:  Total 2 Exclusive Rooms in Hotel
+- amenities:  Silent Split Air Conditioning (Split AC)
+- amenities:  2 Complimentary Packaged Mineral Water Bottles
+- amenities:  Electric Kettle & 2 Complimentary Premix Teas
+- amenities:  Complimentary Welcome Snacks Basket
+- amenities:  Toothbrush, Toothpaste & Shampoo Included
+- amenities:  Complimentary Toiletries
+- amenities:  24x7 Geyser Hot Water & Fresh Towels
+- amenities:  Large Screen LED TV with Cable Connection & Free Wi-Fi
+- amenities:  Front Desk Intercom & Room Service (7:30 AM – 10:30 PM)
+- amenities:  Can Accommodate 2–3 Extra Beds (₹300/bed)
+- amenities:  Queen Size Bed
+- amenities:  Total 4 Rooms in Hotel
+- amenities:  Flat Screen LED TV with Cable Connection & Free Wi-Fi
+- amenities:  Can Accommodate 1 Extra Bed (₹300/bed)
+- amenities:  2 Separate Single Beds
+- amenities:  Total 8 Rooms in Hotel
+- amenities:  Can Accommodate 2 Extra Beds (₹300/bed)
+
+## Parsing/privacy notes
+- Credentials and contact-like fields withheld: 2. Values were not printed or imported.
+- None identified.

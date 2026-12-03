@@ -1,6 +1,6 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
 const calls=[];const c={console,BroadcastChannel:class{postMessage(value){calls.push(value.scope);}},window:{},document:{readyState:'loading',addEventListener(){},getElementById(){return null;}}};
-vm.runInNewContext(fs.readFileSync('app.js','utf8')+';window.App=HotelPremierApp;',c);
+vm.runInNewContext(fs.readFileSync('assets/js/app.js','utf8')+';window.App=HotelPremierApp;',c);
 const app=Object.create(c.window.App.prototype);Object.assign(app,{currentCategory:'morning-delights',loadMenuData:async()=>calls.push('read-menu'),renderRoomCarousels:async()=>calls.push('rooms'),initHeroCarousel:async()=>calls.push('hero'),renderSectionSlideshow:async()=>calls.push('collection'),renderCategoryCards:()=>calls.push('cards'),renderMenu:()=>calls.push('menu')});app.setupBroadcastChannel();
 (async()=>{
  await app.broadcast.onmessage({data:{type:'MENU_UPDATED',scope:'rooms'}});assert.deepEqual(calls.splice(0),['rooms']);

@@ -1,5 +1,5 @@
 const fs=require('node:fs'),assert=require('node:assert/strict');
-const base=fs.readFileSync('styles.css','utf8'),theme=fs.readFileSync('theme-tokens.css','utf8'),html=fs.readFileSync('index.html','utf8');
+const base=fs.readFileSync('assets/css/styles.css','utf8'),theme=fs.readFileSync('assets/css/theme-tokens.css','utf8'),html=fs.readFileSync('index.html','utf8');
 function block(selector){const start=base.indexOf(selector+' {');assert.ok(start>=0,selector);return base.slice(start,base.indexOf('}',start));}
 assert.match(block('.room-editorial-desc'),/color: var\(--muted/);
 assert.match(block('.room-rate-breakdown'),/background: var\(--surface-secondary/);

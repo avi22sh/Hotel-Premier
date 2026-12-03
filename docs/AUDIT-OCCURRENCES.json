@@ -1,0 +1,267 @@
+[
+  {
+    "file": "FINALIZATION-REVIEW.md",
+    "line": 132,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "FINALIZATION-REVIEW.md",
+    "line": 141,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "FINALIZATION-REVIEW.md",
+    "line": 155,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "Push-To-GitHub.bat",
+    "line": 34,
+    "type": "legacy-host"
+  },
+  {
+    "file": "Push-To-GitHub.bat",
+    "line": 34,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "Start-QR-Menu-Server.ps1",
+    "line": 74,
+    "type": "legacy-host"
+  },
+  {
+    "file": "assets/js/admin.js",
+    "line": 2624,
+    "type": "legacy-host"
+  },
+  {
+    "file": "assets/js/admin.js",
+    "line": 2624,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "index.html",
+    "line": 24,
+    "type": "legacy-host"
+  },
+  {
+    "file": "index.html",
+    "line": 24,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "index.html",
+    "line": 28,
+    "type": "legacy-host"
+  },
+  {
+    "file": "index.html",
+    "line": 28,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "index.html",
+    "line": 29,
+    "type": "legacy-host"
+  },
+  {
+    "file": "index.html",
+    "line": 29,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "index.html",
+    "line": 39,
+    "type": "legacy-host"
+  },
+  {
+    "file": "index.html",
+    "line": 39,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "assets/js/publish-bundle.js",
+    "line": 275,
+    "type": "legacy-host"
+  },
+  {
+    "file": "assets/js/publish-bundle.js",
+    "line": 275,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "assets/js/publish-bundle.js",
+    "line": 302,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "reports/admin-publish-repair-2026-11-26.json",
+    "line": 4,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "reports/enquiry-detail-audit-22.69.md",
+    "line": 4,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "reports/events-review-audit-22.66.md",
+    "line": 4,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "reports/group-form-home-qa-22.23.json",
+    "line": 4,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "reports/guest-theme-audit-22.67.md",
+    "line": 3,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "reports/live-language-layout-qa-22.17.json",
+    "line": 4,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "reports/live-mobile-qa-22.14.json",
+    "line": 3,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "reports/secondary-guest-audit-22.68.md",
+    "line": 3,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "reports/stay-iphone-audit-22.27.md",
+    "line": 20,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "reports/unlocked-admin-audit-22.31.md",
+    "line": 24,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "robots.txt",
+    "line": 6,
+    "type": "legacy-host"
+  },
+  {
+    "file": "robots.txt",
+    "line": 6,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "sitemap.xml",
+    "line": 4,
+    "type": "legacy-host"
+  },
+  {
+    "file": "sitemap.xml",
+    "line": 4,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "sitemap.xml",
+    "line": 10,
+    "type": "legacy-host"
+  },
+  {
+    "file": "sitemap.xml",
+    "line": 10,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "sitemap.xml",
+    "line": 16,
+    "type": "legacy-host"
+  },
+  {
+    "file": "sitemap.xml",
+    "line": 16,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "sitemap.xml",
+    "line": 22,
+    "type": "legacy-host"
+  },
+  {
+    "file": "sitemap.xml",
+    "line": 22,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "sitemap.xml",
+    "line": 28,
+    "type": "legacy-host"
+  },
+  {
+    "file": "sitemap.xml",
+    "line": 28,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "sitemap.xml",
+    "line": 34,
+    "type": "legacy-host"
+  },
+  {
+    "file": "sitemap.xml",
+    "line": 34,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "tests/guest-network-regression.cjs",
+    "line": 5,
+    "type": "legacy-host"
+  },
+  {
+    "file": "tests/guest-network-regression.cjs",
+    "line": 5,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "tests/owner-update-regression.cjs",
+    "line": 27,
+    "type": "legacy-host"
+  },
+  {
+    "file": "tests/owner-update-regression.cjs",
+    "line": 27,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "tests/owner-update-regression.cjs",
+    "line": 28,
+    "type": "legacy-host"
+  },
+  {
+    "file": "tests/owner-update-regression.cjs",
+    "line": 28,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "tests/pages-deployment-regression.cjs",
+    "line": 5,
+    "type": "legacy-host"
+  },
+  {
+    "file": "tests/pages-deployment-regression.cjs",
+    "line": 5,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "tests/service-worker-strategies-regression.cjs",
+    "line": 3,
+    "type": "legacy-subpath"
+  },
+  {
+    "file": "tests/service-worker-strategies-regression.cjs",
+    "line": 7,
+    "type": "legacy-subpath"
+  }
+]

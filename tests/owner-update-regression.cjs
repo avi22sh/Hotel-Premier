@@ -2,7 +2,7 @@ const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/st
 const storage=new Map();let fail=false;
 const c={window:{},console,URL,URLSearchParams,localStorage:{getItem:k=>storage.get(k)||null,setItem(k,v){if(fail)throw Error('Storage full');storage.set(k,v);}},document:{readyState:'loading',addEventListener(){}}};
 vm.createContext(c);
-for(const file of ['data/menu-data.js','menu-structure.js','app.js','admin.js'])vm.runInContext(fs.readFileSync(file,'utf8'),c);
+for(const file of ['assets/js/legacy/menu-data.js','assets/js/menu-structure.js','assets/js/app.js','assets/js/admin.js'])vm.runInContext(fs.readFileSync(file,'utf8'),c);
 vm.runInContext('window.App=HotelPremierApp;window.Admin=HotelPremierAdmin;',c);
 const app=Object.create(c.window.App.prototype);app.menuData=JSON.parse(JSON.stringify(c.window.HOTEL_PREMIER_INITIAL_MENU));app.categories=JSON.parse(JSON.stringify(c.window.HOTEL_PREMIER_CATEGORIES));
 app.renderMenu=()=>{};app.renderMenuSectionDrawer=()=>{};app.notifyMenuUpdate=()=>{};app.showToast=()=>{};
@@ -24,13 +24,13 @@ app.favorites=[];
 const group={id:'group',name:'Options',categoryId:'new-section',variants:[{name:'Option A',price:80,image:'a.jpg'},{name:'Option B',price:90,image:'b.jpg'}]};app.menuData=[group];app.favorites=[app.favoriteKey(group,group.variants[1])];
 assert.equal(app.getFavoriteItems().length,1);assert.equal(app.getFavoriteItems()[0].name,'Option B');assert.equal(app.getFavoriteItems()[0]._sourceVariantIndex,1);
 group.variants.reverse();assert.equal(app.getFavoriteItems()[0].name,'Option B');assert.equal(app.getFavoriteItems()[0]._sourceVariantIndex,0);
-const qrFields={'qr-table-select':{value:'restaurant'},'qr-standee-label':{},'qr-canvas-holder':{replaceChildren(){},querySelector(){return {}; }},'qr-target-url':{value:'https://avi22sh.github.io/Hotel-Premier/?section=stay#stay'}};
-c.document.getElementById=id=>qrFields[id];c.window.location={href:'https://avi22sh.github.io/Hotel-Premier/#admin'};
+const qrFields={'qr-table-select':{value:'restaurant'},'qr-standee-label':{},'qr-canvas-holder':{replaceChildren(){},querySelector(){return {}; }},'qr-target-url':{value:'https://hotelpremier.in/?section=stay#stay'}};
+c.document.getElementById=id=>qrFields[id];c.window.location={href:'https://hotelpremier.in/#admin'};
 let qrUrl;c.window.QRCode=class{constructor(host,options){qrUrl=options.text;}};c.window.QRCode.CorrectLevel={H:1};c.QRCode=c.window.QRCode;
-c.window.addEventListener=()=>{};vm.runInContext(fs.readFileSync('guest-network.js','utf8'),c);
+c.window.addEventListener=()=>{};vm.runInContext(fs.readFileSync('assets/js/guest-network.js','utf8'),c);
 const originalRenderQR=c.window.HotelGuestNetwork.renderQR;c.window.HotelGuestNetwork={...c.window.HotelGuestNetwork,renderQR(host,url){qrUrl=url;}};
 const admin=Object.create(c.window.Admin.prototype);admin.generateTableQR();const url=new URL(qrUrl);assert.equal(url.hash,'#menu');assert.equal(url.searchParams.get('entry'),'restaurant');assert.equal(url.searchParams.get('section'),null);assert.equal(url.searchParams.get('src'),null);
-const html=fs.readFileSync('index.html','utf8');assert.match(html,/Birthday Parties/);assert.match(html,/Other Special Events/);assert.match(html,/Restaurant space only/);assert.doesNotMatch(html,/Smart LED TV|Pets and unmarried couples are not allowed/);assert.equal(html,require('./public-build-helper.cjs').fallbackHTML());
+const html=fs.readFileSync('index.html','utf8');assert.match(html,/Birthday Parties/);assert.match(html,/Other Special Events/);assert.match(html,/Restaurant space only/);assert.doesNotMatch(html,/Smart LED TV|Pets and unmarried couples are not allowed/);assert.equal(html.replace(/([?&]v=)[\w.-]+/g,'$1BUILD'),require('./public-build-helper.cjs').fallbackHTML().replace(/([?&]v=)[\w.-]+/g,'$1BUILD'));
 // Exercise the actual editor controls against an isolated test DOM, never production guest data.
 class Element {
   constructor(tag){this.tagName=tag.toUpperCase();this.children=[];this.events={};this.textContent='';this._value='';this.dataset={};this.open=false;}

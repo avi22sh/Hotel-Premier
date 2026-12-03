@@ -1,0 +1,327 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "slide-pride-dining",
+      "image": "assets/img/hotel-images/restaurant-dining-hall-1.jpg",
+      "title": "Pride Pure Veg AC Restaurant",
+      "subtitle": "Elegant Air-Conditioned Dining Hall • Pure Vegetarian Delicacies & Warm Hospitality",
+      "collection": "restaurant_hero",
+      "visible": true,
+      "sort": 0,
+      "translations": {
+        "en": {
+          "name": "Pride Pure Veg AC Restaurant",
+          "description": "Elegant Air-Conditioned Dining Hall • Pure Vegetarian Delicacies & Warm Hospitality"
+        },
+        "hi": {
+          "name": "Pride Pure Veg AC Restaurant",
+          "description": "Elegant Air-Conditioned Dining Hall • Pure Vegetarian Delicacies & Warm Hospitality"
+        },
+        "mr": {
+          "name": "Pride Pure Veg AC Restaurant",
+          "description": "Elegant Air-Conditioned Dining Hall • Pure Vegetarian Delicacies & Warm Hospitality"
+        }
+      }
+    },
+    {
+      "id": "slide-pride-hall",
+      "image": "assets/img/hotel-images/restaurant-dining-hall-2.jpg",
+      "title": "A Refined Family Dining Experience",
+      "subtitle": "Comfortable Ambience • Freshly Prepared Khandeshi, North & South Indian Cuisine",
+      "collection": "restaurant_hero",
+      "visible": true,
+      "sort": 1,
+      "translations": {
+        "en": {
+          "name": "A Refined Family Dining Experience",
+          "description": "Comfortable Ambience • Freshly Prepared Khandeshi, North & South Indian Cuisine"
+        },
+        "hi": {
+          "name": "A Refined Family Dining Experience",
+          "description": "Comfortable Ambience • Freshly Prepared Khandeshi, North & South Indian Cuisine"
+        },
+        "mr": {
+          "name": "A Refined Family Dining Experience",
+          "description": "Comfortable Ambience • Freshly Prepared Khandeshi, North & South Indian Cuisine"
+        }
+      }
+    },
+    {
+      "id": "slide-thali",
+      "image": "assets/img/menu-images/thalis/maharaja-thali.jpg",
+      "title": "Premier Maharaja Royal Thali",
+      "subtitle": "Lavish Multi-Course Pure Veg Feast • Authentic Indian Hospitality",
+      "collection": "restaurant_hero",
+      "visible": true,
+      "sort": 2,
+      "translations": {
+        "en": {
+          "name": "Premier Maharaja Royal Thali",
+          "description": "Lavish Multi-Course Pure Veg Feast • Authentic Indian Hospitality"
+        },
+        "hi": {
+          "name": "Premier Maharaja Royal Thali",
+          "description": "Lavish Multi-Course Pure Veg Feast • Authentic Indian Hospitality"
+        },
+        "mr": {
+          "name": "Premier Maharaja Royal Thali",
+          "description": "Lavish Multi-Course Pure Veg Feast • Authentic Indian Hospitality"
+        }
+      }
+    },
+    {
+      "id": "slide-paneer",
+      "image": "assets/img/menu-images/paneer-specialities/paneer-butter-masala.jpg",
+      "title": "Royal Paneer & North Indian Gravies",
+      "subtitle": "Prepared Fresh in Pride Kitchen with Pure Desi Spices & Butter",
+      "collection": "restaurant_hero",
+      "visible": true,
+      "sort": 3,
+      "translations": {
+        "en": {
+          "name": "Royal Paneer & North Indian Gravies",
+          "description": "Prepared Fresh in Pride Kitchen with Pure Desi Spices & Butter"
+        },
+        "hi": {
+          "name": "Royal Paneer & North Indian Gravies",
+          "description": "Prepared Fresh in Pride Kitchen with Pure Desi Spices & Butter"
+        },
+        "mr": {
+          "name": "Royal Paneer & North Indian Gravies",
+          "description": "Prepared Fresh in Pride Kitchen with Pure Desi Spices & Butter"
+        }
+      }
+    },
+    {
+      "id": "slide-tandoor",
+      "image": "assets/img/menu-images/tandoor-classics/tandoori-platter.jpg",
+      "title": "Sizzling Tandoor Classics & Kababs",
+      "subtitle": "Smoky Paneer Tikka, Reshmi Kabab & Hara Bhara from Clay Oven",
+      "collection": "restaurant_hero",
+      "visible": true,
+      "sort": 4,
+      "translations": {
+        "en": {
+          "name": "Sizzling Tandoor Classics & Kababs",
+          "description": "Smoky Paneer Tikka, Reshmi Kabab & Hara Bhara from Clay Oven"
+        },
+        "hi": {
+          "name": "Sizzling Tandoor Classics & Kababs",
+          "description": "Smoky Paneer Tikka, Reshmi Kabab & Hara Bhara from Clay Oven"
+        },
+        "mr": {
+          "name": "Sizzling Tandoor Classics & Kababs",
+          "description": "Smoky Paneer Tikka, Reshmi Kabab & Hara Bhara from Clay Oven"
+        }
+      }
+    },
+    {
+      "id": "slide-biryani",
+      "image": "assets/img/menu-images/rice-biryani-fiesta/veg-dum-biryani.jpg",
+      "title": "Aromatic Veg Dum Biryani & Pulao",
+      "subtitle": "Slow-Cooked Fragrant Basmati Rice with Rich Spices & Veg Raita",
+      "collection": "restaurant_hero",
+      "visible": true,
+      "sort": 5,
+      "translations": {
+        "en": {
+          "name": "Aromatic Veg Dum Biryani & Pulao",
+          "description": "Slow-Cooked Fragrant Basmati Rice with Rich Spices & Veg Raita"
+        },
+        "hi": {
+          "name": "Aromatic Veg Dum Biryani & Pulao",
+          "description": "Slow-Cooked Fragrant Basmati Rice with Rich Spices & Veg Raita"
+        },
+        "mr": {
+          "name": "Aromatic Veg Dum Biryani & Pulao",
+          "description": "Slow-Cooked Fragrant Basmati Rice with Rich Spices & Veg Raita"
+        }
+      }
+    },
+    {
+      "id": "slide-breakfast",
+      "image": "assets/img/menu-uploads/published-623d7fe5a8ab25a5b61a7176.webp",
+      "title": "Morning Delights Breakfast",
+      "subtitle": "Golden Crispy Poori Bhaji, Chole Bhature, Hot Parathas & Special Tea",
+      "collection": "restaurant_hero",
+      "visible": true,
+      "sort": 6,
+      "translations": {
+        "en": {
+          "name": "Morning Delights Breakfast",
+          "description": "Golden Crispy Poori Bhaji, Chole Bhature, Hot Parathas & Special Tea"
+        },
+        "hi": {
+          "name": "Morning Delights Breakfast",
+          "description": "Golden Crispy Poori Bhaji, Chole Bhature, Hot Parathas & Special Tea"
+        },
+        "mr": {
+          "name": "Morning Delights Breakfast",
+          "description": "Golden Crispy Poori Bhaji, Chole Bhature, Hot Parathas & Special Tea"
+        }
+      }
+    },
+    {
+      "id": "slide-chinese",
+      "image": "assets/img/menu-images/indo-chinese-nibbles/chinese-platter.jpg",
+      "title": "Indo-Chinese Wok & Starters",
+      "subtitle": "Crispy Manchurian, Paneer Chilly, Spring Rolls & Sizzling Noodles",
+      "collection": "restaurant_hero",
+      "visible": true,
+      "sort": 7,
+      "translations": {
+        "en": {
+          "name": "Indo-Chinese Wok & Starters",
+          "description": "Crispy Manchurian, Paneer Chilly, Spring Rolls & Sizzling Noodles"
+        },
+        "hi": {
+          "name": "Indo-Chinese Wok & Starters",
+          "description": "Crispy Manchurian, Paneer Chilly, Spring Rolls & Sizzling Noodles"
+        },
+        "mr": {
+          "name": "Indo-Chinese Wok & Starters",
+          "description": "Crispy Manchurian, Paneer Chilly, Spring Rolls & Sizzling Noodles"
+        }
+      }
+    },
+    {
+      "id": "property-1",
+      "collection": "property",
+      "image": "assets/img/hotel-images/exterior-facade-enhanced.jpg",
+      "title": "Premier Multi-Story Property on Jamner Road",
+      "description": "Hotel Premier Landmark Facade",
+      "visible": true,
+      "sort": 8,
+      "translations": {
+        "en": {
+          "name": "Premier Multi-Story Property on Jamner Road",
+          "description": "Hotel Premier Landmark Facade"
+        },
+        "hi": {
+          "name": "Premier Multi-Story Property on Jamner Road",
+          "description": "Hotel Premier Landmark Facade"
+        },
+        "mr": {
+          "name": "Premier Multi-Story Property on Jamner Road",
+          "description": "Hotel Premier Landmark Facade"
+        }
+      }
+    },
+    {
+      "id": "property-2",
+      "collection": "property",
+      "image": "assets/img/hotel-images/atrium-elevator-enhanced.jpg",
+      "title": "Spacious Elevator Access to All Room Floors",
+      "description": "Modern Elevator & Atrium",
+      "visible": true,
+      "sort": 9,
+      "translations": {
+        "en": {
+          "name": "Spacious Elevator Access to All Room Floors",
+          "description": "Modern Elevator & Atrium"
+        },
+        "hi": {
+          "name": "Spacious Elevator Access to All Room Floors",
+          "description": "Modern Elevator & Atrium"
+        },
+        "mr": {
+          "name": "Spacious Elevator Access to All Room Floors",
+          "description": "Modern Elevator & Atrium"
+        }
+      }
+    },
+    {
+      "id": "property-3",
+      "collection": "property",
+      "image": "assets/img/hotel-images/restaurant-dining-enhanced.jpg",
+      "title": "Air-Conditioned Family Dining Hall",
+      "description": "Pride Pure Veg AC Restaurant",
+      "visible": true,
+      "sort": 10,
+      "translations": {
+        "en": {
+          "name": "Air-Conditioned Family Dining Hall",
+          "description": "Pride Pure Veg AC Restaurant"
+        },
+        "hi": {
+          "name": "Air-Conditioned Family Dining Hall",
+          "description": "Pride Pure Veg AC Restaurant"
+        },
+        "mr": {
+          "name": "Air-Conditioned Family Dining Hall",
+          "description": "Pride Pure Veg AC Restaurant"
+        }
+      }
+    },
+    {
+      "id": "property-4",
+      "collection": "property",
+      "image": "assets/img/hotel-images/s-dlx-balcony-terrace-view.jpg",
+      "title": "A Little Space to Pause",
+      "description": "Premier Royale King Balcony",
+      "visible": true,
+      "sort": 11,
+      "translations": {
+        "en": {
+          "name": "A Little Space to Pause",
+          "description": "Premier Royale King Balcony"
+        },
+        "hi": {
+          "name": "A Little Space to Pause",
+          "description": "Premier Royale King Balcony"
+        },
+        "mr": {
+          "name": "A Little Space to Pause",
+          "description": "Premier Royale King Balcony"
+        }
+      }
+    },
+    {
+      "id": "property-5",
+      "collection": "property",
+      "image": "assets/img/hotel-images/s-dlx-washroom-sanitized-1.jpg",
+      "title": "Sparkling Sanitized Modern Ensuite Bathroom",
+      "description": "Pristine Sanitized Bathroom",
+      "visible": true,
+      "sort": 12,
+      "translations": {
+        "en": {
+          "name": "Sparkling Sanitized Modern Ensuite Bathroom",
+          "description": "Pristine Sanitized Bathroom"
+        },
+        "hi": {
+          "name": "Sparkling Sanitized Modern Ensuite Bathroom",
+          "description": "Pristine Sanitized Bathroom"
+        },
+        "mr": {
+          "name": "Sparkling Sanitized Modern Ensuite Bathroom",
+          "description": "Pristine Sanitized Bathroom"
+        }
+      }
+    },
+    {
+      "id": "property-6",
+      "collection": "property",
+      "image": "assets/img/hotel-images/exterior-entrance-night.jpg",
+      "title": "Illuminated Hotel Premier Entrance",
+      "description": "Grand Hotel Entrance at Night",
+      "visible": true,
+      "sort": 13,
+      "translations": {
+        "en": {
+          "name": "Illuminated Hotel Premier Entrance",
+          "description": "Grand Hotel Entrance at Night"
+        },
+        "hi": {
+          "name": "Illuminated Hotel Premier Entrance",
+          "description": "Grand Hotel Entrance at Night"
+        },
+        "mr": {
+          "name": "Illuminated Hotel Premier Entrance",
+          "description": "Grand Hotel Entrance at Night"
+        }
+      }
+    }
+  ]
+}

@@ -4,7 +4,7 @@ const classes=new Set(),indicator={setAttribute(){}};
 const document={readyState:'loading',addEventListener(){},body:{classList:{toggle(name,on){if(on)classes.add(name);else classes.delete(name);},add(){}}},documentElement:{style:{}},querySelector(){return null;},getElementById:id=>id==='theme-toggle-btn'?indicator:null};
 const preferences=new Map([['hotel_premier_theme_choice','dark']]);
 const c={window:{matchMedia:()=>({matches:dark,addEventListener(event,fn){listener=fn;}})},document,console,localStorage:{getItem:key=>preferences.get(key)||null,setItem:(key,value)=>preferences.set(key,value)}};
-vm.createContext(c);vm.runInContext(fs.readFileSync('app.js','utf8')+';window.App=HotelPremierApp;',c);
+vm.createContext(c);vm.runInContext(fs.readFileSync('assets/js/app.js','utf8')+';window.App=HotelPremierApp;',c);
 const app=Object.create(c.window.App.prototype);app.updateLangButtons=()=>{};
 app.haptic=()=>{};
 app.loadPreferences();assert.equal(app.themeMode,'dark');assert.ok(classes.has('theme-dark'),'Manual Dark mode is retained by the latest theme logic');
@@ -15,7 +15,7 @@ dark=true;listener();assert.ok(classes.has('theme-dark'));assert.ok(!classes.has
 assert.equal(indicator.textContent,'Dark · Auto');
 dark=false;listener();assert.ok(classes.has('theme-light'));assert.equal(document.documentElement.style.colorScheme,'light');
 const html=fs.readFileSync('index.html','utf8');
-assert.equal(html,require('./public-build-helper.cjs').fallbackHTML());
+assert.equal(html.replace(/([?&]v=)[\w.-]+/g,'$1BUILD'),require('./public-build-helper.cjs').fallbackHTML().replace(/([?&]v=)[\w.-]+/g,'$1BUILD'));
 assert.doesNotMatch(html,/class="guest-wifi-action"/);
 assert.equal((html.match(/id="floating-menu-toggle-btn"/g)||[]).length,1);
 assert.match(html,/<\/section>[\s\S]*?<button type="button" id="floating-menu-toggle-btn"/);

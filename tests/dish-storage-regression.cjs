@@ -5,7 +5,7 @@ const path = require('node:path');
 const context = vm.createContext({ window: { HotelPhotoStorage:{pack:async value=>value,checkSpace:async()=>{},compact:value=>value,hydrate:value=>value,normalizePaths:value=>value} }, console: { warn() {} }, localStorage: {
   getItem() { return null; }, setItem() {}
 } });
-vm.runInContext(fs.readFileSync(path.join(__dirname, '..', 'storage.js'), 'utf8'), context);
+vm.runInContext(fs.readFileSync(path.join(__dirname, '..', 'assets/js/storage.js'), 'utf8'), context);
 (async () => {
   const storage = context.window.HOTEL_STORAGE;
   await storage.initPromise;

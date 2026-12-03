@@ -3,7 +3,7 @@ const fs = require('node:fs');
 const vm = require('node:vm');
 const context = { window: {}, console, document: { readyState: 'loading', addEventListener() {} } };
 vm.createContext(context);
-for (const file of ['data/menu-data.js', 'app.js', 'admin.js']) {
+for (const file of ['assets/js/legacy/menu-data.js', 'assets/js/app.js', 'assets/js/admin.js']) {
   vm.runInContext(fs.readFileSync(file, 'utf8'), context);
 }
 vm.runInContext('window.App = HotelPremierApp; window.Admin = HotelPremierAdmin;', context);

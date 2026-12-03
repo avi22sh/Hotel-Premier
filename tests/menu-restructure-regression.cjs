@@ -1,5 +1,5 @@
 const assert=require('node:assert/strict'),fs=require('node:fs');
-const {loadMenu}=require('../tools/menu-runtime.cjs');
+const {loadMenu}=require('../scripts/menu-runtime.cjs');
 (async()=>{
  const {app,window:w}=await loadMenu(undefined,'tests/fixtures/menu-release-22.104.js'),items=app.menuData,get=id=>items.find(d=>d.id===id);
  const before=JSON.parse(fs.readFileSync('tests/fixtures/menu-business-before-22-98.json','utf8'));

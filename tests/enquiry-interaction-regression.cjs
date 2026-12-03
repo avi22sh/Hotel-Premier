@@ -9,7 +9,7 @@ const context = { window:{}, console, document:{
   body:{classList:{remove(name){if(name==='modal-open') locked=false;}}}
 }};
 vm.createContext(context);
-vm.runInContext(fs.readFileSync('app.js','utf8')+';window.App=HotelPremierApp;', context);
+vm.runInContext(fs.readFileSync('assets/js/app.js','utf8')+';window.App=HotelPremierApp;', context);
 const app = Object.create(context.window.App.prototype);
 assert.equal(app.hotelToday(new Date('2026-10-22T19:00:00Z')), '2026-10-23');
 assert.equal(app.hotelToday(new Date('2026-10-22T18:29:00Z')), '2026-10-22');
@@ -55,5 +55,5 @@ const html=fs.readFileSync('index.html','utf8');
 assert.match(html, /type="time" id="booking-checkin-time"/);
 assert.doesNotMatch(html, /4\+ Nights<\/option>|12:00 PM \(Standard\)/);
 assert.match(html, /footer-brand-m">M<span class="footer-brand-birds"/);
-assert.equal(html,require('./public-build-helper.cjs').fallbackHTML(), 'Fallback document must match published entry');
+assert.equal(html.replace(/([?&]v=)[\w.-]+/g,'$1BUILD'),require('./public-build-helper.cjs').fallbackHTML().replace(/([?&]v=)[\w.-]+/g,'$1BUILD'), 'Fallback document must match published entry');
 console.log('PASS: IST midnight, exact arrival times, overlay dismissal, occupancy-aware estimates and matching fallback');

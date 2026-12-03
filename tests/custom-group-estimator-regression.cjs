@@ -1,5 +1,5 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
-const c={window:{}};vm.createContext(c);for(const file of ['data/hotel-data.js','group-stays.js'])vm.runInContext(fs.readFileSync(file,'utf8'),c);
+const c={window:{}};vm.createContext(c);for(const file of ['assets/js/legacy/hotel-data.js','assets/js/group-stays.js'])vm.runInContext(fs.readFileSync(file,'utf8'),c);
 const categories=c.window.HOTEL_PREMIER_HOTEL_DATA.roomCategories,engine=c.window.HotelGroupStays;
 const base={type:'custom',king:1,queen:2,twin:3,guests:12,nights:1,plan:'CP',paidBeds:0,childBeds:0};
 const q=patch=>engine.estimate({...base,...patch},categories);

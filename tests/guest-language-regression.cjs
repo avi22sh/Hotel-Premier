@@ -6,7 +6,7 @@ const optionNode={nodeValue:'Room only',parentElement:option};nodes.push(optionN
 const root={querySelectorAll:()=>[field]};
 const doc={readyState:'loading',documentElement:{lang:'en'},body:root,addEventListener(){},createTreeWalker(){let index=0;return {nextNode:()=>nodes[index++]||null};}};
 const context={window:{},document:doc,console,queueMicrotask};vm.createContext(context);
-for(const file of ['data/translations.js','data/menu-data.js','data/interface-copy.js','data/guest-localization.js'])vm.runInContext(fs.readFileSync(file,'utf8'),context);
+for(const file of ['assets/js/legacy/translations.js','assets/js/legacy/menu-data.js','assets/js/legacy/interface-copy.js','assets/js/legacy/guest-localization.js'])vm.runInContext(fs.readFileSync(file,'utf8'),context);
 const i18n=context.window.HOTEL_PREMIER_I18N,language=context.window.HotelGuestLanguage;
 for(const lang of ['hi','mr']){
  i18n.currentLang=lang;language.sync();assert.equal(doc.documentElement.lang,lang);assert.match(nodes[0].nodeValue,/[\u0900-\u097f]/);assert.match(nodes[1].nodeValue,/[\u0900-\u097f]/);assert.match(field.attrs.placeholder,/[\u0900-\u097f]/);assert.equal(field.value,'Guest-entered name');assert.equal(nodes[2].nodeValue,'Arrival date','Admin text is excluded');
@@ -19,7 +19,7 @@ for(const lang of ['hi','mr']){
 }
 i18n.currentLang='en';language.sync();assert.equal(nodes[0].nodeValue,'Arrival date');assert.equal(field.attrs.placeholder,'Full name');assert.equal(field.attrs['aria-label'],'Share Paneer Butter Masala');
 nodes[0].nodeValue='Your name';i18n.currentLang='mr';language.sync();assert.equal(nodes[0].nodeValue,'तुमचे नाव','Freshly rendered strings follow current language');
-const app=fs.readFileSync('app.js','utf8'),css=fs.readFileSync('theme-tokens.css','utf8');
+const app=fs.readFileSync('assets/js/app.js','utf8'),css=fs.readFileSync('assets/css/theme-tokens.css','utf8');
 assert.doesNotMatch(app,/return variant\.descriptionMr \|\| variant\.descriptionHi/,'Marathi must not silently use Hindi');
 assert.match(css,/\.modal-dish-detail-container > \* \{ flex-shrink:0;/);
 assert.match(css,/#dish-detail-body \.modal-dish-header \{ contain:none;/);

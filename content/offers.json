@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "direct-guest-benefit",
+      "name": "A Little More, When You Enquire Direct",
+      "description": "Eligible direct stays receive a ₹200 benefit. Ask reception about availability, applicable terms and your final rate.",
+      "hindiName": "सीधे पूछताछ करें, विशेष लाभ पाएँ",
+      "marathiName": "थेट चौकशी करा, विशेष लाभ मिळवा",
+      "descriptionHi": "पात्र सीधे प्रवास पर ₹200 का लाभ। उपलब्धता, लागू शर्तों और अंतिम दर के लिए रिसेप्शन से पूछें।",
+      "descriptionMr": "पात्र थेट मुक्कामावर ₹200 चा लाभ. उपलब्धता, लागू अटी आणि अंतिम दरासाठी रिसेप्शनशी संपर्क साधा.",
+      "amount": 200,
+      "section": "stay",
+      "visible": true,
+      "sort": 0,
+      "translations": {
+        "en": {
+          "name": "A Little More, When You Enquire Direct",
+          "description": "Eligible direct stays receive a ₹200 benefit. Ask reception about availability, applicable terms and your final rate."
+        },
+        "hi": {
+          "name": "सीधे पूछताछ करें, विशेष लाभ पाएँ",
+          "description": "पात्र सीधे प्रवास पर ₹200 का लाभ। उपलब्धता, लागू शर्तों और अंतिम दर के लिए रिसेप्शन से पूछें।"
+        },
+        "mr": {
+          "name": "थेट चौकशी करा, विशेष लाभ मिळवा",
+          "description": "पात्र थेट मुक्कामावर ₹200 चा लाभ. उपलब्धता, लागू अटी आणि अंतिम दरासाठी रिसेप्शनशी संपर्क साधा."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+[
+  "hotel_premier_ai_settings_v1",
+  "hotel_premier_bulk_deals_override",
+  "hotel_premier_content_draft_v1",
+  "hotel_premier_custom_qr_domain",
+  "hotel_premier_gh_token",
+  "hotel_premier_menu_v2",
+  "hotel_premier_room_overrides",
+  "hotel_premier_slides_",
+  "hotel_premier_slides_category_${catId}",
+  "hotel_premier_slides_restaurant_hero",
+  "hotel_premier_theme_choice",
+  "hotel_premier_user_overrides_v1",
+  "hp_admin_pin_hash",
+  "hp_dismiss_welcome_banner",
+  "hp_guest_profile",
+  "hp_menu_dish_order",
+  "hp_menu_structure_v1",
+  "hp_theme_mode",
+  "hp_vault_master_pin"
+]

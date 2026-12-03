@@ -3,7 +3,7 @@ let unlocked=true;const fields={},uploads=[],previews=[],released=[],saves=[];
 function node(value=''){const classes=new Set(['active']);return {value,checked:false,disabled:false,style:{},classList:{contains:name=>classes.has(name),add:name=>classes.add(name),remove:name=>classes.delete(name)},replaceChildren(){}};}
 for(const id of ['add-dish-modal','image-replace-modal','save-new-dish-btn','new-dish-name','new-dish-category','new-dish-price','new-dish-desc','new-dish-image','new-dish-special','image-preview-element','image-url-input-field'])fields[id]=node();
 const c={AbortController,DOMException,console,clearTimeout(){},window:{HotelLocalLock:{isUnlocked:()=>unlocked},HotelPhotoWorkflow:{ingest:(file,options)=>new Promise(resolve=>uploads.push({resolve,options})),release:url=>{if(url)released.push(url);}},app:{categories:[{id:'test'}],menuData:[],showToast(){},saveMenuData(){},renderCategoryCards(){},renderMenu(){}}},document:{readyState:'loading',addEventListener(){},getElementById:id=>fields[id]||null}};
-vm.createContext(c);vm.runInContext(fs.readFileSync('admin.js','utf8')+';window.Admin=HotelPremierAdmin;',c);
+vm.createContext(c);vm.runInContext(fs.readFileSync('assets/js/admin.js','utf8')+';window.Admin=HotelPremierAdmin;',c);
 const admin=Object.create(c.window.Admin.prototype);admin.isAuthenticated=true;admin.filterAdminDishes=()=>{};
 c.window.AssetPipeline={processAutomaticStudioEnhancement:()=>new Promise(resolve=>previews.push(resolve))};
 const tick=async()=>{for(let i=0;i<10;i++)await Promise.resolve();};

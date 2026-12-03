@@ -2,7 +2,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
 const context = {window:{}};
-vm.runInNewContext(fs.readFileSync('data/menu-data.js','utf8'), context);
+vm.runInNewContext(fs.readFileSync('assets/js/legacy/menu-data.js','utf8'), context);
 const menu = context.window.HOTEL_PREMIER_INITIAL_MENU;
 for (const dish of menu) {
   for (const field of ['name','hindiName','marathiName','description','descriptionHi','descriptionMr','displayPriceRange']) {

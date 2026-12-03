@@ -1,8 +1,8 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const html = fs.readFileSync('index.html', 'utf8');
-const css = fs.readFileSync('styles.css', 'utf8');
-const source = fs.readFileSync('app.js', 'utf8');
+const css = fs.readFileSync('assets/css/styles.css', 'utf8');
+const source = fs.readFileSync('assets/js/app.js', 'utf8');
 assert.match(source, /orderActions.appendChild\(swiggyBtn\);\s*orderActions.appendChild\(zomatoBtn\)/);
 assert.match(source, /const primaryIds = \['all', 'bestseller', 'chef-special'\]/);
 assert.match(source, /class="more-menu-filters"/);

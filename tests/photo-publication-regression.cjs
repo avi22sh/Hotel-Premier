@@ -3,8 +3,8 @@ const fs = require('node:fs');
 const vm = require('node:vm');
 const context = {window:{}, console, document:{readyState:'loading',addEventListener(){},createElement(){return {setAttribute(){}};}}};
 vm.createContext(context);
-for (const file of ['data/menu-photos.js','asset-pipeline.js','app.js']) {
-  vm.runInContext(fs.readFileSync(file,'utf8') + (file === 'app.js' ? ';window.App = HotelPremierApp;' : ''),context);
+for (const file of ['assets/js/legacy/menu-photos.js','assets/js/asset-pipeline.js','assets/js/app.js']) {
+  vm.runInContext(fs.readFileSync(file,'utf8') + (file === 'assets/js/app.js' ? ';window.App = HotelPremierApp;' : ''),context);
 }
 (async()=>{
   const photos = context.window.HOTEL_PREMIER_PHOTOS;
@@ -12,7 +12,7 @@ for (const file of ['data/menu-photos.js','asset-pipeline.js','app.js']) {
   // Eleven previously empty dishes now have approved, published photos.
   assert.equal(photos['cb-packaged-fruit-juice-group'], '');
   assert.equal(Object.entries(photos).filter(([id,v])=>v==='' && id!=='cb-packaged-fruit-juice-group').length,19);
-  assert.ok(Object.values(photos).filter(v=>v.startsWith('assets/menu-uploads/')).length >= 16);
+  assert.ok(Object.values(photos).filter(v=>v.startsWith('assets/img/menu-uploads/')).length >= 16);
   for (const src of Object.values(photos)) {
     if (src) { assert.ok(src.startsWith('assets/')); assert.ok(fs.existsSync(src),src); }
   }

@@ -2,7 +2,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
 const context = {window:{},console};
-for (const file of ['data/menu-image-sizes.js','asset-pipeline.js']) vm.runInNewContext(fs.readFileSync(file,'utf8'),context);
+for (const file of ['assets/js/legacy/menu-image-sizes.js','assets/js/asset-pipeline.js']) vm.runInNewContext(fs.readFileSync(file,'utf8'),context);
 const manifest = context.window.HOTEL_PREMIER_IMAGE_SIZES;
 assert.ok(Object.keys(manifest).length > 0);
 for (const [source, sizes] of Object.entries(manifest)) {

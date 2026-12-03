@@ -1,7 +1,7 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
 let records={child:{id:'child',name:'Before',image:'photo.jpg',price:140,updatedAt:50,fieldUpdatedAt:{image:40}},group:{id:'group',variants:[{name:'Before',price:140}],updatedAt:50}},fail=false;
 const c={window:{HotelPhotoStorage:{pack:async v=>v,checkSpace:async()=>{},compact:v=>v}},console:{warn(){}},localStorage:{getItem:()=>null,setItem(){}},Date:class extends Date{static now(){return 100;}}};
-vm.runInNewContext(fs.readFileSync('storage.js','utf8'),c);
+vm.runInNewContext(fs.readFileSync('assets/js/storage.js','utf8'),c);
 (async()=>{
  const storage=c.window.HOTEL_STORAGE;await storage.initPromise;
  storage.db={transaction(){const pending={},tx={error:Error('Quota'),objectStore:()=>({get(id){const r={};queueMicrotask(()=>{r.result=records[id];r.onsuccess();});return r;},put(record){pending[record.id]=record;}})};setImmediate(()=>{if(fail)tx.onabort();else{Object.assign(records,pending);tx.oncomplete();}});return tx;}};
