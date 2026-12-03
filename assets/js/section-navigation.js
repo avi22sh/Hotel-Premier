@@ -66,6 +66,7 @@
    requestAnimationFrame(()=>{
     queued=false;const nextWidth=document.querySelector('.hotel-nav-inner')?.clientWidth||0;
     if(nextWidth===width)return;width=nextWidth;
+    if(window.HotelPremierNav){window.HotelPremierNav.refresh();return;}
     const row=sections[index()];if(row&&!blocked())document.getElementById('tab-nav-'+row[1])?.scrollIntoView({inline:'center',block:'nearest',behavior:'auto'});
    });
   });
