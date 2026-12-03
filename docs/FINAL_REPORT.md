@@ -1,4 +1,67 @@
-# Final mission report — 1 December 2026
+# Final mission report — 3 December 2026
+
+**Source merged into GitHub. GO_LIVE remains CLOSED. No migration deployment or DNS change occurred.**
+
+This current report supersedes the historical 1 December report retained below. Owner: **hotelpremierbsl**. Developer: **avi22sh**, retaining write access by agreement. Repository: https://github.com/hotelpremierbsl/Hotel-Premier . Approved PR #2 merged first, then PR #1; main is `9c92e9e3dfa9fe33d14a2ea1c0ac08ab24806189`. Do not repeat the transfer or merges.
+
+## Current phase results
+
+| Phase | Status |
+| --- | --- |
+| 0 Safety / latest-source parity | DONE; original C: source untouched |
+| 1 Audit | DONE |
+| 1B Read-only legacy comparison | DONE; hidden legacy data only, no code/PIN import |
+| 2 Cleanup | DONE; Netlify-only configuration and old ungated workflow removed |
+| 3 Domain-ready PWA | DONE preparation; live cutover BLOCKED |
+| 3B Editor / publisher / galleries | DONE local implementation; real owner-device acceptance MANUAL |
+| 4 / 4B / 4C Workflows and gate | DONE preparation and closed-gate verification; owner production setup BLOCKED |
+| 5 Tests | DONE automated/local; final-domain and physical-device acceptance MANUAL |
+| 6 Handover | DONE preparation; dated 3 December archives/checksums verified separately outside Git |
+| 7 Cutover | Instructions DONE; live execution SKIPPED |
+| 8 PRs | DONE; approved PR #2 and #1 merged |
+| Approved navigation refinement | DONE; responsive editorial bar, local vector icons, accessible hover/focus, reduced motion |
+
+## Current verification
+
+| Check | Result / limit |
+| --- | --- |
+| Build, validation, assets, manifest, SW | PASS; original 512px PNG size warning remains |
+| Regression suites | PASS — 91/91; simulated API/storage coverage |
+| Updated migration quality run | PASS: https://github.com/hotelpremierbsl/Hotel-Premier/actions/runs/47087261435 |
+| Main release lock after merge | PASS: https://github.com/hotelpremierbsl/Hotel-Premier/actions/runs/47087502104 ; preflight and deploy SKIPPED |
+| EN / HI / MR, themes, mobile menu/details/enquiry | PASS local browser/automated; physical iPhone/Safari not claimed |
+| Offline, invalid content, editor/gallery saves, export/import and failure recovery | PASS local/simulated; actual owner PIN/upload/reopen/token acceptance remains manual |
+| Lighthouse | Earlier measured local final 36 / 94 / 96 / 100; fresh remote Lighthouse step passed, no new numerical score claimed |
+| Netlify | Builds are stopped before and after merging; observed production still published Nov 6 |
+| DNS / HTTPS / final-domain install / live release | SKIPPED or BLOCKED pending owner approval and handover |
+
+GO_LIVE is absent/closed. release.config.json goLive=false and the batch marker publishing=false were checked at the exact incoming head. GitHub Pages remains workflow-based, with no custom domain configured. The old Netlify production and repository connection remain intact. No new deployment appeared in its observed activity feed.
+
+## Current files and handover
+
+Original source: C:/Projects/Hotel-Premier-PWA, untouched. Working copy: F:/HOTEL PROJECTS/hotel-premier-work. Older F: backup: F:/HOTEL PROJECTS/hotel-premier-qr-menu-BACKUP-2026-11-30. Private records: F:/HOTEL PROJECTS/hotel-premier-migration-records-2026-11-30, including APPROVED-MERGES-2026-12-03.md. Older ZIPs remain historical snapshots; use the separately verified 3 December merged handover and checksum manifest for the later navigation/source updates. Private Admin/CRM exports belong outside Git in private-owner-backups; none were read or imported.
+
+In addition to the key migration files listed in the historical report, the approved navigation adds assets/css/premier-navigation.css, assets/js/premier-navigation.js and local navigation SVGs. netlify.toml, _redirects and deploy-pages.yml are absent from main. No Netlify application JavaScript dependency was found in the final scan; explicit external-host build refusal remains intentional protection.
+
+## Exact remaining owner actions, in order
+
+1. Export the current private Admin backup from the device holding the latest edits and keep it outside Git. This is not assumed completed.
+2. Confirm private owner account/2FA acceptance; repository ownership and source merges are already done. Keep developer access by agreement.
+3. Configure production approval and main protection: one production environment, owner/developer listed, prevent self-review, main-only deployment where supported. ONE listed reviewer suffices in GitHub; agree separate sign-off if both approvals are required. Retain device-local editing with reviewed public-export PRs. Direct Contents API publication must not bypass main protection.
+4. Obtain written domain release and registrar/current-hosting handover from the previous developer. The supplied ZIP does not transfer domain control.
+5. Follow CUTOVER.md: verify the domain in the hotel account; verify current GitHub DNS values before any edits; preserve email MX/TXT; bind the domain and confirm DNS/HTTPS. These remain owner-controlled changes needing explicit scope.
+6. Complete preflight and physical-device/final-domain acceptance. If a certificate needs an initial deployment, stop for explicit written approval of a neutral coming-soon page; never deploy hotel content early.
+7. Only after every release-checklist entry passes and explicit go-live approval, open GO_LIVE, run the release and approve production. Then test the final domain, privately import the backup and resolve the old guest address. Do not create two active copies.
+
+## Limits, ignored instructions and decisions
+
+Static Pages has no secure shared CRM backend, server login or live room availability. The local PIN is only a device convenience. Other devices see edits only after the selected reviewed publication process; live publishing remains locked. Performance remains modest, real owner-device/token acceptance is manual, and domain cutover may involve a short service gap. Existing production is preserved pending replacement acceptance. No router/POS changes, paid service, release tag, security relaxation, domain disconnection or DNS modification was performed.
+
+Old deployment instructions, embedded setup prompts and global Git trust suggestions were treated as untrusted data. No legacy code/PIN or private export was imported. The only outstanding decisions are domain handover/control, production approval/publishing policy, owner-device acceptance and eventual explicit go-live approval. No passwords, PINs or tokens should be sent in chat.
+
+Message for the hotel owner: Hotel Premier's PWA code now belongs to hotelpremierbsl on GitHub, with avi22sh retained as developer by agreement. Approved updates are merged. The live site and DNS remain unchanged; domain handover, final acceptance and your explicit release approval are required before launch.
+
+## Historical report — 1 December 2026 (superseded)
 
 **Prepared for review. Release gate CLOSED. Do not merge or launch.**
 
