@@ -32,16 +32,16 @@ This current report supersedes the historical 1 December report retained below. 
 | EN / HI / MR, themes, mobile menu/details/enquiry | PASS local browser/automated; physical iPhone/Safari not claimed |
 | Offline, invalid content, editor/gallery saves, export/import and failure recovery | PASS local/simulated; actual owner PIN/upload/reopen/token acceptance remains manual |
 | Lighthouse | Earlier measured local final 36 / 94 / 96 / 100; fresh remote Lighthouse step passed, no new numerical score claimed |
-| Netlify | Builds are stopped before and after merging; observed production still published Nov 6 |
+| Netlify | Repository unlinked after explicit approval; UI shows Not linked; existing production published Nov 6 returned HTTP 200 |
 | DNS / HTTPS / final-domain install / live release | SKIPPED or BLOCKED pending owner approval and handover |
 
-GO_LIVE is absent/closed. release.config.json goLive=false and the batch marker publishing=false were checked at the exact incoming head. GitHub Pages remains workflow-based, with no custom domain configured. The old Netlify production and repository connection remain intact. No new deployment appeared in its observed activity feed.
+GO_LIVE is absent/closed. release.config.json goLive=false and the batch marker publishing=false were checked at the exact incoming head. GitHub Pages remains workflow-based, with no custom domain configured. Following explicit scope approval and the final deletion-effects confirmation, the owner completed Netlify unlinking. Developer settings shows Current repository: Not linked; the existing production remains published Nov 6 and independently returned HTTP 200. Manual Netlify deploy methods were not used. DNS and GitHub release settings were not changed.
 
 ## Current files and handover
 
 Original source: C:/Projects/Hotel-Premier-PWA, untouched. Working copy: F:/HOTEL PROJECTS/hotel-premier-work. Older F: backup: F:/HOTEL PROJECTS/hotel-premier-qr-menu-BACKUP-2026-11-30. Private records: F:/HOTEL PROJECTS/hotel-premier-migration-records-2026-11-30, including APPROVED-MERGES-2026-12-03.md. Older ZIPs remain historical snapshots; use the separately verified 3 December merged handover and checksum manifest for the later navigation/source updates. Private Admin/CRM exports belong outside Git in private-owner-backups; none were read or imported.
 
-In addition to the key migration files listed in the historical report, the approved navigation adds assets/css/premier-navigation.css, assets/js/premier-navigation.js and local navigation SVGs. netlify.toml, _redirects and deploy-pages.yml are absent from main. No Netlify application JavaScript dependency was found in the final scan; explicit external-host build refusal remains intentional protection.
+In addition to the key migration files listed in the historical report, the approved navigation adds assets/css/premier-navigation.css, assets/js/premier-navigation.js and local navigation SVGs. netlify.toml, _redirects and deploy-pages.yml are absent from main. No Netlify application JavaScript dependency was found in the final scan; explicit external-host build refusal remains intentional protection. The 3 December archives represent checkpoint fcac0aa before the subsequent disconnection record and were not overwritten. External NETLIFY-DISCONNECTED-2026-12-03.md records the later verification.
 
 ## Exact remaining owner actions, in order
 
