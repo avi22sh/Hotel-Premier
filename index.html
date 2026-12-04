@@ -692,6 +692,12 @@
       </button>
     </div>
 
+    <div class="tariff-plan-switcher" role="group" aria-label="View tariff plans">
+      <button type="button" class="tariff-plan-btn active" data-plan="all" aria-pressed="true" onclick="window.app.setTariffPlanView('all')">All plans</button>
+      <button type="button" class="tariff-plan-btn" data-plan="ro" aria-pressed="false" onclick="window.app.setTariffPlanView('ro')">Room only (RO)</button>
+      <button type="button" class="tariff-plan-btn" data-plan="cp" aria-pressed="false" onclick="window.app.setTariffPlanView('cp')">With breakfast (CP)</button>
+    </div>
+
     <!-- Organized Suite Rate Cards Grid -->
     <div class="tariff-suites-grid">
 
@@ -794,7 +800,7 @@
               <div class="plan-divider-pipe"></div>
               <div class="plan-occ-item highlight">
                 <span class="occ-label">Double</span>
-                <span class="occ-price">₹ 2,400</span>
+                <span class="occ-price">₹ 2,300</span>
                 <span class="occ-unit">/ night</span>
               </div>
             </div>
