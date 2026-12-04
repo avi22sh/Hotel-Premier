@@ -17,7 +17,7 @@ jobs:
       - name: Run non-root read-only container
         run: |
           docker run --detach --name premier-smoke --read-only --cap-drop ALL --security-opt no-new-privileges --publish 127.0.0.1:8080:8080 hotel-premier:test
-          curl --fail --retry 15 --retry-connrefused --retry-delay 1 http://127.0.0.1:8080/healthz
+          curl --fail --retry 15 --retry-all-errors --retry-delay 1 http://127.0.0.1:8080/healthz
           test "$(docker exec premier-smoke id -u)" != "0"
           node scripts/smoke-deployment.cjs http://127.0.0.1:8080
       - name: Clean up temporary test container
