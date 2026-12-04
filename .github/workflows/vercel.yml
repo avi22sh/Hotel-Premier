@@ -1,0 +1,64 @@
+name: Manual Vercel release
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Vercel deployment environment
+        type: choice
+        options: [preview, production]
+        default: preview
+permissions:
+  contents: read
+concurrency:
+  group: hotel-vercel
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main' && vars.GO_LIVE == 'true'
+    runs-on: ubuntu-latest
+    environment: production
+    env:
+      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+      PUBLIC_SITE_URL: ${{ vars.VERCEL_PUBLIC_SITE_URL }}
+      DEPLOY_TARGET: ${{ inputs.target }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - name: Check deployment configuration
+        run: |
+          test -n "$VERCEL_ORG_ID" || { echo 'Set the VERCEL_ORG_ID secret'; exit 1; }
+          test -n "$VERCEL_PROJECT_ID" || { echo 'Set the VERCEL_PROJECT_ID secret'; exit 1; }
+          test -n "$VERCEL_TOKEN" || { echo 'Set the VERCEL_TOKEN secret'; exit 1; }
+          test -n "$PUBLIC_SITE_URL" || { echo 'Set VERCEL_PUBLIC_SITE_URL to the intended HTTPS origin'; exit 1; }
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm run build && npm run check && npm test
+      - name: Recheck release before uploading
+        env:
+          GO_LIVE: ${{ vars.GO_LIVE }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node - <<'NODE'
+          const fs=require('fs');
+          if(process.env.GO_LIVE!=='true')throw Error('Release gate closed');
+          if(JSON.parse(fs.readFileSync('content/publish-state.json')).publishing!==false)throw Error('Unfinished content batch');
+          fetch(process.env.GITHUB_API_URL+'/repos/'+process.env.GITHUB_REPOSITORY+'/commits/main',{headers:{Authorization:'Bearer '+process.env.GH_TOKEN,Accept:'application/vnd.github+json'}}).then(async r=>{
+            if(!r.ok)throw Error('Cannot verify current main');
+            if((await r.json()).sha!==process.env.GITHUB_SHA)throw Error('Newer main exists; start a fresh release');
+          }).catch(e=>{console.error(e.message);process.exitCode=1});
+          NODE
+      - name: Build and deploy explicitly selected Vercel target
+        shell: bash
+        run: |
+          npx --yes vercel@68.5.0 pull --yes --environment="$DEPLOY_TARGET" --token="$VERCEL_TOKEN"
+          if [ "$DEPLOY_TARGET" = production ]; then
+            npx --yes vercel@68.5.0 build --prod --token="$VERCEL_TOKEN"
+            npx --yes vercel@68.5.0 deploy --prebuilt --prod --token="$VERCEL_TOKEN"
+          else
+            npx --yes vercel@68.5.0 build --token="$VERCEL_TOKEN"
+            npx --yes vercel@68.5.0 deploy --prebuilt --token="$VERCEL_TOKEN"
+          fi

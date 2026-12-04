@@ -1,0 +1,27 @@
+name: Container smoke test
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  container:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Build portable public image
+        run: docker build --build-arg PUBLIC_SITE_URL=https://container.example -t hotel-premier:test .
+      - name: Run non-root read-only container
+        run: |
+          docker run --detach --name premier-smoke --read-only --cap-drop ALL --security-opt no-new-privileges --publish 127.0.0.1:8080:8080 hotel-premier:test
+          curl --fail --retry 15 --retry-connrefused --retry-delay 1 http://127.0.0.1:8080/healthz
+          test "$(docker exec premier-smoke id -u)" != "0"
+          node scripts/smoke-deployment.cjs http://127.0.0.1:8080
+      - name: Clean up temporary test container
+        if: always()
+        run: |
+          docker logs premier-smoke || true
+          docker rm -f premier-smoke || true
