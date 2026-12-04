@@ -5,6 +5,8 @@
   "type": "commonjs",
   "scripts": {
     "build": "node scripts/build.cjs",
+    "build:portable": "node scripts/build-portable.cjs",
+    "start:container": "node scripts/container-server.cjs",
     "check": "node scripts/check.cjs",
     "test": "node scripts/test.cjs",
     "serve": "node scripts/serve.cjs",

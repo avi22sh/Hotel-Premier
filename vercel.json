@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "node -e \"console.log('Public build uses Node built-ins; no install required')\"",
+  "buildCommand": "node scripts/build-portable.cjs",
+  "outputDirectory": "dist",
+  "headers": [
+    {"source": "/(.*)", "headers": [{"key": "X-Content-Type-Options", "value": "nosniff"}, {"key": "Referrer-Policy", "value": "strict-origin-when-cross-origin"}, {"key": "Cache-Control", "value": "public, max-age=0, must-revalidate"}]},
+    {"source": "/sw.js", "headers": [{"key": "Cache-Control", "value": "no-store"}, {"key": "Service-Worker-Allowed", "value": "/"}]},
+    {"source": "/content/(.*)", "headers": [{"key": "Cache-Control", "value": "no-store"}]}
+  ]
+}
