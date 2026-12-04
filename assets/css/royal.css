@@ -1368,6 +1368,19 @@ body .home-pillar-card, body #section-tariffs .tariff-suite-card { background:va
 body :is(#section-stay,#section-tariffs) :is(.direct-booking-privilege-card,.tariff-extra-bed-banner,.guest-policy-panel,.guarantee-card) { background:var(--crystal-surface) ;}
 body #section-tariffs .tariff-suite-header { background:linear-gradient(135deg,rgba(180,157,123,.18),rgba(255,255,255,.04)) ;}
 body #section-tariffs .tariff-pricing-breakdown { background:transparent ;}
+/* Keep all three room categories aligned, including translated and edited labels. */
+#section-tariffs .tariff-suite-card { min-width:0; justify-content:flex-start; }
+#section-tariffs .tariff-suite-header { min-width:0; }
+#section-tariffs .tariff-suite-name { overflow-wrap:anywhere; }
+#section-tariffs .plan-price-row { display:grid; grid-template-columns:minmax(0,1fr) 1px minmax(0,1fr); gap:8px; }
+#section-tariffs .plan-occ-item { min-width:0; text-align:center; }
+#section-tariffs .occ-price { white-space:nowrap; }
+#section-tariffs .tariff-card-action { margin-top:auto; }
+#section-tariffs .tariff-card-action button { width:100%; white-space:normal; }
+@media(min-width:1100px) {
+ #section-tariffs .tariff-suites-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+ #section-tariffs .tariff-suite-header { min-height:165px; }
+}
 body #section-tariffs .tariff-plan-box.plan-ro { background:linear-gradient(135deg,rgba(221,223,232,.42),rgba(213,209,207,.3)) ; border-color:rgba(145,143,153,.24) ;}
 body #section-tariffs .tariff-plan-box.plan-cp { background:linear-gradient(135deg,rgba(193,173,145,.34),rgba(215,202,184,.32)) ; border-color:rgba(155,130,94,.32) ;}
 body #section-tariffs :is(.tariff-suite-name,.occ-price,.plan-badge-label.gold-badge) { color:var(--crystal-accent) ;}
