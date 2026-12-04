@@ -48,6 +48,6 @@ An unfinished `content/publish-state.json` batch still blocks both build paths. 
 
 Run `npm run build && npm run check && npm test` before release. The regression suite additionally builds as Vercel at a root URL and tests the public HTTP runtime, path protection, ranges, cache headers and manifest scope; it restores the normal GitHub build afterward.
 
-Docker is not installed on the current PC, so an actual Docker image build/run must still be checked on a Docker-enabled machine. A successful static build/runtime test is not an image-engine or provider deployment test. No provider is guaranteed unlimited or permanently free; review the chosen plan before enabling billable services. No paid services are enabled by these files.
+Docker is not installed on the current PC. The Container smoke test workflow builds and runs the real image on a Docker-enabled GitHub runner, verifies its non-root read-only runtime and public HTTP paths, then removes the temporary test container. Consult the PR checks for the current result. A successful container test is not acceptance testing on every provider. No provider is guaranteed unlimited or permanently free; review the chosen plan before enabling billable services. No paid services are enabled by these files.
 
 Official references checked 4 December 2026: [Vercel configuration](https://vercel.com/docs/project-configuration/vercel-json), [Vercel container runtime](https://vercel.com/docs/functions/runtimes/container), [Vercel usage limits](https://vercel.com/docs/limits/fair-use-guidelines).
