@@ -207,11 +207,7 @@
   }
   for(const option of document.querySelectorAll(`option[value="${room.id}"]`))option.textContent=room.name;
   }
-  const legacy=document.querySelector('#section-tariffs .tariff-suites-grid');if(!legacy)return;legacy.hidden=true;
-  let tariffs=document.getElementById('owner-room-tariffs');if(!tariffs){tariffs=node('div',undefined,'tariff-suites-grid');tariffs.id='owner-room-tariffs';legacy.after(tariffs);}tariffs.replaceChildren();
-  for(const room of rooms){const card=node('article',undefined,'tariff-suite-card'),header=node('div',undefined,'tariff-suite-header');header.append(node('h3',room.name,'tariff-suite-name'),node('p',`${room.areaSqFt} sq.ft · ${room.bedType}`));card.append(header);const plans=node('div',undefined,'tariff-pricing-breakdown');for(const [key,title]of [['roomOnly','Room only'],['withBreakfast','With breakfast · fixed menu']]){const plan=node('div',undefined,'tariff-plan-box');plan.append(node('h4',title,key==='withBreakfast'?'plan-badge-label gold-badge':'plan-badge-label'),node('p',`Single ${money(room.tariff.single[key])} · Double ${money(room.tariff.double[key])}`));if(key==='withBreakfast')plan.append(node('small','Terms & conditions apply. Speak to our staff for details.'));plans.append(plan);}card.append(plans,button('Enquire about '+room.name,()=>window.app.openConciergeBookingModal(room.id),'btn-primary'));
-   // Guest enquiry actions do not require an Admin session.
-   const enquiry=card.querySelector('button');enquiry.replaceWith(Object.assign(node('button','Enquire about '+room.name,'btn-primary'),{type:'button',onclick:()=>window.app.openConciergeBookingModal(room.id)}));tariffs.append(card);}
+  window.HotelPublicContent?.syncTariffs?.();
  }
  async function renderRooms(container){
   const opened=new Set([...container.querySelectorAll('details.workspace-room[open]')].map(e=>e.dataset.roomId));
